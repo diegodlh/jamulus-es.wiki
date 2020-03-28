@@ -25,6 +25,6 @@ The Jamulus server can run on all supported operating systems (Windows, MacOS an
 
 [Macintosh](https://github.com/corrados/jamulus/wiki/Server---Mac)
 
-[Linux](https://github.com/corrados/jamulus/wiki/Server--Linux)
+[Linux](https://github.com/corrados/jamulus/wiki/Server---Linux)
 
 [Raspberry Pi](https://github.com/corrados/jamulus/wiki/Server---Raspberry-Pi)
