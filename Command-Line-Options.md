@@ -1,1 +1,28 @@
-Coming soon.
+|  |              |                                                                             |
+|-----------|------------------|-----------------------------------------------------------------------------|
+| -a        | --servername     | server name, required for HTML status (server only)                         |
+| -c        | --connect        | connect to given server address on startup (client only)                    |
+| -e        | --centralserver  | address of the central server (server only)                                 |
+| -g        | --pingservers    | ping servers in list to keep NAT port open (central server only)            |
+| -h, -?    | --help           | this help text                                                              |
+| -i        | --inifile        | initialization file name (client only)                                      |
+| -j        | --nojackconnect  | disable auto Jack connections (client only)                                 |
+| -l        | --log            | enable logging, set file name                                               |
+| -L        | --licence        | a licence must be accepted on a new connection (server only)                |
+| -m        | --htmlstatus     | enable HTML status file, set file name (server only)                        |
+| -n        | --nogui          | disable GUI                                                                 |
+| -o        | --serverinfo     | server location details in the format:                                      |
+|           |                  | [name];[city];[country as QLocale ID]; ...                                  |
+|           |                  | [server1 address];[server1 name]; ...                                       |
+|           |                  | [server1 city]; ...                                                         |
+|           |                  | [server1 country as QLocale ID]; ...                                        |
+|           |                  | [server2 address]; ... (server only)                                        |
+| -p        | --port           | local port number (server only)                                             |
+| -R        | --recording      | enables recording and sets directory to contain recorded jams (server only) |
+| -s        | --server         | start server                                                                |
+| -u        | --numchannels    | maximum number of channels (server only)                                    |
+| -w        | --welcomemessage | welcome message on connect (server only)                                    |
+| -y        | --history        | enable connection history and set file name (server only)                   |
+| -D        | --histdays       | number of days of history to display (server only)                          |
+| -z        | --startminimized | start minimizied (server only)                                              |
+|           | --ctrlmidich     | MIDI controller channel to listen (client only)                             |
