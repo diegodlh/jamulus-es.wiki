@@ -2,7 +2,7 @@
 
 _**The capability of the server itself (and the network it's on) is not the main determinant of the quality of a Jamulus session.**_
 
-Much also depends on the clients (see [Hardware Setup](https://github.com/corrados/jamulus/wiki/Hardware-Setup)). There is therefore no guarantee that you will achieve lower latency or better overall performance by having your own server. 
+Much also depends on the clients (see [Hardware Setup](https://github.com/corrados/jamulus/wiki/Hardware-Setup)) and the networks that they are on. There is therefore no guarantee that you will achieve lower latency or better overall performance by having your own server. 
 
 For most people, connecting to somebody else's server showing a low ping time is enough. You can even have multiple bands playing on the same server by selectively muting people you don't want to hear. 
 
