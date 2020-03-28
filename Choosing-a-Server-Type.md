@@ -1,1 +1,49 @@
-Coming soon.
+**You can run your server in one of three "modes":**
+
+### Private
+You must give musicians the server address to connect their clients to.
+
+### Public
+You list your server in the central server list that clients use by default. Musicians can then discover and connect to your server.
+
+### Central
+Musicians must enter the address of your server in their Settings in their client’s "Central Server Address:" field. They will then see a Connection Setup list which is managed by your server. Other private servers can also register at your server so they can show up in that list. However, at the time of writing, there is no clear reason for running in this mode yet.
+
+***
+
+## Private mode
+A typical minimal configuration for a private server might look like this:
+
+`Jamulus -s -n`
+
+`-s` Puts Jamulus into server mode
+
+`-n` The server will run in daemon mode and no GUI is started
+
+
+## Public mode
+To run the server and have it listed in the default central server:
+
+`Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;Akhetaten;82" -w "Thanks for connecting!"`
+
+`-e` The central server address
+
+`-o` The set the name, city and country information, separated by semicolons
+
+`-w` An optional welcome message which shows when first connecting to the server
+
+The format for the `-o` option is: `[name];[city];[country as QLocale ID]`:
+
+`[name]` is an arbitrary name (a string) - maximum 20 characters
+
+`[city]` is the name of your city given as a string
+
+`[country]` is an integer number as given in this list
+
+## Central mode
+As public mode, but with `-e localhost` and `-g` to send ping messages to the servers in the server list to keep NAT ports open. You then tell other server operators to configure their public mode servers with `-e yourserver.domain.com`
+
+
+***
+
+See also [Command Line Options](https://github.com/corrados/jamulus/wiki/Command-Line-Options) for other parameters you can set.
