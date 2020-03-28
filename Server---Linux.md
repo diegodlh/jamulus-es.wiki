@@ -18,7 +18,9 @@ Install the dependent (Ubuntu/Debian) packages:
 Now compile the sources with the following commands (may take several minutes to run):
 
 `qmake "CONFIG+=nosound" Jamulus.pro`
+
 `make clean`
+
 `make`
 
 
@@ -69,14 +71,16 @@ WantedBy=multi-user.target
 
 Copy the unit file to `/etc/systemd/system` and give it permissions:
 
-~~~
-sudo cp jamulus.service /etc/systemd/system/jamulus.service
-sudo chmod 644 /etc/systemd/system/jamulus.service
-~~~
+
+`sudo cp jamulus.service /etc/systemd/system/jamulus.service`
+
+`sudo chmod 644 /etc/systemd/system/jamulus.service`
+
 
 Test that it starts OK:
 
 `sudo systemctl start jamulus`
+
 `sudo systemctl status jamulus`
 
 
