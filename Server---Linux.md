@@ -1,1 +1,116 @@
-Coming soon.
+
+## Compile sources, create a user
+
+Get the sources from:
+
+https://sourceforge.net/p/llcon/jamulus/ci/master/tree/ 
+
+Or clone with git:
+
+`git clone https://git.code.sf.net/p/llcon/jamulus llcon-jamulus`
+
+It doesn’t matter where you put the sources for now, you can move the directory to a permanent place later.
+
+Install the dependent (Ubuntu/Debian) packages:
+
+`sudo apt-get install build-essential libqt4-dev`
+
+Now compile the sources with the following commands (may take several minutes to run):
+
+`qmake "CONFIG+=nosound" Jamulus.pro`
+`make clean`
+`make`
+
+
+Move the directory to a permanent position. The rest of this guide assumes you are using  `/usr/local/bin/llcon-jamulus`
+
+Create a non-privileged system user for the server to run as (will run as user jamulus, group nogroup):
+
+`sudo adduser --system --no-create-home jamulus`
+
+## Create a start script
+
+Once you have decided which mode you want your server to run in, use systemd to start it up (the rest of this guide assumes you are in "public" mode):
+
+Create a systemd unit file that will start the server at boot time (thanks to [David Harrold](https://sourceforge.net/u/dkxl/profile/) for this). 
+
+The unit file applies high priority CPU and I/O scheduling to the server process. This is optional but reccommended. Note also that the server log entries will go to journalctl (use [journald](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs) to see it ). 
+
+
+~~~
+[Unit]
+Description=Jamulus-Server
+After=network.target
+
+[Service]
+Type=simple
+User=jamulus
+NoNewPrivileges=true
+ProtectSystem=true
+ProtectHome=true
+Nice=-20
+IOSchedulingClass=realtime
+IOSchedulingPriority=0
+
+ExecStart=/usr/local/bin/llcon-jamulus/Jamulus -s -n \
+      -e "jamulus.fischvolk.de" \
+      -o "yourServerName;Akhetaten;82" \
+      -w "Thanks for connecting!"
+
+Restart=on-failure
+RestartSec=30
+StandardOutput=journal
+StandardError=inherit
+SyslogIdentifier=jamulus
+
+[Install]
+WantedBy=multi-user.target
+~~~
+
+Copy the unit file to `/etc/systemd/system` and give it permissions:
+
+~~~
+sudo cp jamulus.service /etc/systemd/system/jamulus.service
+sudo chmod 644 /etc/systemd/system/jamulus.service
+~~~
+
+Test that it starts OK:
+
+`sudo systemctl start jamulus`
+`sudo systemctl status jamulus`
+
+
+You should see something like this:
+
+~~~
+● jamulus.service
+   Loaded: loaded (/lib/systemd/system/jamulus.service; enabled; vendor preset: enabled)
+   Active: active (running) since Thu 2020-03-26 11:52:34 GMT; 4s ago
+ Main PID: 1308 (Jamulus)
+    Tasks: 2 (limit: 4915)
+   CGroup: /system.slice/jamulus.service
+           └─1308 /usr/local/bin/llcon-jamulus/Jamulus -s -n -e jamulus.fischvolk.de -o yourServerName;Akhetaten;224 -w Thanks for connecting!
+
+Mar 26 11:52:34 oddjob systemd[1]: Started jamulus.service.
+Mar 26 11:52:35 oddjob jamulus[1308]: - server mode chosen
+Mar 26 11:52:35 oddjob jamulus[1308]: - no GUI mode chosen
+Mar 26 11:52:35 oddjob jamulus[1308]: - HTML status file name: /var/www/html/jamulus/stat1.dat
+Mar 26 11:52:35 oddjob jamulus[1308]: - central server: jamulus.fischvolk.de
+Mar 26 11:52:35 oddjob jamulus[1308]: - server info: yourServerName;Akhetaten;224
+Mar 26 11:52:35 oddjob jamulus[1308]: - welcome message: Thanks for connecting!
+Mar 26 11:52:35 oddjob jamulus[1308]:  *** Jamulus, Version 3.4.4cvs
+Mar 26 11:52:35 oddjob jamulus[1308]:  *** Internet Jam Session Software
+Mar 26 11:52:35 oddjob jamulus[1308]:  *** Under the GNU General Public License (GPL)
+~~~
+
+If all is well, enable the service to start at boot with:
+
+`sudo systemctl enable jamulus`
+
+You can now also control Jamulus with the `service` command. For example:
+
+`sudo service jamulus status`
+
+shows whether Jamulus is running OK, and the last few lines of the log (where you will see connections recorded).  
+
+To follow the logs, use `journalctl -u jamulus.service -f`  or `journalctl -u jamulus.service --since "1 hour ago"`for example.
