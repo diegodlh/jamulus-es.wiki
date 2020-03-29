@@ -11,7 +11,7 @@ For example on Windows to enable logging: right-click on the Jamulus shortcut an
 |-----------|------------------|-----------------------------------------------------------------------------|
 | -a        | --servername     | server name, required for HTML status (server only)                         |
 | -c        | --connect        | connect to given server address on startup (client only)                    |
-| -e        | --centralserver  | address of the central server (server only)                                 |
+| -e        | --centralserver  | address of the central server (jamulus.fischvolk.de) (server only)                                 |
 | -g        | --pingservers    | ping servers in list to keep NAT port open (central server only)            |
 | -h, -?    | --help           | this help text                                                              |
 | -i        | --inifile        | initialization file name (client only)                                      |
