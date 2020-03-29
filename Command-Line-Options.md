@@ -1,4 +1,4 @@
-The Jamulus process can be controlled using these options. Exactly how you do this will depend on your operating system. 
+The Jamulus process can be controlled using these options on the command line. Exactly how you do this will depend on your operating system. 
 
 For example on Windows to enable logging: right-click on the Jamulus shortcut and choosing "Properties" > Target. Add the necessary option(s):
 
