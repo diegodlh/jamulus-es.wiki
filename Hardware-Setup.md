@@ -1,6 +1,26 @@
 [Home](Home) \> [Using Jamulus](Software-Manual) \> Hardware
 
-**This is an example** Windows client installation with audio device Behringer U-CONTROL UCA202.
+For the Jamulus software to run stable it is recommended to use a PC with at least 1.5 GHz CPU frequency.
+
+**Windows users**: It is recommended to use a sound card with a native ASIO driver. This ensures the lowest possible latencies (or you can try using a [free ASIO driver](http://www.asio4all.org) instead)
+
+Sound cards which are tested and verified to work well with the Jamulus software are:
+
+* Soundblaster live with kX ASIO driver
+
+* Soundblaster Audigy 4
+
+* Behringer UCA202 (USB audio)
+
+* Behringer XENYX 502 (USB audio)
+
+The Jamulus software is designed to support stereo inputs for the following purpose: 
+
+Use a stereo audio input signal where one channel is connected to the instrument and the other channel is connected to a microphone signal. On the microphone channel an optional reverberation effect can be applied.
+
+## Example Setup
+
+This is an example Windows client installation with audio device Behringer U-CONTROL UCA202.
 The following instructions might be similar with other audio devices.
 
 **The exact method of connecting your instrument will of course vary depending on your hardware.**
