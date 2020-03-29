@@ -3,7 +3,7 @@
 
 ## You will need
 
-1. A PC (either Windows 10, MacBook/iMac or Linux)
+1. A PC (either **Windows** 10, **Mac**Book/iMac or **Linux**)
 
 1. Either a microphone in the PC, or a socket on the side/back to plug a microphone in
 
