@@ -17,9 +17,6 @@ You can have multiple bands playing on the same server by selectively muting peo
 Please read the overview on [Server Types](Choosing-a-Server-Type). And if you are planning on running your server at home as opposed to on 3rd party host, be sure to read [Running a Server at Home](Running-a-Server-at-Home)
 
 
-***
-
-
 ## Server requirements
 
 The minimum internet connection speed for the server is 1 Mbps for up and downstream, and a very low ping time.
