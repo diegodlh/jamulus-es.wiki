@@ -14,9 +14,9 @@
 
 **Installation & Setup**
 
-> #### [Windows](Server---Windows)
+> #### [Windows](Server--Windows)
 
-> #### [Mac](Server---Mac)
+> #### [Mac](Server--Mac)
 
 > #### [Linux](Server---Linux)
 
