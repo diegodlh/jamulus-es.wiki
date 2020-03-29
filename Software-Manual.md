@@ -10,7 +10,7 @@
 
 To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into. Connects to your PC usually via USB.
 
-## Minimise interruptions
+## Minimise interruptions!
 
 While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on.  
 
