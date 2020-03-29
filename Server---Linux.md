@@ -1,4 +1,4 @@
-\> [Running a Server](Running-a-Server) \> Installing on Linux
+[Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Linux
 
 
 _Please ensure you have read the [server overview](Running-a-Server)_
