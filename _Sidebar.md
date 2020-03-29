@@ -10,6 +10,8 @@
 
 > #### [Server Types](Choosing-a-Server-Type)
 
+> #### [Running a Server](Running-a-Server)
+
 > #### [Running at Home](Running-a-Server-at-Home)
 
 **Installation & Setup**
