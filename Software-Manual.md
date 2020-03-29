@@ -1,1 +1,15 @@
-Coming soon.
+## You will need
+
+1. A PC (either Windows 10, MacBook/iMac or Linux)
+
+1. Either a microphone in the PC, or a socket on the side/back to plug an external microphone in
+
+1. Headphones (otherwise you will probably get echo or feedback)
+
+## Highly recommended: an audio interface
+
+To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into. Connects to your PC usually via USB.
+
+## Installing Jamulus
+
+[Read this excellent guide](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a)
