@@ -1,3 +1,5 @@
+[Home](Home) \> Running a Server
+
 ### Q: Will having my own server makes things better? 
 
 _**Maybe. But the capability of the server itself (and the network it's on) is not the main determinant of the quality of a Jamulus session.**_
