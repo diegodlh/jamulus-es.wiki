@@ -8,9 +8,9 @@
 
 ## Server
 
-> #### [Choosing a Server Type](Choosing-a-Server-Type)
+> #### [Server Types](Choosing-a-Server-Type)
 
-> #### [Running a Server at Home](Running-a-Server-at-Home)
+> #### [Running at Home](Running-a-Server-at-Home)
 
 **Installation & Setup**
 
