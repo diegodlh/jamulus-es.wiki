@@ -1,3 +1,5 @@
+\> [Client](Software-Manual) \> Hardware
+
 **This is an example** Windows client installation with audio device Behringer U-CONTROL UCA202.
 The following instructions might be similar with other audio devices.
 
