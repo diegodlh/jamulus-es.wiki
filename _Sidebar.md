@@ -16,7 +16,7 @@
 
 > #### [Windows](Server--Windows)
 
-> #### [Mac](Server--Mac)
+> #### [Mac](Server---Mac)
 
 > #### [Linux](Server---Linux)
 
