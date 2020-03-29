@@ -24,6 +24,6 @@
 
 ## More
 
-> #### [Configuration Options](Command-Line-Options) 
+> #### [Configuration](Command-Line-Options) 
 
 > #### [Tips & Tricks](Tips,-Tricks-&-More)
