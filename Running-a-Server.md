@@ -18,6 +18,10 @@ While having a [private server](Choosing-a-Server-Type) is ultimately the only w
 
 Please read the overview on [Server Types](Choosing-a-Server-Type). And if you are planning on running your server at home as opposed to on 3rd party host, be sure to read [Running a Server at Home](Running-a-Server-at-Home)
 
+Note also: When testing a public server, there is a common network routing issue which means you will likely NOT see your server in your client's server list. However, those outside your local network should be able to see it. When your server is visible to clients, you should see entries in your logs.
+
+Another issue is that Jamulus currently only supports the IPv4 protocol for server registration. If your internet router has a IPv6 address assigned to it, this may prevent your server being registered correctly.
+
 
 ## Server requirements
 
