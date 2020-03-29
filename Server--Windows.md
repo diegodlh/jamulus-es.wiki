@@ -1,1 +1,1 @@
-Coming soon.
+\> [Running a Server](Running-a-Server) \> Installing on Windows
