@@ -1,4 +1,4 @@
-\> [Home](Home) \> Using Jamulus
+[Home](Home) \> Using Jamulus
 
 ## You will need
 
