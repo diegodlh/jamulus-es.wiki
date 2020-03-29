@@ -1,4 +1,8 @@
 
+_Please ensure you have read the [server overview](Running-a-Server)_
+
+This guide has been tested on Ubuntu 18.04, but should also work for any Debian-based distribution using systemd. 
+
 ## Compile sources, create a user
 
 Get the sources from:
