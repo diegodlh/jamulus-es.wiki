@@ -5,11 +5,7 @@ This guide has been tested on Ubuntu 18.04, but should also work for any Debian-
 
 ## Compile sources, create a user
 
-Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to the sources:
-
-https://sourceforge.net/p/llcon/jamulus/ci/master/tree/ 
-
-Or clone with git:
+Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to get the sources, or clone with git:
 
 `git clone https://git.code.sf.net/p/llcon/jamulus llcon-jamulus`
 
