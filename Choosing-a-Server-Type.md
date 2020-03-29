@@ -22,6 +22,8 @@ A typical minimal configuration for a private server might look like this:
 
 `-n` The server will run in daemon mode and no GUI is started
 
+Windows users: See also this excellent [guide to running a private server](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/how-to-create-a-private-server-for-band-rehearsals/508642543044030/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) on Facebook.  
+
 
 ## Public mode
 To run the server and have it listed in the default central server:
