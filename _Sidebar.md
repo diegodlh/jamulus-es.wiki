@@ -1,6 +1,6 @@
 > **[Jamulus Wiki Home](Home)**	 
 
-## Client (playing music)
+## Client
 
 > #### [Software Manual](Software-Manual)	
 
