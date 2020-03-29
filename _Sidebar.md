@@ -1,4 +1,4 @@
-> **[Jamulus Wiki Home](Home)**	 
+> **[Wiki Home](Home)**	 
 
 ## Client
 
@@ -24,6 +24,6 @@
 
 ## More
 
-> #### [Command Line Options](Command-Line-Options) 
+> #### [Configuration Options](Command-Line-Options) 
 
-> #### [Tips, Tricks & 3rd Party](Tips,-Tricks-&-More)
+> #### [Tips & Tricks](Tips,-Tricks-&-More)
