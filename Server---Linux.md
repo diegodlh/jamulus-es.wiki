@@ -5,7 +5,7 @@ This guide has been tested on Ubuntu 18.04, but should also work for any Debian-
 
 ## Compile sources, create a user
 
-Get the sources from:
+Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to the sources:
 
 https://sourceforge.net/p/llcon/jamulus/ci/master/tree/ 
 
