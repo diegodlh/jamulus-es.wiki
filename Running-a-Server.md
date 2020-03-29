@@ -27,7 +27,7 @@ Another issue is that Jamulus currently only supports the IPv4 protocol for serv
 
 ## Server requirements
 
-The minimum internet connection speed for the server is 1 Mbps for up and downstream, and a very low ping time.
+The minimum internet connection speed for the server is 1 Mbps for up and downstream (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and a very low ping time.
 
 It is also recommended to have at least 1.6 GHz CPU frequency and 1 GB RAM.
 
