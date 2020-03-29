@@ -6,7 +6,7 @@ Much also depends on the clients' [hardware](https://github.com/corrados/jamulus
 
 For most people, connecting to somebody else's server showing a low ping time is enough.
 
-But of course, the more **public** servers we have around the world, the better!
+**But of course, the more **public** servers we have around the world, the better!**
 
 ### Q: What about preventing random people joining our jams?
 
