@@ -1,1 +1,1 @@
-Coming soon.
+[Home](Home) \> Tips, Tricks & More
