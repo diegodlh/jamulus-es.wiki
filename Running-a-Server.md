@@ -2,7 +2,7 @@
 
 ### Q: Will having my own server makes things better? 
 
-_**Maybe. But the capability of the server itself (and the network it's on) is not the main determinant of the quality of a Jamulus session.**_
+_**The capability of the server itself (and the network it's on) is not the main determinant of the quality of a Jamulus session.**_
 
 Much also depends on the clients' [hardware](https://github.com/corrados/jamulus/wiki/Hardware-Setup) and the networks that they are on. There is therefore no guarantee that you will achieve lower latency or better overall performance by having your own server. 
 
