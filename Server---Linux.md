@@ -1,7 +1,7 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Linux
 
 
-_Please ensure you have read the [server overview](Running-a-Server)_
+**_Please ensure you have read the [server overview](Running-a-Server)_**
 
 This guide has been tested on Ubuntu 18.04, but should also work for any Debian-based distribution using systemd. 
 
