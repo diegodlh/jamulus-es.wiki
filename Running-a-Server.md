@@ -12,7 +12,9 @@ For most people, connecting to somebody else's server showing a low ping time is
 
 ### Q: What about preventing random people joining our jams?
 
-While having a [private server](Choosing-a-Server-Type) is ultimately the only way to ensure this, you can have multiple bands playing on the same server by selectively muting people you don't want to hear. Note also the "new client level" in the Jamulus settings, which means you can silence new connections to that server. 
+While having a [private server](Choosing-a-Server-Type) is ultimately the only way to ensure this, you can have multiple bands playing on the same server by selectively muting people you don't want to hear. 
+
+Note also the "new client level" in the Jamulus settings, which means you can silence new connections to that server. 
 
 ## Before you start
 
