@@ -8,7 +8,7 @@ For most people, connecting to somebody else's server showing a low ping time is
 
 But of course, the more **public** servers we have around the world, the better!
 
-### Before you start
+## Before you start
 
 Please read the overview on [Server Types](Choosing-a-Server-Type), and if you are planning on running your server at home as opposed to on 3rd party host, also be sure to read [Running a Server at Home](Running-a-Server-at-Home)
 
@@ -16,14 +16,14 @@ Please read the overview on [Server Types](Choosing-a-Server-Type), and if you a
 ***
 
 
-### Server requirements
+## Server requirements
 
 The minimum internet connection speed for the server is 1 Mbps for up and downstream, and a very low ping time.
-It is recommended to have at least 1.6 GHz CPU frequency and 1 GB RAM.
-The Jamulus server can run on all supported operating systems (Windows, MacOS and Linux). 
+
+It is also recommended to have at least 1.6 GHz CPU frequency and 1 GB RAM.
 
 
-# Installation
+## Setting up a server
 
 [Windows](https://github.com/corrados/jamulus/wiki/Server--Windows)
 
