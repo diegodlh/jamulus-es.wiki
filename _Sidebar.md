@@ -1,5 +1,3 @@
-> **[Wiki Home](Home)**	 
-
 ## Client
 
 > #### [Using Jamulus](Software-Manual)	
