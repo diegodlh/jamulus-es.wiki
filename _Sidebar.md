@@ -2,7 +2,7 @@
 
 ## Client
 
-> #### [Software Manual](Software-Manual)	
+> #### [Using Jamulus](Software-Manual)	
 
 > #### [Hardware Setup](Hardware-Setup)
 
