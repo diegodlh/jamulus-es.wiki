@@ -1,3 +1,5 @@
+\> [Running a Server](Running-a-Server) \> Server Types
+
 **You can run your server in one of three "modes":**
 
 ### Private
