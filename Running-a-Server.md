@@ -8,6 +8,10 @@ For most people, connecting to somebody else's server showing a low ping time is
 
 But of course, the more **public** servers we have around the world, the better!
 
+### Before you start
+
+Please read the overview on [Server Types](Choosing-a-Server-Type), and if you are planning on running your server at home as opposed to on 3rd party host, also be sure to read [Running a Server at Home](Running-a-Server-at-Home)
+
 
 ***
 
