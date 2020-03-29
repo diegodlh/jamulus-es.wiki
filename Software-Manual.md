@@ -2,7 +2,7 @@
 
 1. A PC (either Windows 10, MacBook/iMac or Linux)
 
-1. Either a microphone in the PC, or a socket on the side/back to plug an external microphone in
+1. Either a microphone in the PC, or a socket on the side/back to plug a microphone in
 
 1. Headphones (otherwise you will probably get echo or feedback)
 
