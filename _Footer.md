@@ -1,4 +1,3 @@
-***
 ### [Download Jamulus](https://sourceforge.net/projects/llcon/files/)
 
 For Windows, Macintosh and Linux
