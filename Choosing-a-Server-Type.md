@@ -46,4 +46,4 @@ As public mode, but with `-e localhost` and `-g` to send ping messages to the se
 
 ***
 
-See also [Command Line Options](https://github.com/corrados/jamulus/wiki/Command-Line-Options) for other parameters you can set.
+See also [Command Line Options](Command-Line-Options) for other parameters you can set.
