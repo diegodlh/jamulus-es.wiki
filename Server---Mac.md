@@ -18,7 +18,6 @@ Hit return to start the server.
 
 You can stop the server by typing CTRL+C.
 
-Note that Jamulus is not designed to run as both a server and a client on the same machine. 
 
 ***
 
