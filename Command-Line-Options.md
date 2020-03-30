@@ -4,7 +4,7 @@ The Jamulus process can be controlled using these options on the command line. E
 
 For example on Windows to enable logging: right-click on the Jamulus shortcut and choosing "Properties" > Target. Add the necessary option(s):
 
-`"C:\Program Files (x86)\Jamulus\Jamulus.exe -l 'C:\Users\Joe\Documents\jamulus.log'"`
+`"C:\Program Files (x86)\Jamulus\Jamulus.exe -l 'C:\Users\Kate\Documents\jamulus.log'"`
 
 
 
