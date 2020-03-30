@@ -1,6 +1,6 @@
 [Home](Home) \> [Using Jamulus](Software-Manual) \> Hardware
 
-For the Jamulus software to run stable it is recommended to use a PC with at least 1.5 GHz CPU frequency.
+**For the Jamulus software to run stable it is recommended to use a PC with at least 1.5 GHz CPU frequency.**
 
 **Windows users**: It is recommended to use a sound card with a native ASIO driver. This ensures the lowest possible latencies (or you can try using a [free ASIO driver](http://www.asio4all.org) instead)
 
