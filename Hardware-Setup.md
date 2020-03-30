@@ -1,8 +1,16 @@
 [Home](Home) \> [Using Jamulus](Software-Manual) \> Hardware
 
-**For the Jamulus software to run stable it is recommended to use a PC with at least 1.5 GHz CPU frequency.**
+**For the Jamulus software to run stable it is recommended to use a PC with at least 1.5GHz CPU frequency.**
 
 **Windows users**: It is recommended to use a sound card with a native ASIO driver. This ensures the lowest possible latencies (or you can try using a [free ASIO driver](http://www.asio4all.org) instead)
+
+Note that **you must mute your direct signal** and only hear your instrument signal coming back from the server. Otherwise you will not be in sync with the other musicians.
+
+When using a microphone while playing your other instrument, you can use a stereo audio input signal in your settings where one channel is connected to the instrument and the other channel is connected to a microphone signal. On the microphone channel an optional reverberation effect can be applied.
+
+
+***
+
 
 Sound cards which are tested and verified to work well with the Jamulus software are:
 
@@ -13,10 +21,6 @@ Sound cards which are tested and verified to work well with the Jamulus software
 * Behringer UCA202 (USB audio)
 
 * Behringer XENYX 502 (USB audio)
-
-The Jamulus software is designed to support stereo inputs for the following purpose: 
-
-Use a stereo audio input signal where one channel is connected to the instrument and the other channel is connected to a microphone signal. On the microphone channel an optional reverberation effect can be applied.
 
 ## Example Setup
 
