@@ -11,7 +11,7 @@
 
 ## Highly recommended: an audio interface
 
-To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface than than your built-in sound card: a box that you can plug your instrument(s) into. Connects to your PC usually via USB. See [this example](Hardware-Setup).
+To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [this example](Hardware-Setup).
 
 ## Minimise interruptions!
 
