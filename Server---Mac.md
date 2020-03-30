@@ -16,6 +16,6 @@ After installing Jamulus, you can run it in your chosen [server mode](Choosing-a
 
 Hit return to start the server. 
 
-If using the `-n` option, the process will run in the background (as a daemon). You will need to stop/restart it using the [method of your choice](https://setapp.com/how-to/how-to-view-and-kill-processes-on-mac).
+You can stop the server by typing CTRL+C.
 
 Note that it is possible, but not recommended for performance reasons, to run both a server and a client on the same machine.
