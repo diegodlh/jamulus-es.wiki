@@ -4,13 +4,14 @@
 
 ## Operating a central Jamulus server behind a NAT (network router)
 
-\** **Do not do the following if you intend to run your server in [Public Mode](Choosing-a-Server-Type). In that case the NAT port is opened automatically.** \**
+**Do not do the following if you intend to run your server in [Public Mode](Choosing-a-Server-Type).**
+(The NAT port is opened automatically).
 
 If a Jamulus central server is operated behind a NAT (network router), a port forwarding to the computer running the Jamulus server software has to be setup in the router. 
 
 **The default port for the current version of the Jamulus software is UDP 22124.**
 
-You have to open your firewall for the UDP (not TCP) protocol for the _destination port_ you run Jamulus server with.
+You have to open your firewall for the UDP (not TCP) protocol for the port you run Jamulus server with.
 
 
 E.g., for a Linksys router, this setting can be found in the following settings dialog:
