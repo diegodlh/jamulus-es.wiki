@@ -120,3 +120,7 @@ You can now also control Jamulus with the `service` command. For example:
 shows whether Jamulus is running OK, and the last few lines of the log (where you will see connections recorded).  
 
 To follow the logs, use `journalctl -u jamulus.service -f`  or `journalctl -u jamulus.service --since "1 hour ago"`for example.
+
+***
+
+See also [Command Line Options](Command-Line-Options) for other parameters you can set.
