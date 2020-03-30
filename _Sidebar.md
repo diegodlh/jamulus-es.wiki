@@ -12,16 +12,6 @@
 
 > #### [Running at Home](Running-a-Server-at-Home)
 
-**Installation & Setup**
-
-> #### [Windows](Server--Windows)
-
-> #### [Mac](Server---Mac)
-
-> #### [Linux](Server---Linux)
-
-> #### [Raspberry-Pi](Server---Raspberry-Pi)
-
 ## More
 
 > #### [Configuration](Command-Line-Options) 
