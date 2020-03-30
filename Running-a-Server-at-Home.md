@@ -8,9 +8,10 @@
 
 If a Jamulus central server is operated behind a NAT (network router), a port forwarding to the computer running the Jamulus server software has to be setup in the router. 
 
-The default port for the current version of the Jamulus software is UDP 22124.
+**The default port for the current version of the Jamulus software is UDP 22124.**
 
 You have to open your firewall for the UDP (not TCP) protocol for the port you run Jamulus server with.
+
 
 E.g., for a Linksys router, this setting can be found in the following settings dialog:
 
