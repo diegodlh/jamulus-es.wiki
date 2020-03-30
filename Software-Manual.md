@@ -28,3 +28,5 @@ For Windows users, simply download and run the installer.
 ## Using Jamulus
 
 Please see the [Jamulus Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md).
+
+![Screenshot](https://github.com/corrados/jamulus/blob/master/src/res/homepage/main.jpg)
