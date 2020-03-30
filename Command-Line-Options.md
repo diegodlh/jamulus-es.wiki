@@ -28,10 +28,10 @@ For example on Windows to enable logging: right-click on the Jamulus shortcut an
 |           |                  | [server1 city]; ...                                                         |
 |           |                  | [server1 country as QLocale ID]; ...                                        |
 |           |                  | [server2 address]; ... (server only)                                        |
-| -p        | --port           | local port number (server only)                                             |
+| -p        | --port           | local udp port number. default is 22124 (server only)                                             |
 | -R        | --recording      | enables recording and sets directory to contain recorded jams (server only) |
 | -s        | --server         | start server                                                                |
-| -u        | --numchannels    | maximum number of channels (server only)                                    |
+| -u        | --numchannels    | maximum number of channels. default 10, max 50 (server only)                                    |
 | -w        | --welcomemessage | welcome message on connect (server only)                                    |
 | -y        | --history        | enable connection history and set file name (server only)                   |
 | -D        | --histdays       | number of days of history to display (server only)                          |
