@@ -4,7 +4,7 @@ For Windows, Macintosh and Linux
 
 ***
 
-* Get help with the [Jamulus Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md)
+* Get detailed help with the [Jamulus Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md)
 
 * Got a question or problem not covered here? Try the [discussions forums](https://sourceforge.net/p/llcon/discussion/)
 
