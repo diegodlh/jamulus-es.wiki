@@ -4,7 +4,7 @@
 
 After installing Jamulus, you can run it in your chosen [server mode](Choosing-a-Server-Type) using the [Terminal program](https://www.macworld.co.uk/how-to/mac-software/how-use-terminal-on-mac-3608274/).
 
-1. First, quit Jamulus if it already running.
+1. First, quit Jamulus if it is already running.
 
 1. Start a Terminal session.
 
