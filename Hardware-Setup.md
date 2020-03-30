@@ -4,7 +4,7 @@
 
 **Windows users**: It is recommended to use a sound card with a native ASIO driver. This ensures the lowest possible latencies (or you can try using a [free ASIO driver](http://www.asio4all.org) instead)
 
-Note that **you must mute your direct signal** and only hear your instrument signal coming back from the server. Otherwise you will not be in sync with the other musicians.
+Note that you must mute your direct signal and **only hear your instrument signal coming back from the server**. Otherwise you will not be in sync with the other musicians.
 
 When using a microphone while playing your other instrument, you can use a stereo audio input signal in your settings where one channel is connected to the instrument and the other channel is connected to a microphone signal. On the microphone channel an optional reverberation effect can be applied.
 
