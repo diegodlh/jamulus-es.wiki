@@ -32,7 +32,7 @@ The minimum internet connection speed for the server is 1 Mbps for up and downst
 It is also recommended to have at least 1.6 GHz CPU frequency and 1 GB RAM.
 
 
-## Setting up a server
+## How to set up a server
 
 [Windows](https://github.com/corrados/jamulus/wiki/Server--Windows)
 
