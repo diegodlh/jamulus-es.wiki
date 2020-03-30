@@ -30,13 +30,11 @@ A typical minimal configuration for a private server might look like this:
 ## Public mode
 To run the server and have it listed in the default central server:
 
-`Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;Akhetaten;82" -w "Thanks for connecting!"`
+`Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;yourCity;[country ID]"`
 
 `-e` The central server address
 
 `-o` The set the name, city and country information, separated by semicolons
-
-`-w` An optional welcome message which shows when first connecting to the server
 
 The format for the `-o` option is: `[name];[city];[country as QLocale ID]`:
 
