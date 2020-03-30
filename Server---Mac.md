@@ -12,7 +12,7 @@ After installing Jamulus, you can run it in your chosen [server mode](Choosing-a
 
 `/Applications/Jamulus.app/Contents/MacOS/Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;Akhetaten;82" -w "Thanks for connecting"`
 
-**Note**: _Some characters in the -w text may cause problems (eg exclamation points or question marks). It's best to avoid these._
+**Note**: _Some characters in the `-w` text may cause problems (eg exclamation points or question marks). It's best to avoid these._
 
 Hit return to start the server. 
 
