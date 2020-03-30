@@ -25,9 +25,9 @@ Note also: When testing a public server, there is a common network routing issue
 Another issue is that Jamulus currently only supports the IPv4 protocol for server registration. If your internet router has a IPv6 address assigned to it, this may prevent your server being registered correctly.
 
 
-## Server requirements
+## Requirements
 
-The minimum internet connection speed for the server is 1 Mbps for up and downstream (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and a very low ping time.
+The minimum internet connection speed for the server is 1Mbps for up and downstream, but 5Mbps is recommended (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and a very low ping time.
 
 It is also recommended to have at least 1.6 GHz CPU frequency and 1 GB RAM.
 
