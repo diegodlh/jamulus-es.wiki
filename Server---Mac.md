@@ -8,7 +8,7 @@ After installing Jamulus, you can run it in your chosen [server mode](Choosing-a
 
 1. Start a Terminal session.
 
-1. If you put the Jamulus application in your Applications folder when you installed it, you can run the following command:
+1. If you put the Jamulus application in your Applications folder when you installed it, the path to it should be `/Applications/Jamulus`, so you can run the following command:
 
 `/Applications/Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;Akhetaten;82" -w "Thanks for connecting!"`
 
