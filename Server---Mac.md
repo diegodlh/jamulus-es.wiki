@@ -10,7 +10,7 @@ After installing Jamulus, you can run it in your chosen [server mode](Choosing-a
 
 1. If you put the Jamulus application in your Applications folder when you installed it, the path to it should be `/Applications/Jamulus`, so you can run the following command:
 
-`/Applications/Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;Akhetaten;82" -w "Thanks for connecting!"`
+`/Applications/Jamulus.app/Contents/MacOS/Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;Akhetaten;82" -w "Thanks for connecting"`
 
 Hit return to start the server. 
 
