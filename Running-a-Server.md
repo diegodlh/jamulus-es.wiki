@@ -20,7 +20,7 @@ Note also the "new client level" in the Jamulus settings, which means you can si
 
 Please read the overview on [Server Types](Choosing-a-Server-Type). And if you are planning on running your server at home as opposed to on 3rd party host, be sure to read [Running a Server at Home](Running-a-Server-at-Home)
 
-## Points to note
+### Points to note
 
 * Minimum Internet connection speed for the server is 1Mbps up and downstream, but 5Mbps is recommended (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and a very low ping time.
 
@@ -33,7 +33,7 @@ Please read the overview on [Server Types](Choosing-a-Server-Type). And if you a
 * While you can run both a server and a client on the same machine (but see warning about performance above), you should not run more than one client.
 
 
-## How to set up a server
+## Server installation guides
 
 [Windows](https://github.com/corrados/jamulus/wiki/Server--Windows)
 
