@@ -30,7 +30,7 @@ Please read the overview on [Server Types](Choosing-a-Server-Type). And if you a
 
 * Jamulus currently only supports the IPv4 protocol for server registration. If your internet router has a IPv6 address assigned to it, this may prevent your server being registered correctly.
 
-* While you can run both a server and a client on the same machine (although this might affect performance), you should not run more than one client on the same machine.
+* While you can run both a server and a client on the same machine (although this might affect performance), you should not run more than one client on that machine.
 
 
 ## Server installation guides
