@@ -35,11 +35,12 @@ The following instructions might be similar with other audio devices.
 
 In the future, always use the same USB port for the audio device. 
 
-Download and install the [Behringer U-CONTROL UCA202 device driver](https://www.behringer.com/Categories/Behringer/Computer-Audio/Interfaces/UCA202/p/P0484/Downloads). Follow the installation instructions in the README file and the installer software.
+**Windows users**: Download and install the [free ASIO sound driver](http://www.asio4all.org)
+
 
 ### 2. Start Jamulus
 
-Open the general settings page and make sure you are using the Behringer audio device driver. You can push the ASIO setup button to see the Behringer device control panel - the standard settings work fine.
+Configure Jamulus to use the correct sound setup (see [this excellent guide](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) on Facebook). 
 
 Make sure you have switched off the monitor button on your Behringer U-CONTROL UCA202 (otherwise you will hear both the original sound you are sending to the Jamulus server as well as the returning sound, and may get feedback).
 
