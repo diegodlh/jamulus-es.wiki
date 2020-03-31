@@ -13,7 +13,7 @@ For example, on Windows to enable recording with the `-R` option: right-click on
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a        |--servername     | Server name, required for HTML status (server only)                         |
 |-c        |--connect        | Connect to given server address on startup (client only)                    |
-|-e        |--centralserver  | Address of the central server (if not jamulus.fischvolk.de) (server only)                                 |
+|-e        |--centralserver  | Central server Address (normally `jamulus.fischvolk.de`) (server only)                                 |
 |-g        |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
 |-h,-?    |--help           | This help text                                                              |
 |-i        |--inifile        | Initialization file name (client only)                                      |
@@ -32,7 +32,7 @@ For example, on Windows to enable recording with the `-R` option: right-click on
 |-R        |--recording      | Enables recording and sets directory to contain recording (server only) 
 | | | _Recording stops when server stops (last person leaves)_  |
 |-s        |--server         | Start in server mode                                                               |
-|-u        |--numchannels    | Maximum number of channels. default 10, max 50 (server only)                                    |
+|-u        |--numchannels    | Maximum number of channels. Default is 10, max 50 (server only)                                    |
 |-w        |--welcomemessage | Welcome message on connect (server only)                                    |
 |-y        |--history        | Enable connection history and set file name (server only)                   |
 |-D        |--histdays       | Number of days of history to display (server only)                          |
