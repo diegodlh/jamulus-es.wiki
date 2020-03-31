@@ -8,7 +8,7 @@ In public mode, the NAT port is opened automatically.
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
-## Operating a Jamulus server behind a home network router
+## Operating a private server behind a home network router
 
 ### Port forwarding
 
