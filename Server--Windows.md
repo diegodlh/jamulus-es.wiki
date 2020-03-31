@@ -10,3 +10,7 @@ If you do not want to register your server at the official central server (so th
 
 If you want the server to be started automatically on each Windows start, enable the corresponding check box. 
 
+
+***
+
+_Maintenance note: This guide duplicates that provided in the [sources](https://github.com/corrados/jamulus/blob/master/servermanual.md), but is included here for ease of navigation._
