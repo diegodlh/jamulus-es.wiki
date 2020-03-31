@@ -13,4 +13,4 @@ If you want the server to be started automatically on each Windows start, enable
 
 ***
 
-_Maintenance note: This guide duplicates that provided in the [sources](https://github.com/corrados/jamulus/blob/master/servermanual.md), but is included here for ease of navigation._
+_Maintainers note: This guide duplicates that provided in the [sources](https://github.com/corrados/jamulus/blob/master/servermanual.md), but is included here for ease of navigation._
