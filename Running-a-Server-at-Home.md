@@ -1,11 +1,14 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Running at Home
 
-**_Please ensure you have read the [server overview](Running-a-Server)_**
+**DO NOT DO THE FOLLOWING if you intend to run your server in [Public Mode](Choosing-a-Server-Type).**
+(The NAT port is opened automatically).
+
+***
 
 ## Operating a central Jamulus server behind a NAT (network router)
 
-**Do not do the following if you intend to run your server in [Public Mode](Choosing-a-Server-Type).**
-(The NAT port is opened automatically).
+**_Please ensure you have read the [server overview](Running-a-Server)_**
+
 
 If a Jamulus central server is operated behind a NAT (network router), a port forwarding to the computer running the Jamulus server software has to be setup in the router. 
 
