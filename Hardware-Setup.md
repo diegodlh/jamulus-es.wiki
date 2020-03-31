@@ -26,7 +26,7 @@
 
 ## Example Setup
 
-This is an example Windows client installation with audio device Behringer U-CONTROL UCA202.
+This is an example Windows client installation with audio device [Behringer U-CONTROL UCA202](https://www.amazon.com/Behringer-U-Phono-UFO202-Audiophile-Interface/dp/B002GHBYZ0).
 The following instructions might be similar with other audio devices.
 
 **The exact method of connecting your instrument will of course vary depending on your hardware.**
