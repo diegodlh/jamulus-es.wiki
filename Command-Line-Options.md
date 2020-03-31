@@ -15,7 +15,7 @@ For example, on Windows to enable recording with the `-R` option: right-click on
 |-c        |--connect        | Connect to given server address on startup (client only)                    |
 |-e        |--centralserver  | Address of the central server (if not jamulus.fischvolk.de) (server only)                                 |
 |-g        |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
-|-h, -?    |--help           | This help text                                                              |
+|-h or -?    |--help           | This help text                                                              |
 |-i        |--inifile        | Initialization file name (client only)                                      |
 |-j        |--nojackconnect  | Disable auto Jack connections (client only)                                 |
 |-l        |--log            | Enable logging, set file name                                               |
