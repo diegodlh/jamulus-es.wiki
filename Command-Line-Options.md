@@ -11,29 +11,30 @@ For example on Windows to enable recording: right-click on the Jamulus shortcut 
 
 |  |              |                                                                             |
 |-----------|------------------|-----------------------------------------------------------------------------|
-| -a        | --servername     | Server name, required for HTML status (server only)                         |
-| -c        | --connect        | Connect to given server address on startup (client only)                    |
-| -e        | --centralserver  | Address of the central server (if not jamulus.fischvolk.de) (server only)                                 |
-| -g        | --pingservers    | Ping servers in list to keep NAT port open (central server only)            |
-| -h, -?    | --help           | This help text                                                              |
-| -i        | --inifile        | Initialization file name (client only)                                      |
-| -j        | --nojackconnect  | Disable auto Jack connections (client only)                                 |
-| -l        | --log            | Enable logging, set file name                                               |
-| -L        | --licence        | A licence must be accepted on a new connection (server only)                |
-| -m        | --htmlstatus     | Enable HTML status file, set file name (server only)                        |
-| -n        | --nogui          | Disable GUI                                                                 |
-| -o        | --serverinfo     | Server location details in the format:                                      |
-|           |                  | [name];[city];[[country as QLocale ID]( https://doc.qt.io/qt-5/qlocale.html#Country-enum)]; ...                                  |
-|           |                  | [server1 address];[server1 name]; ...                                       |
-|           |                  | [server1 city]; ...                                                         |
-|           |                  | [server1 country as QLocale ID]; ...                                        |
-|           |                  | [server2 address]; ... (server only)                                        |
-| -p        | --port           | Local udp port number. default is 22124 (server only)                                             |
-| -R        | --recording      | Enables recording and sets directory to contain recording. Recording stops when server stops (last person leaves) (server only) |
-| -s        | --server         | Start in server mode                                                               |
-| -u        | --numchannels    | Maximum number of channels. default 10, max 50 (server only)                                    |
-| -w        | --welcomemessage | Welcome message on connect (server only)                                    |
-| -y        | --history        | Enable connection history and set file name (server only)                   |
-| -D        | --histdays       | Number of days of history to display (server only)                          |
-| -z        | --startminimized | Start minimizied (server only)                                              |
-|           | --ctrlmidich     | MIDI controller channel to listen on (client only)                             |
+|-a        |--servername     | Server name, required for HTML status (server only)                         |
+|-c        |--connect        | Connect to given server address on startup (client only)                    |
+|-e        |--centralserver  | Address of the central server (if not jamulus.fischvolk.de) (server only)                                 |
+|-g        |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
+|-h, -?    |--help           | This help text                                                              |
+|-i        |--inifile        | Initialization file name (client only)                                      |
+|-j        |--nojackconnect  | Disable auto Jack connections (client only)                                 |
+|-l        |--log            | Enable logging, set file name                                               |
+|-L        |--licence        | A licence must be accepted on a new connection (server only)                |
+|-m        |--htmlstatus     | Enable HTML status file, set file name (server only)                        |
+|-n        |--nogui          | Disable GUI                                                                 |
+|-o        |--serverinfo     | Server location details in the format (see also [QLocale](https://doc.qt.io/qt-5/qlocale.html#Country-enum)): (server only)                                      |
+|           |                  | `[name];[city];[[country as QLocale ID]];` ...                                  |
+|           |                  | `[server1 address];[server1 name]; ... `                                      |
+|           |                  | `[server1 city]; ...`                                                         |
+|           |                  | `[server1 country as QLocale ID]; ... `                                       |
+|           |                  | `[server2 address]; ...`                                         |
+|-p        |--port           | Local udp port number. default is 22124 (server only)                                             |
+|-R        |--recording      | Enables recording and sets directory to contain recording (server only) 
+| | | _Recording stops when server stops (last person leaves)_  |
+|-s        |--server         | Start in server mode                                                               |
+|-u        |--numchannels    | Maximum number of channels. default 10, max 50 (server only)                                    |
+|-w        |--welcomemessage | Welcome message on connect (server only)                                    |
+|-y        |--history        | Enable connection history and set file name (server only)                   |
+|-D        |--histdays       | Number of days of history to display (server only)                          |
+|-z        |--startminimized | Start minimizied (server only)                                              |
+|           |--ctrlmidich     | MIDI controller channel to listen on (client only)                             |
