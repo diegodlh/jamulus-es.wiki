@@ -2,9 +2,9 @@
 
 While the most common functions in Jamulus can be set using the GUI, Jamulus can also be controlled using these options on the command line. Exactly how you do this will depend on your operating system. 
 
-For example on Windows to enable logging: right-click on the Jamulus shortcut and choosing "Properties" > Target. Add the necessary option(s):
+For example on Windows to enable recording: right-click on the Jamulus shortcut and choosing "Properties" > Target. Add the necessary option(s):
 
-`"C:\Program Files (x86)\Jamulus\Jamulus.exe -l 'C:\Users\Kate\Documents\jamulus.log'"`
+`"C:\Program Files (x86)\Jamulus\Jamulus.exe -R 'C:\Users\Kate\Documents\Jam Recordings'"`
 
 
 
