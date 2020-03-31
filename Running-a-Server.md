@@ -22,7 +22,7 @@ Please read the overview on [Server Types](Choosing-a-Server-Type). And if you a
 
 ### Points to note
 
-* Minimum Internet connection speed for the server is 1Mbps up and downstream, but 5Mbps is recommended if you are running a server at home (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and a very low ping time.
+* Minimum Internet connection speed for the server is 200kByte/s up and downstream, but at least 1Mbps is recommended if you are running a server at home (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and ping times not exceed 40ms average.
 
 * The server should have at least 1.6GHz CPU frequency and 1GB RAM.
 
