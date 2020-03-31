@@ -4,7 +4,7 @@
 
 
 
-## If you are new to Jamulus, [start here](Software-Manual)
+## To get playing with Jamulus, [start here](Software-Manual)
 
 
 
