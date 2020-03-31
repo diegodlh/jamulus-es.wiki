@@ -67,8 +67,7 @@ IOSchedulingPriority=0
 
 ExecStart=/usr/local/bin/llcon-jamulus/Jamulus -s -n \
       -e "jamulus.fischvolk.de" \
-      -o "yourServerName;Akhetaten;82" \
-      -w "Thanks for connecting!"
+      -o "youerServerName;yourCity;[country ID]"
 
 Restart=on-failure
 RestartSec=30
