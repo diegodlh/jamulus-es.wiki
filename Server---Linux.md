@@ -47,7 +47,7 @@ Once you have decided which mode you want your server to run in, use systemd to 
 
 Create a systemd unit file that will start the server at boot time (thanks to [David Harrold](https://sourceforge.net/u/dkxl/profile/) for this). 
 
-The unit file applies high priority CPU and I/O scheduling to the server process. This is optional but reccommended. Note also that the server log entries will go to journalctl (use [journald](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs) to see it ). 
+The unit file applies high priority CPU and I/O scheduling to the server process. This is optional (and may be ignored on some hosts) but recommended. Note also that the server log entries will go to journalctl (use [journald](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs) to see it ). 
 
 
 ~~~
@@ -111,7 +111,7 @@ Mar 26 11:52:35 oddjob jamulus[1308]: - server mode chosen
 Mar 26 11:52:35 oddjob jamulus[1308]: - no GUI mode chosen
 Mar 26 11:52:35 oddjob jamulus[1308]: - HTML status file name: /var/www/html/jamulus/stat1.dat
 Mar 26 11:52:35 oddjob jamulus[1308]: - central server: jamulus.fischvolk.de
-Mar 26 11:52:35 oddjob jamulus[1308]: - server info: yourServerName;Akhetaten;224
+Mar 26 11:52:35 oddjob jamulus[1308]: - server info: yourServerName;yourCity;[country ID]
 Mar 26 11:52:35 oddjob jamulus[1308]: - welcome message: Thanks for connecting!
 Mar 26 11:52:35 oddjob jamulus[1308]:  *** Jamulus, Version 3.4.4cvs
 Mar 26 11:52:35 oddjob jamulus[1308]:  *** Internet Jam Session Software
