@@ -3,7 +3,16 @@
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
-This guide has been tested on Ubuntu 18.04, but should also work for any Debian-based distribution using systemd. 
+
+# Running a server with the GUI
+
+If you plan to run a server on your desktop machine, you can refer to [the Macintosh instructions](Server---Mac), altering the path to Jamulus accordingly.
+
+# Running a "headless" server 
+
+If you want to run Jamulus as a "pure" server on hardware without audio (eg on a 3rd party/cloud host)
+
+**NOTE**: This guide has been written for Ubuntu/Debian distributions using systemd.
 
 ## Compile sources, create a user
 
@@ -13,7 +22,7 @@ Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tr
 
 It doesn’t matter where you put the sources for now, you can move the directory to a permanent place later.
 
-Install the dependent (Ubuntu/Debian) packages:
+Install the dependent packages:
 
 `sudo apt-get install build-essential libqt4-dev`
 
