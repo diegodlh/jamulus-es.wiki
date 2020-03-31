@@ -1,7 +1,8 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Running at Home
 
-**DO NOT DO THE FOLLOWING if you intend to run your server in [Public Mode](Choosing-a-Server-Type).**
-(The NAT port is opened automatically).
+**DO NOT DO THE FOLLOWING IF YOU ARE RUNNING YOUR SERVER IN [PUBLIC MODE](Choosing-a-Server-Type).**
+
+In public mode, the NAT port is opened automatically.
 
 ***
 
