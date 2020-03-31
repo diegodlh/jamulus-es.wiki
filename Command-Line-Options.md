@@ -29,8 +29,7 @@ For example, on Windows to enable recording with the `-R` option: right-click on
 |    |                  | `[server1 country as QLocale ID]; ... `                                       |
 |    |                  | `[server2 address]; ...`                                         |
 |-p |--port           | Local udp port number. default is 22124 (server only)                                             |
-|-R  |--recording      | Enables recording and sets directory to contain recording (server only) 
-| | | _Recording stops when server stops (last person leaves)_  |
+|-R  |--recording      | Enables recording and sets directory to contain recording. Recording stops when server stops (last person leaves) (server only) 
 |-s |--server         | Start in server mode                                                               |
 |-u |--numchannels    | Maximum number of channels. Default is 10, max 50 (server only)                                    |
 |-w |--welcomemessage | Welcome message on connect (server only)                                    |
