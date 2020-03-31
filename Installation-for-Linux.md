@@ -1,3 +1,3 @@
 [Home](Home) \> [Using Jamulus](Software-Manual) \> Linux installation
 
-Coming soon!
+Please see this [overview of the installation process](https://github.com/corrados/jamulus/blob/master/INSTALL.md). 
