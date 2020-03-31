@@ -5,19 +5,16 @@
 
 ***
 
-## Operating a central Jamulus server behind a NAT (network router)
+## Operating a Jamulus server behind a home network router
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
 
-If a Jamulus central server is operated behind a NAT (network router), a port forwarding to the computer running the Jamulus server software has to be setup in the router. 
+Normally, people from outside your home network cannot see things inside it. So if you want to operate a Jamulus server at home, you need to open a hole in your router to let Jamulus clients connect to it. 
 
-**The default port for the current version of the Jamulus software is UDP 22124.**
+**The default port for the current version of the Jamulus software is UDP (not TCP) port 22124.**
 
-You have to open your firewall for the UDP (not TCP) protocol for the port you run Jamulus server with.
-
-
-E.g., for a Linksys router, this setting can be found in the following settings dialog:
+Here's an example of the port forwarding settings in a Linksys router:
 
 ![Linksys screenshot](http://llcon.sourceforge.net/images/Linksysportforwarding.jpg)
 
