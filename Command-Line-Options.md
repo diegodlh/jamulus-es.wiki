@@ -2,7 +2,7 @@
 
 While the most common functions in Jamulus can be set using the GUI, Jamulus can also be controlled using these options on the command line. Exactly how you do this will depend on your operating system. 
 
-For example on Windows to enable recording: right-click on the Jamulus shortcut and choose "Properties" > Target. Add the necessary arguments to Jamulus.exe:
+For example, on Windows to enable recording with the `-R` option: right-click on the Jamulus shortcut and choose "Properties" > Target. Add the necessary arguments to Jamulus.exe:
 
 `"C:\Program Files (x86)\Jamulus\Jamulus.exe -R 'C:\Users\Kate\Documents\Jam Recordings'"`
 
