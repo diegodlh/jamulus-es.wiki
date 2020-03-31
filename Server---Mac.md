@@ -10,13 +10,11 @@ After installing Jamulus, you can run it in your chosen [server mode](Choosing-a
 
 1. You will need to know the full path to the Jamulus application (example below) so that you can run the following command. It must be all on one line:
 
-`/Applications/Jamulus.app/Contents/MacOS/Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;yourCity;[country ID]" &`
-
-**Note**: _Some characters in the `-w` text may cause problems (eg exclamation points or question marks). It's best to avoid these._
+`/Applications/Jamulus.app/Contents/MacOS/Jamulus -s &`
 
 Hit return to start the server. 
 
-You can stop the server by typing CTRL+C.
+You can stop the server by quitting the server window, or by typing CTRL+C in the Terminal.
 
 
 ***
