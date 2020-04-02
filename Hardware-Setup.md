@@ -24,7 +24,9 @@
 
 * Behringer XENYX 502 (USB audio)
 
-## Example Setup
+# Example Setups
+
+## Simple audio interface connection
 
 This is an example Windows client installation with audio device [Behringer U-CONTROL UCA202](https://www.amazon.com/Behringer-U-Phono-UFO202-Audiophile-Interface/dp/B002GHBYZ0).
 The following instructions might be similar with other audio devices.
@@ -51,3 +53,10 @@ Connect your instrument to the input plugs of the Behringer U-CONTROL UCA202. Pl
 ### 4. Connect to a Jamulus server.
 
 Have fun!
+
+## Other examples
+
+This video documents a [live jam session](https://youtu.be/c8838jS2g3U). I am using a Lexicon Omega USB audio card on a 2009 Mac Mini. My bandmates all use Windows 10 and have Behringer audio cards, e.g. the Behringer Xenyx 1204USB. My internet connection is 10 Mbps down / 1 Mbps upstream via DSL.
+
+
+
