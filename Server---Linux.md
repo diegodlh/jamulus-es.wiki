@@ -37,7 +37,7 @@ Now compile the sources with the following commands (may take several minutes to
 `make`
 
 
-Move the directory to a permanent position. The rest of this guide assumes you are using  `/usr/local/bin/llcon-jamulus`
+Move the Jamulus binary to a permanent location. The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`
 
 Create a non-privileged system user for the server to run as (will run as user jamulus, group nogroup):
 
@@ -67,7 +67,7 @@ Nice=-20
 IOSchedulingClass=realtime
 IOSchedulingPriority=0
 
-ExecStart=/usr/local/bin/llcon-jamulus/Jamulus -s -n \
+ExecStart=/usr/local/bin/Jamulus -s -n \
       -e "jamulus.fischvolk.de" \
       #### Modify this for your circumstances ####
       -o "yourServerName;yourCity;[country ID]"
@@ -106,7 +106,7 @@ You should see something like this:
  Main PID: 1308 (Jamulus)
     Tasks: 2 (limit: 4915)
    CGroup: /system.slice/jamulus.service
-           └─1308 /usr/local/bin/llcon-jamulus/Jamulus -s -n -e jamulus.fischvolk.de -o yourServerName;Akhetaten;224 -w Thanks for connecting!
+           └─1308 /usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de -o yourServerName;Akhetaten;224 -w Thanks for connecting!
 
 Mar 26 11:52:34 oddjob systemd[1]: Started jamulus.service.
 Mar 26 11:52:35 oddjob jamulus[1308]: - server mode chosen
