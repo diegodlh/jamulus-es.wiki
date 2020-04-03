@@ -28,7 +28,7 @@ Install the dependent packages:
 
 `sudo apt-get install build-essential libqt4-dev`
 
-Now compile the sources with the following commands (may take several minutes to run):
+Now `cd `into the jamulus directory and compile the sources with the following commands (may take several minutes to run):
 
 `qmake "CONFIG+=nosound" Jamulus.pro`
 
