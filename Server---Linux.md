@@ -16,6 +16,8 @@ If you want to run Jamulus as a "pure" server on hardware without audio (eg on a
 
 **NOTE**: This guide has been written for Ubuntu/Debian distributions using systemd.
 
+_You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.com/community/UbuntuStudio/RealTimeKernel) (eg. for Ubuntu 18.04: `sudo apt-get install linux-lowlatency-hwe-18.04`) but it is not essential._
+
 ## Compile sources, create a user
 
 Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to get the sources, or clone with git:
