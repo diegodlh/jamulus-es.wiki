@@ -3,7 +3,7 @@
 **You can run your server in one of three "modes":**
 
 ### Public
-Your server will be listed in the central server list that clients use by default. Musicians can then discover and connect to your server. This mode is activated by the "Register my server..." checkbox (or the `-o "yourServerName;yourCity;[country ID]"` option on the [command line](Command-Line-Options))
+Your server will be listed in the central server list that clients use by default. Musicians can then discover and connect to your server. This mode is activated by the "Register my server..." checkbox (or using the `-s -o "yourServerName;yourCity;[country ID]"` option on the [command line](Command-Line-Options))
 
 ### Private
 You must give musicians your server address to connect their clients to. See also [Running a Server at Home](Running-a-Server-at-Home). This mode is activated by un-checking "Register my server..." ((or using the `-e localhost` option on the [command line](Command-Line-Options))
