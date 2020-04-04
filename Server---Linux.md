@@ -51,7 +51,7 @@ Once you have decided which mode you want your server to run in, use systemd to 
 
 Create a systemd unit file that will start the server at boot time (thanks to [David Harrold](https://sourceforge.net/u/dkxl/profile/) for this). 
 
-The unit file applies high priority CPU and I/O scheduling to the server process. This is optional (and may be ignored on some hosts) but recommended. Note also that the server log entries will go to journalctl (use [journald](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs) to see it ). 
+The unit file applies high priority CPU and I/O scheduling to the server process. This is optional (and may be ignored on some hosts). See also the note on low-latency kernels above. Note also that the server log entries will go to journalctl (use [journald](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs) to see it ). 
 
 
 ~~~
