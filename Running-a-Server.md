@@ -14,7 +14,7 @@ For most people, connecting to somebody else's server showing a low ping time is
 
 While having a [private server](Choosing-a-Server-Type) is ultimately the only way to ensure this, you can have multiple bands playing on the same server by selectively muting people you don't want to hear. 
 
-Note also the "New Client Level" in your Jamulus settings, which means new connections to your server can be silenced by default. 
+Note also the "New Client Level" in your Jamulus settings, which means new connections to your server can have their volume set to 0%. 
 
 ## Before you start
 
