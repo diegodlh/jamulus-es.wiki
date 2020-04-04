@@ -68,7 +68,6 @@ IOSchedulingClass=realtime
 IOSchedulingPriority=0
 
 ExecStart=/usr/local/bin/Jamulus -s -n \
-      -e "jamulus.fischvolk.de" \
       #### Modify this for your circumstances ####
       -o "yourServerName;yourCity;[country ID]"
 
@@ -111,8 +110,6 @@ You should see something like this:
 Mar 26 11:52:34 oddjob systemd[1]: Started jamulus.service.
 Mar 26 11:52:35 oddjob jamulus[1308]: - server mode chosen
 Mar 26 11:52:35 oddjob jamulus[1308]: - no GUI mode chosen
-Mar 26 11:52:35 oddjob jamulus[1308]: - HTML status file name: /var/www/html/jamulus/stat1.dat
-Mar 26 11:52:35 oddjob jamulus[1308]: - central server: jamulus.fischvolk.de
 Mar 26 11:52:35 oddjob jamulus[1308]: - server info: yourServerName;yourCity;[country ID]
 Mar 26 11:52:35 oddjob jamulus[1308]: - welcome message: Thanks for connecting!
 Mar 26 11:52:35 oddjob jamulus[1308]:  *** Jamulus, Version 3.4.4cvs
