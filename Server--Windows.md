@@ -2,7 +2,7 @@
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
-After installing Jamulus you will find a link to the server in the Windows start menu.
+After installing Jamulus you will find an entry for "Jamulus server" in the Windows start menu.
 
 When starting the server, it automatically registers at the official central server. Just type in the name, city and country so that other users can easily identify you.
 
