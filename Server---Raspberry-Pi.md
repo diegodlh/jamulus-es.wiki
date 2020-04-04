@@ -18,7 +18,7 @@ Test by starting as follows, and watch GUI on VNC (or HDMI)
 
 If all is well, run in your chosen server mode as follows (or use [systemd unit script](Server---Linux)), for example:
 
-`sudo chrt 99 ionice -c1 nice -n -20 ./Jamulus Jamulus -s -n -e "jamulus.fischvolk.de" -o "yourServerName;yourCity;[country ID]"&`
+`sudo chrt 99 ionice -c1 nice -n -20 ./Jamulus Jamulus -s -n -o "yourServerName;yourCity;[country ID]"&`
 
 
 ***
