@@ -14,7 +14,7 @@
 ***
 
 
-**The first time you try to double-click Jamulus to open it, you will probably see a message saying it cannot be opened.**
+**The first time you try to double-click Jamulus to run it, you will probably see a message saying it cannot be opened.**
 
 To fix this, click on Jamulus in the Applications folder, right-click (or control-click), and select Open from the top of the menu.
 
