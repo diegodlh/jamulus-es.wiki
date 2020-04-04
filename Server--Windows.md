@@ -14,4 +14,8 @@ See also this excellent [guide to running a private server](https://www.facebook
 
 ***
 
+See also [Command Line Options](Command-Line-Options) for other parameters you can set.
+
+***
+
 _Maintainers note: This guide duplicates that provided in the [sources](https://github.com/corrados/jamulus/blob/master/servermanual.md), but is included here for ease of navigation._
