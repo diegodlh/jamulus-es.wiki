@@ -1,6 +1,6 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Raspberry Pi
 
-
+**_Please ensure you have read the [server overview](Running-a-Server)_**
 
 _The following has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéric](https://sourceforge.net/u/fredsiva/profile/)_
 
@@ -10,7 +10,7 @@ _The following has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Fr�
 1. If necessary, unpack sources with `tar xvf Jam*.gz` 
 1. Follow [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions
 
-Connect Raspberry Pi with Ethernet cable to your router, and set up forwarding rule for port 20124 to the IP of Raspberry Pi .
+Connect Raspberry Pi with Ethernet cable to your router.
 
 Test by starting as follows, and watch GUI on VNC (or HDMI)
 
