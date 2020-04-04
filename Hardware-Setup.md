@@ -24,6 +24,8 @@
 
 * Behringer XENYX 502 (USB audio)
 
+* Lexicon Omega (USB audio)
+
 # Example Setups
 
 ## Simple audio interface connection
