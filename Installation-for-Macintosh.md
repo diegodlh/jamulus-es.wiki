@@ -18,7 +18,7 @@
 
 To fix this, click on Jamulus in the Applications folder, right-click (or control-click), and select Open from the top of the menu.
 
-You will then get a slightly different version of the same message, which allows you to click Open and go ahead with running it. You will not be shown this warning on subsequent opens, and you can now double-click it to open it.
+You will then get a slightly different version of the same message, which allows you to click Open and go ahead with running it. You will not be shown this warning again, and you can now double-click it to run.
 
 
 ***
