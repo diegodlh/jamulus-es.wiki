@@ -20,9 +20,10 @@ The following guide is for running Jamulus as a "pure" server on hardware withou
 
 * You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.com/community/UbuntuStudio/RealTimeKernel) (eg. for Ubuntu 18.04: `sudo apt-get install linux-lowlatency-hwe-18.04`) but it is not essential.
 
-* _**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/profile/) maintains a [Docker image for Jamulus](https://hub.docker.com/r/grundic/jamulus) which you can use_
 
 ## Compile sources, create a user
+
+_**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/profile/) maintains a [Docker image for Jamulus](https://hub.docker.com/r/grundic/jamulus) which you can use_
 
 Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to get the sources, or clone with git:
 
