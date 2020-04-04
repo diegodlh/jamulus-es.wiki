@@ -43,4 +43,4 @@ Please read the overview on [Server Types](Choosing-a-Server-Type). And if you a
 
 ### [Linux](https://github.com/corrados/jamulus/wiki/Server---Linux)
 
-### [Raspberry Pi](https://github.com/corrados/jamulus/wiki/Server---Raspberry-Pi) (coming soon)
+### [Raspberry Pi](https://github.com/corrados/jamulus/wiki/Server---Raspberry-Pi)
