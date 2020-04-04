@@ -4,7 +4,7 @@ While the most common functions in Jamulus can be set using the GUI, Jamulus can
 
 For example, on Windows to enable recording with the `-R` option: right-click on the Jamulus shortcut and choose "Properties" > Target. Add the necessary arguments to Jamulus.exe:
 
-`"C:\Program Files (x86)\Jamulus\Jamulus.exe" -R "C:\Users\Kate\Documents\Jam Recordings"`
+`"C:\Program Files (x86)\Jamulus\Jamulus.exe" -s -R "C:\Users\Kate\Documents\Jam Recordings"`
 
 
 
