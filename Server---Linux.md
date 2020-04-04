@@ -105,7 +105,7 @@ You should see something like this:
  Main PID: 1308 (Jamulus)
     Tasks: 2 (limit: 4915)
    CGroup: /system.slice/jamulus.service
-           └─1308 /usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de -o yourServerName;yourCity;[country ID] -w Thanks for connecting!
+           └─1308 /usr/local/bin/Jamulus -s -n -o yourServerName;yourCity;[country ID]
 
 Mar 26 11:52:34 oddjob systemd[1]: Started jamulus.service.
 Mar 26 11:52:35 oddjob jamulus[1308]: - server mode chosen
