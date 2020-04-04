@@ -37,10 +37,10 @@ Please read the overview on [Server Types](Choosing-a-Server-Type). And if you a
 
 ## Server installation guides
 
-### [Windows](https://github.com/corrados/jamulus/wiki/Server--Windows)
+### [Windows](Server--Windows)
 
-### [Macintosh](https://github.com/corrados/jamulus/wiki/Server---Mac)
+### [Macintosh](Server---Mac)
 
-### [Linux](https://github.com/corrados/jamulus/wiki/Server---Linux)
+### [Linux](Server---Linux)
 
-### [Raspberry Pi](https://github.com/corrados/jamulus/wiki/Server---Raspberry-Pi)
+### [Raspberry Pi](Server---Raspberry-Pi)
