@@ -105,14 +105,14 @@ You should see something like this:
  Main PID: 1308 (Jamulus)
     Tasks: 2 (limit: 4915)
    CGroup: /system.slice/jamulus.service
-           └─1308 /usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de -o yourServerName;Akhetaten;224 -w Thanks for connecting!
+           └─1308 /usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de -o yourServerName;yourCity;[country ID] -w Thanks for connecting!
 
 Mar 26 11:52:34 oddjob systemd[1]: Started jamulus.service.
 Mar 26 11:52:35 oddjob jamulus[1308]: - server mode chosen
 Mar 26 11:52:35 oddjob jamulus[1308]: - no GUI mode chosen
 Mar 26 11:52:35 oddjob jamulus[1308]: - server info: yourServerName;yourCity;[country ID]
 Mar 26 11:52:35 oddjob jamulus[1308]: - welcome message: Thanks for connecting!
-Mar 26 11:52:35 oddjob jamulus[1308]:  *** Jamulus, Version 3.4.4cvs
+Mar 26 11:52:35 oddjob jamulus[1308]:  *** Jamulus, Version [version]
 Mar 26 11:52:35 oddjob jamulus[1308]:  *** Internet Jam Session Software
 Mar 26 11:52:35 oddjob jamulus[1308]:  *** Under the GNU General Public License (GPL)
 ~~~
