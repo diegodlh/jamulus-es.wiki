@@ -118,6 +118,7 @@ You should see something like this:
 Mar 26 11:52:34 oddjob systemd[1]: Started jamulus.service.
 Mar 26 11:52:35 oddjob jamulus[1308]: - server mode chosen
 Mar 26 11:52:35 oddjob jamulus[1308]: - no GUI mode chosen
+Mar 26 11:52:35 oddjob jamulus[1308]: - central server: jamulus.fischvolk.de
 Mar 26 11:52:35 oddjob jamulus[1308]: - server info: yourServerName;yourCity;[country ID]
 Mar 26 11:52:35 oddjob jamulus[1308]: - welcome message: Thanks for connecting!
 Mar 26 11:52:35 oddjob jamulus[1308]:  *** Jamulus, Version [version]
