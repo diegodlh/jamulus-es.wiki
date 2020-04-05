@@ -7,7 +7,7 @@ Your server will be listed in the central server list that clients use by defaul
 
 This mode is activated by checking the "Register my server..." checkbox and (optionally) entering your server information.
 
-When running without the GUI, the following would configure a public server:
+When running without the GUI ("headless"), the following would configure a public server:
 
 ~~~
 Jamulus --nogui --server \
@@ -22,7 +22,7 @@ You must give musicians your server address to connect their clients to. See als
 
 This mode is activated by un-checking "Register my server...".
 
-When running without the GUI, the following would configure a private server:
+When running without the GUI ("headless"), the following would configure a private server:
 
 `Jamulus --nogui --server`
 
