@@ -22,7 +22,7 @@ You must give musicians your server address to connect their clients to. See als
 
 This mode is activated by un-checking "Register my server...".
 
-When running without the GUI, the following would configure a public server:
+When running without the GUI, the following would configure a private server:
 
 `Jamulus --nogui --server`
 
