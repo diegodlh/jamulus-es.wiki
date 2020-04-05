@@ -26,7 +26,7 @@ Please read the overview on [Server Types](Choosing-a-Server-Type). And if you a
 
 * The server should have at least 1.6GHz CPU frequency and 1GB RAM.
 
-* If you do not want to register your server at the official central server (so that it does not show up in the server list of jamulus.dyndns.org), uncheck the "Register" check box. **However, you will need to configure your router to allow others to connect.** See [Running a Server at Home](Running-a-Server-at-Home).
+* If you do not want to register your server at the official central server (so that it does not show up in the server list of jamulus.dyndns.org), uncheck the "Register" check box. **However, you will need to configure your router to allow others to connect on UDP (not TCP) port 22124.** See [Running a Server at Home](Running-a-Server-at-Home).
 
 * When testing a public server, there is a common network routing issue which means you will likely NOT see your server in your client's server list. However, those outside your local network should be able to see it. When your server is visible to clients, you should see entries in your logs.
 
