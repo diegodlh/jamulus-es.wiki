@@ -76,10 +76,9 @@ Nice=-20
 IOSchedulingClass=realtime
 IOSchedulingPriority=0
 
-ExecStart=/usr/local/bin/Jamulus -s -n \
-      #### Modify this for your circumstances ####
-      -o "yourServerName;yourCity;[country ID]"
-
+#### Modify this for your circumstances ####
+ExecStart=/usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de -o "yourServerName;yourCity;[country ID]"
+     
 Restart=on-failure
 RestartSec=30
 StandardOutput=journal
