@@ -12,7 +12,7 @@ After installing Jamulus, you can run it in your chosen [server mode](Choosing-a
 
 `/Applications/Jamulus.app/Contents/MacOS/Jamulus -s &`
 
-Hit return to start the server. 
+Hit return to start the server. It automatically registers at the official central server. Just type in the name, city and country so that other users can easily identify you.
 
 You can stop the server by quitting the server window, or by typing CTRL+C in the Terminal.
 
