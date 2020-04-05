@@ -5,7 +5,7 @@
 ### Public
 Your server will be listed in the central server list that clients use by default. Musicians can then discover and connect to your server. 
 
-This mode is activated by the "Register my server..." checkbox.
+This mode is activated by checking the "Register my server..." checkbox and (optionally) entering your server information.
 
 ### Private
 You must give musicians your server address to connect their clients to. See also [Running a Server at Home](Running-a-Server-at-Home) for what needs to be done to enable others to connect to your server. 
