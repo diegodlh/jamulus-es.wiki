@@ -9,8 +9,11 @@ This mode is activated by checking the "Register my server..." checkbox and (opt
 
 When running without the GUI, the following would configure a public server (see [Command Line Options](Command-Line-Options)):
 
-`Jamulus --nogui --server --centralserver jamulus.fischvolk.de --serverinfo "yourServerName;yourCity;[country ID]"`
- 
+~~~
+Jamulus --nogui --server \
+        --centralserver jamulus.fischvolk.de \
+        --serverinfo "yourServerName;yourCity;[country ID]"
+~~~ 
 
 ### Private
 You must give musicians your server address to connect their clients to. See also [Running a Server at Home](Running-a-Server-at-Home) for what needs to be done to enable others to connect to your server. 
