@@ -27,7 +27,7 @@ _**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/prof
 
 Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to get the sources, or clone with git:
 
-`git clone https://git.code.sf.net/p/llcon/jamulus llcon-jamulus`
+`git clone https://github.com/corrados/jamulus.git`
 
 It doesn’t matter where you put the sources for now, you can move the directory to a permanent place later.
 
