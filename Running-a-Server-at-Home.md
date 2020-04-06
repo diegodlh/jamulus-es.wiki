@@ -6,7 +6,7 @@ In public mode, the NAT port is opened automatically.
 
 ***
 
-**_Please ensure you have read the [server overview](Running-a-Server)_**
+**_Please ensure you have read the [server overview](Running-a-Server)_** It is also highly recommended to test your server in public mode **first ** so as to narrow down any subsequent problems in private mode.
 
 ## Operating a private server behind a home network router
 
