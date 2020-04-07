@@ -39,7 +39,7 @@ The following instructions might be similar with other audio devices.
 
 In the future, always use the same USB port for the audio device. 
 
-**Windows users**: Download and install the [free ASIO sound driver](http://www.asio4all.org)
+**Windows users**: Download and install the [free ASIO sound driver](http://www.asio4all.org). Some people have also reported success using [this ASIO native driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip), although it's not listed on Behringer's product pages as of April 2020.
 
 
 ### 2. Start Jamulus
