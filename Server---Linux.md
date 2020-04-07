@@ -29,8 +29,6 @@ Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tr
 
 `git clone https://github.com/corrados/jamulus.git`
 
-It doesn’t matter where you put the sources for now, you can move the directory to a permanent place later.
-
 Install the dependent packages:
 
 `sudo apt-get install build-essential libqt4-dev`
@@ -44,7 +42,9 @@ Now `cd `into the jamulus directory and compile the sources with the following c
 `make`
 
 
-Move the Jamulus binary to a permanent location. The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`
+Move the resulting Jamulus binary to a permanent location (you can remove the sources directory). 
+
+The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`
 
 Create a non-privileged system user for the server to run as (will run as user jamulus, group nogroup):
 
