@@ -22,17 +22,21 @@ Please read the overview on [Server Types](Choosing-a-Server-Type). And if you a
 
 ### Points to note
 
-* Minimum Internet connection speed for the server is 200kByte/s up and downstream, but at least 1Mbps is recommended if you are running a server at home (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and ping times not exceed 40ms average.
+* Running a private server may require you to adjust any firewalls running on or outside of your machine.
 
-* The server should have at least 1.6GHz CPU frequency and 1GB RAM.
+* Some ISPs in Europe are using the [Address plus Port (A+P)](https://en.wikipedia.org/wiki/Address_plus_Port) technique to conserve address space. This will break Jamulus for those running servers at home. If you experience problems such as being unable to [connect to servers or an empty server list](https://sourceforge.net/p/llcon/discussion/533517/thread/b3eea395c4/), you may need to ask your ISP to give you a fixed address if possible.
 
 * If you do not want to register your server at the official central server (so that it does not show up in the server list of jamulus.dyndns.org), uncheck the "Register" check box. **However, you will need to configure your router to allow others to connect on UDP (not TCP) port 22124.** See [Running a Server at Home](Running-a-Server-at-Home).
 
-* When testing a public server, there is a common network routing issue which means you will likely NOT see your server in your client's server list. However, those outside your local network should be able to see it. When your server is visible to clients, you should see entries in your logs.
+* (As of March 2020 but a fix is being worked on) When testing a public server, there is a common network routing issue which means you will likely NOT see your server in your client's server list. However, those outside your local network should be able to see it. When your server is visible to clients, you should see entries in your logs.
 
 * Jamulus currently only supports the IPv4 protocol for server registration. If your internet router has a IPv6 address assigned to it, this may prevent your server being registered correctly.
 
 * While you can run both a server and a client on the same machine (although this might affect performance), you should not run more than one client on that machine.
+
+* Minimum Internet connection speed for the server is 200kByte/s up and downstream, but at least 1Mbps is recommended if you are running a server at home (typical bandwidth in/out is about 150-250kByte/s with 3-5 people), and ping times not exceed 40ms average.
+
+* The server should have at least 1.6GHz CPU frequency and 1GB RAM.
 
 
 ## Server installation guides
