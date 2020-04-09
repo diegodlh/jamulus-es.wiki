@@ -6,7 +6,7 @@ _**The capability of the server itself (and the network it's on) is not the main
 
 Much also depends on the clients' [hardware](https://github.com/corrados/jamulus/wiki/Hardware-Setup) and the networks that they are on. There is therefore no guarantee that you will achieve lower latency or better overall performance by having your own server. 
 
-For most people, connecting to somebody else's server showing a low ping time is enough.
+For most people, connecting to a public server showing a low ping time is enough.
 
 **But of course, the more **public** servers we have around the world, the better!**
 
