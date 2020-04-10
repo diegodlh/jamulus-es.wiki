@@ -24,19 +24,23 @@ Here's an example of the port forwarding settings in a Linksys router:
 
 See also [portforward.com](https://portforward.com).
 
-You do not need to open a port range as shown in the example above as long as you want to start only one instance of the Jamulus server on the same machine.
+Once you have your router set up, you can get your external (WAN) IP address [using Google](https://www.google.com/search?q=what+is+my+ip). Give this address to your friends so they can connect to your server (but see also the note on dynamic DNS below).
 
-Once you have your router set up, you can get your external IP address to give to your friends and they should be able to this to connect to your server [using Google](https://www.google.com/search?q=what+is+my+ip).
+### Points to note
 
-Note that if use a different port than the default port of Jamulus server (22124) you have to enter the port number after the server name or ip address separated by a colon in the Jamulus client (e. g. jamulus.dyndns.org:22120).
+* If you have trouble connecting a client on your local network (LAN) to your server, use the server's local address rather than your public (WAN) address. 
 
-See also this excellent [guide to running a private server](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/how-to-create-a-private-server-for-band-rehearsals/508642543044030/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) on Facebook.  
+* You do not need to open a port range as shown in the example above as long as you want to start only one instance of the Jamulus server on the same machine.
 
-## A note on dynamic DNS
+* If using a different port than the default port (22124) you have to enter the port number after the server name or IP address separated by a colon in the Jamulus client (e. g. jamulus.dyndns.org:22120).
 
-Most domestic Internet connections will change their IP address after a period (days or weeks). To make it easier for people to connect to you, you may therefore also want set up a dynamic DNS address. You can do this on [the machine](https://www.online-tech-tips.com/computer-tips/ddns-dynamic-dns-service/) that you are running the Jamulus server on, or preferably your router [may support it](https://www.noip.com/support/knowledgebase/how-to-configure-ddns-in-router/).
+* See also this excellent [guide to running a private server](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/how-to-create-a-private-server-for-band-rehearsals/508642543044030/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) on Facebook.  
 
-Note also that your home router may also change the IP address of the machine that you are running your server on. In which case you may need either to give that machine a static IP, or simply port forward to all the addresses in your LAN. 
+## Dynamic DNS and why you will probably need it
+
+Most domestic Internet connections will change their IP address after a period (hours, days or weeks). To make it easier for people to connect to you, you may therefore also want set up a dynamic DNS address. You can do this on [the machine](https://www.online-tech-tips.com/computer-tips/ddns-dynamic-dns-service/) that you are running the Jamulus server on, or preferably your router [may support it](https://www.noip.com/support/knowledgebase/how-to-configure-ddns-in-router/).
+
+Note also that your home router may also change the IP address of the machine that you are running your server on. In which case you may need either to give that machine a static IP in the router's DHCP configuration, or simply port forward to all the addresses in your LAN. 
 
 
 
