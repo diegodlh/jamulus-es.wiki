@@ -18,7 +18,7 @@ Note also the "New Client Level" in your Jamulus settings, which means new conne
 
 ## Before you start
 
-Please read the overview on [Server Types](Choosing-a-Server-Type). And if you are planning on running your server at home as opposed to a 3rd party host, be sure to read [Running a Server at Home](Running-a-Server-at-Home).
+Please read the overview on [Server Types](Choosing-a-Server-Type). And if you are planning on running your server at home as opposed to a 3rd party host, be sure to read [Running a Server at Home](Running-a-Private-Server).
 
 ### Points to note
 
