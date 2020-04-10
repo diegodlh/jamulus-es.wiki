@@ -10,7 +10,7 @@
 
 > #### [Server Types](Choosing-a-Server-Type)
 
-> ##### [Running a Private Server](Running-a-Private-Server)
+> #### [Run a Private Server](Running-a-Private-Server)
 
 ## More
 
