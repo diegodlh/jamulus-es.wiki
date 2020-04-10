@@ -22,7 +22,7 @@ Please make sure you read the overview on [Server Types](Choosing-a-Server-Type)
 
 ### Points to note
 
-* Running a private server may require you to adjust any firewalls running on or outside of your machine.
+* Running server may require you to adjust any firewalls running on or outside of your machine. Some ISPs have also been reported to cause problems with running Jamulus, but as of April 2020 this is rare.
 
 * Some ISPs in Europe are using the [Address plus Port (A+P)](https://en.wikipedia.org/wiki/Address_plus_Port) technique to conserve address space. This will break Jamulus for those running servers at home. If you experience problems such as being unable to [connect to servers or an empty server list](https://sourceforge.net/p/llcon/discussion/533517/thread/b3eea395c4/), you may need to ask your ISP to give you a fixed address if possible.
 
