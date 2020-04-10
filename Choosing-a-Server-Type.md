@@ -18,7 +18,7 @@ Jamulus --nogui --server \
 (See also  [Command Line Options](Command-Line-Options))
 
 ### Private
-You must give musicians your server address to connect their clients to. See also [Running a Server at Home](Running-a-Server-at-Home) for what needs to be done to enable others to connect to it. 
+You must give musicians your server address to connect their clients to. See also [Running a Private Server](Running-a-Private-Server) for what needs to be done to enable others to connect to it. 
 
 This mode is activated by un-checking "Register my server...".
 
