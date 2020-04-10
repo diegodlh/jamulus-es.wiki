@@ -1,4 +1,4 @@
-[Home](Home) \> [Running a Server](Running-a-Server) \> Running at Home
+[Home](Home) \> [Running a Server](Running-a-Server) \> Running a Private Server
 
 **DO NOT DO THE FOLLOWING IF YOU ARE RUNNING YOUR SERVER IN [PUBLIC MODE](Choosing-a-Server-Type).**
 
@@ -6,7 +6,7 @@ In public mode, the NAT port is opened automatically.
 
 ***
 
-**_Please ensure you have read the [server overview](Running-a-Server)_**
+**_Please ensure you have read the [server overview](Running-a-Server)_** This guide assumes you will be running a private server on your home network, but some of the issues here may also apply to those running on cloud hosts (eg Amazon EC2)
 
 It is also highly recommended to test your server in **public mode first** so as to narrow down any subsequent problems in private mode.
 
