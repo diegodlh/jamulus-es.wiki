@@ -42,7 +42,7 @@ Now `cd `into the jamulus directory and compile the sources with the following c
 `make`
 
 
-Move the resulting Jamulus binary to a permanent location (you can remove the sources directory). 
+Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory). 
 
 The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`
 
