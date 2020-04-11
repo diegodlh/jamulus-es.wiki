@@ -6,7 +6,7 @@
 
 ## To get playing with Jamulus, [start here](Software-Manual)
 
-
+For detailed information about how Jamulus hacks the space-time continuum to produce a near-perfect 5th dimension of collaborative sound, see [this paper by Volker Fischer](http://llcon.sourceforge.net/PerformingBandRehearsalsontheInternetWithJamulus.pdf).
 
 
 
