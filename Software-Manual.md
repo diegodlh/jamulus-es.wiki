@@ -9,6 +9,8 @@
 
 1. Headphones (otherwise you will probably get echo or feedback)
 
+If you want some documentation about Client setup/install/config in french, you can consult [These pages](https://github.com/fredsiva/corojam/blob/master/README.md).
+
 ## Highly recommended: an audio interface
 
 To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
