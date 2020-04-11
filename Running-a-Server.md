@@ -28,6 +28,8 @@ Please make sure you read the overview on [Server Types](Choosing-a-Server-Type)
 
 * If you do not want to register your server at the official central server (so that it does not show up in the server list of jamulus.dyndns.org), uncheck the "Register" check box. **However, you will need to configure your router to allow others to connect on UDP (not TCP) port 22124.** See [Running a Private Server](Running-a-Private-Server).
 
+* When running a client on the same network or machine as the server, it's probably best that you connect that client to the server's local (LAN) address, not its public (WAN) address. So if you are running a client on same machine as the server, connect your client to `localhost`, else connect to the IP address of the server's machine on your network.
+
 * (As of March 2020 but a fix is being worked on) When testing a public server, there is a common network routing issue which means you will likely NOT see your server in your client's server list. However, those outside your local network should be able to see it. When your server is visible to clients, you should see entries in your logs.
 
 * Jamulus currently only supports the IPv4 protocol for server registration. If your internet router has a IPv6 address assigned to it, this may prevent your server being registered correctly.
