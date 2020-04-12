@@ -69,6 +69,7 @@ After=network.target
 [Service]
 Type=simple
 User=jamulus
+Group=jamulus
 NoNewPrivileges=true
 ProtectSystem=true
 ProtectHome=true
