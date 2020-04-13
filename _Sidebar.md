@@ -17,3 +17,5 @@
 > #### [Configuration](Command-Line-Options) 
 
 > #### [Tips & Tricks](Tips,-Tricks-&-More)
+
+> #### [Compiling](Compiling)
