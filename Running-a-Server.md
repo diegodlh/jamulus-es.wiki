@@ -18,9 +18,9 @@ Note also the "New Client Level" in your Jamulus settings, which means new conne
 
 ### Q. What about bandwidth?
 
-You will need a minimum of 200Kbps multiplied by the number of people (who aren't on the server's own network) using your server. However, the actual usage will likely be more if people have set their clients to higher quality audio settings.
+You will need a minimum of 600Kbps multiplied by the number of people (who aren't on the server's own network) using your server. However, the actual usage will likely be more if people have set their clients to higher quality audio settings.
 
-A typical session with 4 participants, some of whom are set to high quality stereo, might require about 3,000Kbs (3Mbps) both up and down. Bear in mind also that it's not uncommon to see 10 participants on some public servers. You may want to [check that you have enough speed](https://fast.com) for that. [Read more](Quality,-delay-and-network-bandwidth) about bandwidth use at different quality settings. 
+A typical jam might have 4 people, for which you would need 600Kbps * 4 = 2,400Kbs (2.4Mbps) up and down. If you have a 10Mbits down and 1Mbps up broadband connection, you may start running out of bandwidth if a fifth player joins, or the other musicians choose settings that increase their usage. You may want to [check that you have enough speed](https://fast.com) for that. [Read more](Quality,-delay-and-network-bandwidth) about bandwidth use at different quality settings. 
 
 ## Before you start
 
