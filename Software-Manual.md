@@ -9,7 +9,7 @@
 
 1. Headphones (otherwise you will probably get echo or feedback)
 
-1. An Internet connection speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](https://github.com/corrados/jamulus/wiki/Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
+1. An Internet connection speed of at least 600Kbps (0.6Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
