@@ -9,7 +9,7 @@
 
 1. Headphones (otherwise you will probably get echo or feedback)
 
-If you want some documentation about Client setup/install/config in french, you can consult [These pages](https://github.com/fredsiva/corojam/blob/master/README.md).
+Les francophones peuvent consulter une petite doc en français [ici] (https://github.com/fredsiva/corojam/blob/master/README.md).
 
 ## Highly recommended: an audio interface
 
