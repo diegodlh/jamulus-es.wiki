@@ -1,3 +1,5 @@
+[Home](Home) \> [Using Jamulus](Software-Manual) \> Network requirements
+
 The audio settings have an impact on the required network bandwidth. The below table summarize the network requirements with respect to the configuration of :
 * channels : stereo/mono
 * quality : high/medium/low
