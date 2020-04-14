@@ -47,8 +47,12 @@ Will build the file and make it available in ./Release/Jamulus.app
 
 # Linux
 
-See hints in the [travis.yml file](https://github.com/corrados/jamulus/blob/master/.travis.yml#L4)
+See hints 
+* in the [INSTALL.md file](INSTALL.md#linux)
+* in the [travis.yml file](https://github.com/corrados/jamulus/blob/master/.travis.yml#L4)
 
 # Windows
 
-See hints in the [travis.yml file](https://github.com/corrados/jamulus/blob/master/.travis.yml#L48)
+See hints 
+* in the [INSTALL.md file](INSTALL.md#windows)
+* in the [travis.yml file](https://github.com/corrados/jamulus/blob/master/.travis.yml#L48)
