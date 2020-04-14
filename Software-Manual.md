@@ -9,7 +9,7 @@
 
 1. Headphones (otherwise you will probably get echo or feedback)
 
-1. An Internet connection speed of at least 200 Kbps (0.2Mbps) for the up and downstream ([more details here](https://github.com/corrados/jamulus/wiki/Quality,-delay-and-network-bandwidth)). 
+1. An Internet connection speed of at least 200 Kbps (0.2Mbps) up and down ([more details here](https://github.com/corrados/jamulus/wiki/Quality,-delay-and-network-bandwidth)). 
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
