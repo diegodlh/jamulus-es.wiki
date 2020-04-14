@@ -16,6 +16,10 @@ While having a [private server](Choosing-a-Server-Type) is ultimately the only w
 
 Note also the "New Client Level" in your Jamulus settings, which means new connections to your server can have their volume set to 0%. 
 
+### Q. What about bandwidth?
+
+You will need a minimum of 200Kbps multiplied by the number of people (who aren't on the server's own network) using your server. However, the actual usage will likely be more if people have set their clients to higher quality audio settings. A typical session with 4 participants, some of whom are set to high quality stereo, might require about 3,000Kbs (3Mbps) both up and down. Bear in mind also that it's not uncommon to see 10 participants on some servers. You may want to [check that you have enough speed](https://fast.com) for that. Read more about [bandwidth use at different quality settings](Quality,-delay-and-network-bandwidth). 
+
 ## Before you start
 
 Please make sure you read the overview on [Server Types](Choosing-a-Server-Type). 
