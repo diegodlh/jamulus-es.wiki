@@ -9,7 +9,7 @@
 
 1. Headphones (otherwise you will probably get echo or feedback)
 
-Les francophones peuvent consulter une petite doc en français [ici](https://github.com/fredsiva/corojam/blob/master/README.md).
+Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md).
 
 ## Highly recommended: an audio interface
 
