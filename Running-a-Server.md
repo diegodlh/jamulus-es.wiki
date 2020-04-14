@@ -36,8 +36,6 @@ Please make sure you read the overview on [Server Types](Choosing-a-Server-Type)
 
 1. If you are running a client on same machine as the server, it's best to connect your client to `localhost` (or the IP address of the server's machine on your network if it's not the same). Do not connect via the sever's public (WAN) address.
 
-1. (As of March 2020 but a fix is being worked on) When testing a public server, there is a common network routing issue which means you will likely NOT see your server in your client's server list. However, those outside your local network should be able to see it. When your server is visible to clients, you should see entries in your logs.
-
 1. Jamulus currently only supports the IPv4 protocol for server registration. If your internet router has a IPv6 address assigned to it, this may prevent your server being registered correctly.
 
 1. While you can run both a server and a client on the same machine (although this might affect performance), you should not run more than one client on that machine.
