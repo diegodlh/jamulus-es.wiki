@@ -7,7 +7,7 @@ The audio settings have an impact on the required network bandwidth. The below t
 
 With the following units
 * ms : milliseconds
-* Kbps : Kilo-bits per seconds
+* Kbps : Kilo-bits per seconds (1Mbps = 1024Kbps)
 
 | Channels  | Quality | Bandwidth (for buffer : 5.33ms) | Bandwidth (for buffer : 10.67ms) | Bandwidth (for buffer : 21.33ms) |
 | --------- | ------ | -------- | -------- | -------- |
