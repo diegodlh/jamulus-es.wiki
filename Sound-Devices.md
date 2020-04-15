@@ -6,7 +6,7 @@ This page lists hardware and known to work or not work with Jamulus. Please upda
 
 * Soundblaster Audigy 4
 
-* Behringer UCA202 (USB audio)
+* Behringer UCA222 & UCA202 U-Control (USB audio)
 
 * Behringer XENYX Q502USB (USB audio)
 * Behringer XENYX Q802USB (USB audio)
