@@ -1,3 +1,11 @@
 This page lists hardware and known to work or not work with Jamulus. Please update with any new information you have.
 
+* Soundblaster live with kX ASIO driver
 
+* Soundblaster Audigy 4
+
+* Behringer UCA202 (USB audio)
+
+* Behringer XENYX 502 (USB audio)
+
+* Lexicon Omega (USB audio)
