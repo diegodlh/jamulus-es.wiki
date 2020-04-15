@@ -8,6 +8,9 @@ This page lists hardware and known to work or not work with Jamulus. Please upda
 
 * Behringer UCA202 (USB audio)
 
-* Behringer XENYX 502 (USB audio)
+* Behringer XENYX Q502USB (USB audio)
+* Behringer XENYX Q802USB (USB audio)
+
+* Behringer XR18/XR16/XR12 digital mixers
 
 * Lexicon Omega (USB audio)
