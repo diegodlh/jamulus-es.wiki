@@ -40,4 +40,4 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-y  |--history        | Enable connection history and set file name (server only)                   |
 |-D |--histdays       | Number of days of history to display (server only)                          |
 |-z |--startminimized | Start minimizied (server only)                                              |
-|  |--ctrlmidich     | MIDI controller channel to listen on (client only)                             |
+|  |--ctrlmidich     | MIDI controller channel to listen on (client only, see [Tips & Tricks](Tips,-Tricks-&-More))                             |
