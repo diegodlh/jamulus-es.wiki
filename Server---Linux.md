@@ -48,7 +48,7 @@ The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`
 
 Create a non-privileged system user for the server to run as (will run as user jamulus, group nogroup):
 
-`sudo adduser --system --no-create-home jamulus`
+`sudo adduser --system --no-create-home --group jamulus`
 
 ## Create a start script
 
