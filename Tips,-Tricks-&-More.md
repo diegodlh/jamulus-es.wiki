@@ -73,6 +73,6 @@ In the file `src/soundbase.cpp`, go to line 290 and remove the ` - 70` at the en
 
 MIDI CC messages consist of a Control Number, Controller Value, and Channel.
 
-The mixer faders in Jamulus are zero-indexed and linked to the Control Number, so Control Number 0 operates the first fader, 1 the next, etc. Channels start at 1 and this is the parameter you set at launch, but you can make the Jamulus client listen to all 16 channels by setting this parameter to 0. The Controller Value is the MIDI value (1 - 127) that your controller sends to operate the fader.
+The mixer faders in Jamulus are zero-indexed and linked to the Control Number, so Control Number 0 operates the first fader, 1 the next, etc. Channels start at 1 and this is the parameter you set at launch, but you can make the Jamulus client listen to all 16 channels by setting this parameter to 0. The Controller Value is the MIDI value (0 - 127) that your controller sends to operate the fader.
 
 If you can't (or don't want to) change the Control Numbers in your MIDI controller, add an offset to line 290 so that your Control Numbers - offset = 0, 1, ... etc.
