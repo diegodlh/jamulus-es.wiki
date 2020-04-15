@@ -8,10 +8,11 @@ This page lists hardware and known to work or not work with Jamulus. Please upda
 
 * Behringer UCA222 & UCA202 U-Control (USB audio)
 
-* Behringer XENYX Q502USB (USB audio)
-* Behringer XENYX Q802USB (USB audio)
+* Behringer XENYX Q502USB (USB audio) [Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip)
 
-* Behringer XR18/XR16/XR12 digital mixers
+* Behringer XENYX Q802USB (USB audio)[Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip)
+
+* Behringer XR18/XR16/XR12 digital mixers (USB Audio)
 
 * Lexicon Omega (USB audio)
 
