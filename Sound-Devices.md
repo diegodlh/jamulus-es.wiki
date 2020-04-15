@@ -14,3 +14,5 @@ This page lists hardware and known to work or not work with Jamulus. Please upda
 * Behringer XR18/XR16/XR12 digital mixers
 
 * Lexicon Omega (USB audio)
+
+* Yamaha AG03 (USB audio)
