@@ -1,3 +1,5 @@
+[Home](Home) \> [Using Jamulus](Software-Manual) \> [Hardware Setup](Hardware-Setup) \> Known good devices
+
 This page lists hardware and known to work or not work with Jamulus. Please update with any new information you have.
 
 * Soundblaster live with kX ASIO driver
