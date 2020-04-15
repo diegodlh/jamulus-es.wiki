@@ -5,6 +5,8 @@
 ### Public
 Your server will be listed in the central server list that clients use by default. Musicians can then discover and connect to your server. 
 
+![PublicServer](https://user-images.githubusercontent.com/4561747/79310856-7e0b2100-7ef4-11ea-9511-b2e3339cab6f.png)
+
 This mode is activated by checking the "Register my server..." checkbox and (optionally) entering your server information.
 
 When running without the GUI ("headless"), the following would configure a public server:
@@ -19,6 +21,8 @@ Jamulus --nogui --server \
 
 ### Private
 You must give musicians your server address to connect their clients to. See also [Running a Private Server](Running-a-Private-Server) for what needs to be done to enable others to connect to it. 
+
+![PrivateServer](https://user-images.githubusercontent.com/4561747/79310944-9f6c0d00-7ef4-11ea-9d8a-ecb0e668c22d.png)
 
 This mode is activated by un-checking "Register my server...".
 
