@@ -1,6 +1,6 @@
 **This is the home of the official documentation for Jamulus.**
 
-#### To get playing with Jamulus, [>> start here <<](Software-Manual)
+#### To get playing with Jamulus [>> start here <<](Software-Manual)
 
 ![Homepage picture](https://github.com/corrados/jamulus/blob/master/src/res/homepage/jamulusbannersmall.png)
 
