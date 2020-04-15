@@ -4,6 +4,10 @@
 
 **Windows users**: Use a sound card with a native ASIO driver to ensure the lowest possible latencies. Or you can try using a [free ASIO driver](http://www.asio4all.org) instead.
 
+## Compatible hardware
+
+Success with Jamulus is partially dependent on the quality of your audio device / sound card. Some built-in sound cards will not have low enough latency, or good enough hardware, to work properly. Please see this list of [known good hardware](Sound-Devices).
+
 ## Points to note
 
 * You must mute your direct signal and **only hear your instrument signal coming back from the server**. Otherwise you will not be in sync with the other musicians.
@@ -12,21 +16,6 @@
 
 * See also [this forum discussion](https://sourceforge.net/p/llcon/discussion/533517/thread/d3dd58eedc/#b994) about using Garageband with Jamulus.
 
-
-***
-
-
-**Sound cards which tested and verified to work well with Jamulus:**
-
-* Soundblaster live with kX ASIO driver
-
-* Soundblaster Audigy 4
-
-* Behringer UCA202 (USB audio)
-
-* Behringer XENYX 502 (USB audio)
-
-* Lexicon Omega (USB audio)
 
 # Example Setups
 
