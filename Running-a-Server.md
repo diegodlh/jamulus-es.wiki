@@ -30,6 +30,28 @@ Share them your public IP. Instead of selecting a server in the public list, the
 
 <img src="https://github.com/corrados/jamulus/blob/master/src/res/homepage/connect.jpg"/>
 
+
+### Q: As IP for the server, do you use the official IP address or your local IP (192.168.x.x) ?
+
+The local IP address is visible from your local network only. If you run this server from your home network you should [follow these instructions to make your home server visible from outside](https://github.com/corrados/jamulus/wiki/Running-a-Private-Server#operating-a-private-server-behind-a-home-network-router).
+
+### Q: What port numbers can I use?
+
+Keep the default UDP ports. The actual default port is documented by the [command line](https://github.com/corrados/jamulus/wiki/Command-Line-Options). At the time of writing this documentation, the port number is 22124. 
+
+### Q. Is a private server a direct server without contact to the Jamulus Central Server?
+
+Yes. The Central Server is a catalog of Jamulus servers that register to the Central Server when they start. Behing private mainly means that you are not visible in the catalog.
+
+To turn a private server to a public server, simply add the following argument to the command line
+
+```
+ --centralserver jamulus.fischvolk.de
+```
+
+Despite a public server is immediately available on the public network, it might take time to appear in the catalog. One possible reason is that there are already to many public servers in the catalog and your server [should have to wait for more room](https://github.com/corrados/jamulus/issues/50).  
+
+
 ### Q. What about bandwidth?
 
 You will need a minimum of 600Kbps multiplied by the number of people (who aren't on the server's own network) using your server. However, the actual usage will likely be more if people have set their clients to higher quality audio settings.
