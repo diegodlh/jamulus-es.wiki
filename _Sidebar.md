@@ -14,6 +14,8 @@
 
 ## More
 
+> #### [Demos](Demos)
+
 > #### [Configuration](Command-Line-Options) 
 
 > #### [Tips & Tricks](Tips,-Tricks-&-More)
