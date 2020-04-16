@@ -2,7 +2,7 @@
 
 This page lists hardware known to work or not work with Jamulus. Please update with any new information you have.
 
-# Known to Work with Jamulus
+## Known to Work with Jamulus
 * Soundblaster live with kX ASIO driver
 
 * Soundblaster Audigy 4
