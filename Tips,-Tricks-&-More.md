@@ -1,6 +1,10 @@
 [Home](Home) \> Tips, Tricks & More
 
+##  Using Jamulus audio in Zoom (or other) meeting apps
 
+Several users have reported success allowing a "virtual audience" for a Jamulus session by using [Jack audio](https://jackaudio.org) to route the Jamulus signal through the JackRouter to the target application. 
+
+You can also use Voicemeeter (Banana) to route Jamulus output to multiple destinations, for example to your headphones and the meeting application at the same time.
 
 ## Making a server status page
 
