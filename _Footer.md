@@ -10,5 +10,9 @@ For Windows, Macintosh and Linux
 
 * ### Found a bug or have a feature request? Please post these to [Github Issues](https://github.com/corrados/jamulus/issues)
 
+## Tell Us About Jamulus!
+
+**If you have a couple of minutes, please [fill out our anonymous survey](https://forms.gle/hSSjsxjWj2Pnp5kr7)!**
+
 
 
