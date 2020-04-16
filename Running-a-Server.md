@@ -16,6 +16,20 @@ While having a [private server](Choosing-a-Server-Type) is ultimately the only w
 
 Note also the "New Client Level" in your Jamulus settings, which means new connections to your server can have their volume set to 0%. 
 
+### Q: I have created a server but it is joining the Central Server, hence I can't have my server for my band only
+
+You probably run your server command line without removing the definition of the Central Server. Removing the following argument should prevent your server to join the public community
+
+```
+ --centralserver jamulus.fischvolk.de
+```
+
+### Q: If I don't register on the Server List, how can my bandmembers  connect?
+
+Share them your public IP. Instead of selecting a server in the public list, they should copy paste this IP in the "Server Name/Address" field
+
+<img src="https://github.com/corrados/jamulus/blob/master/src/res/homepage/connect.jpg"/>
+
 ### Q. What about bandwidth?
 
 You will need a minimum of 600Kbps multiplied by the number of people (who aren't on the server's own network) using your server. However, the actual usage will likely be more if people have set their clients to higher quality audio settings.
