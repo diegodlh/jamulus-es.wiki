@@ -1,7 +1,8 @@
 [Home](Home) \> [Using Jamulus](Software-Manual) \> [Hardware Setup](Hardware-Setup) \> Known good devices
 
-This page lists hardware and known to work or not work with Jamulus. Please update with any new information you have.
+This page lists hardware known to work or not work with Jamulus. Please update with any new information you have.
 
+# Known to Work with Jamulus
 * Soundblaster live with kX ASIO driver
 
 * Soundblaster Audigy 4
@@ -13,6 +14,8 @@ This page lists hardware and known to work or not work with Jamulus. Please upda
 * Behringer XENYX Q802USB (USB audio) [Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip)
 
 * Behringer XR18/XR16/XR12 digital mixers (USB Audio)
+
+* Behringer UMC202HD and UMC404HD interfaces (USB Audio)
 
 * Lexicon Omega (USB audio)
 
