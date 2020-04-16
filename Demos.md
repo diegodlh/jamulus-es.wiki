@@ -1,8 +1,13 @@
 [Home](Home) \> [Using Jamulus](Software-Manual) \> Examples of Use
 
-Here's some examples of Jamulus being used in the real world. Feel free to add your own!
+### Here's some examples of Jamulus being used in the real world. 
 
-[JAMULUS THE MOVIE 28th March 2020](https://www.youtube.com/watch?v=2x-gwMmVK-s)
+**Feel free to add your own!**
+
+
+* This video documents [Volker Fischer's](https://sourceforge.net/u/corrados/profile/) online jam session with [his band Jitterbuffer](https://youtu.be/c8838jS2g3U)
+
+* [Jamulus The Movie 28th March 2020](https://www.youtube.com/watch?v=2x-gwMmVK-s)
 
 
 
