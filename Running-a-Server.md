@@ -60,7 +60,7 @@ A typical jam might have 4 people, for which you would need 600Kbps * 4 = 2,400K
 
 ## Before you start
 
-Please make sure you read the overview on [Server Types](Choosing-a-Server-Type). 
+**Please make sure you read the overview on [Server Types](Choosing-a-Server-Type).**
 
 ### Points to note
 
