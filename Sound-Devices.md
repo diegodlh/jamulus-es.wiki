@@ -20,3 +20,5 @@ This page lists hardware known to work or not work with Jamulus. Please update w
 * Lexicon Omega (USB audio)
 
 * Yamaha AG03 (USB audio)
+
+* Focusrite Scarlett interfaces (USB Audio) Note: if you have issues with the buffer size going to 136 download the updated driver version `4.64.15.598` from [http://beta.focusrite.com/](http://beta.focusrite.com/)
