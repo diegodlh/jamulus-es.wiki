@@ -5,9 +5,9 @@
 **Feel free to add your own!**
 
 
-* This video documents [Volker Fischer's](https://sourceforge.net/u/corrados/profile/) online jam session with [his band Jitterbuffer](https://youtu.be/c8838jS2g3U)
+* [This video](https://youtu.be/c8838jS2g3U) documents [Volker Fischer's](https://sourceforge.net/u/corrados/profile/) online jam session with his band _Jitterbuffer_
 
-* [Jamulus The Movie 28th March 2020](https://www.youtube.com/watch?v=2x-gwMmVK-s)
+* [Jamulus The Movie - 28th March 2020](https://www.youtube.com/watch?v=2x-gwMmVK-s)
 
 
 
