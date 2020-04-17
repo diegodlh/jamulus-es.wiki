@@ -1,3 +1,5 @@
+[Home](Home) \> [Using Jamulus](Software-Manual) \> Frequently Asked Questions
+
 # Servers
 
 
