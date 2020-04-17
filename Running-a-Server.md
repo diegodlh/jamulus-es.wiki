@@ -2,7 +2,7 @@
 
 ## Before you start
 
-Please make sure you read the overview on [Server Types](Choosing-a-Server-Type). The [F.A.Q](https://github.com/corrados/jamulus/wiki/F.A.Q) page may also be helpfull.
+Please make sure you read the overview on [Server Types](Choosing-a-Server-Type). The [F.A.Q](https://github.com/corrados/jamulus/wiki/F.A.Q) page may also be helpful.
 
 ### Points to note
 
