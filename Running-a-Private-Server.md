@@ -38,6 +38,36 @@ Most domestic Internet connections will change their IP address after a period (
 
 Note also that your home router may also change the IP address of the machine that you are running your server on. In which case you may need either to give that machine a static IP in the router's DHCP configuration, or simply port forward to all the addresses in your LAN. 
 
+# Troubleshooting
+
+### Q: **Linux**: I have created a server but it is joining the Central Server but I don't want it to.
+
+To enable a private server, do not use the `--centralserver` (`-e`) when starting your server command line.
+
+### Q: If I don't register on the Server List, how can my band members  connect?
+
+Given them your public IP (use [Google](https://www.google.com/search?q=whatsmyip)). Instead of selecting a server in the public list, they should put this address in the "Server Name/Address" field:
+
+<img src="https://github.com/corrados/jamulus/blob/master/src/res/homepage/connect.jpg"/>
+
+
+### Q: As IP for the server, do you use the official IP address or your local IP (192.168.x.x) ?
+
+You should connect your own Jamulus client to the local IP address of the server since only you can see that. Everyone else needs your public address (see above question).
+
+### Q: What port numbers can I use?
+
+Keep the default UDP ports. The actual default port is documented by the [command line](https://github.com/corrados/jamulus/wiki/Command-Line-Options). At the time of writing this documentation, the port number is **22124**. 
+
+### Q. Is a private server a direct server without contact to the Jamulus Central Server?
+
+Yes. Please see [Server Types](Choosing-a-Server-Type)
+
+### Q. Can I convert my private server to being a public one?
+
+Yes. Simply check the "Register..." box and fill out the details. A public server will be immediately available on the public network, but it might take time to appear in the catalog. One possible reason is that there are already to many public servers in the catalog and your server [should have to wait for more room](https://github.com/corrados/jamulus/issues/50).  
+
+
 
 
 
