@@ -64,7 +64,7 @@ Yes. Please see [Server Types](Choosing-a-Server-Type)
 
 ### Q. Can I convert my private server to being a public one?
 
-Yes. Simply check the "Make my Server Public" box in the server window and fill out the details. 
+Yes. Simply check the "Make my Server Public" box in the server window and fill out the details. Remember that you also do not need to port forward if you have a public server.
 
 
 
