@@ -12,7 +12,7 @@ For Windows, Macintosh and Linux
 
 ## Tell Us About Jamulus!
 
-**If you have a couple of minutes, please [fill out our anonymous survey](https://forms.gle/hSSjsxjWj2Pnp5kr7)!**
+**If you have a couple of minutes, please [fill out our anonymous survey!](https://forms.gle/hSSjsxjWj2Pnp5kr7)**
 
 
 
