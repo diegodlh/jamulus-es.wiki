@@ -16,7 +16,7 @@ Hit return to start the server. It automatically registers at the official centr
 
 You can stop the server by quitting the server window, or by typing CTRL+C in the Terminal.
 
-**If you want to run a client on the same machine**, simply start Jamulus as you would normally (it will be in client mode). Note that you should connect the client to `localhost ` in this case for best performance.
+**If you want to run a client on the same machine**, FIRST start Jamulus as you would normally (it will be in client mode). THEN start your server as above. Note that you should connect the client to `localhost ` in this case for best performance.
 
 
 ***
