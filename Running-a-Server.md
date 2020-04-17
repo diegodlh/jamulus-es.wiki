@@ -2,7 +2,7 @@
 
 ## Before you start
 
-Please make sure you read the overview on [Server Types](Choosing-a-Server-Type). 
+**Please make sure you read the overview on [Server Types](Choosing-a-Server-Type).** 
 
 The [F.A.Q](F.A.Q) page may also be helpful.
 
