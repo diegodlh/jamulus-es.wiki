@@ -30,4 +30,4 @@ This page lists hardware known to work or not work with Jamulus. Please update w
 * resident audio T4 (Thunderbolt audio)
 
 * Zoom TAC-2 (Thunderbolt 2)
-* Zoom H4 (regular USB)
+* Zoom H4 (regular USB) - Works also with a Raspberry Pi4
