@@ -3,7 +3,7 @@
 
 ## You will need
 
-1. A PC (either **Windows** 10, **Mac**Book/iMac or **Linux**)
+1. A PC (either Windows 10, MacBook/iMac or Linux)
 
 1. Either a microphone in the PC, or a socket on the side/back to plug a microphone in
 
@@ -30,11 +30,11 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 ## Installing Jamulus
 
+**For Windows users**: It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) before installing Jamulus. **Then simply [download and run the installer](https://sourceforge.net/projects/llcon/files/).** 
+
 ### [For Macintosh users](Installation-for-Macintosh)
 
 ### [For Linux users](Installation-for-Linux)
-
-**For Windows users**: It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) before installing Jamulus. **Then simply download and run the installer.** 
 
 ## Using Jamulus
 
