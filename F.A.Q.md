@@ -2,6 +2,10 @@
 
 # Running Jamulus as a client (playing with others)
 
+### Q: How much bandwith do I need?
+
+Please see the [overview page](Software-Manual)
+
 
 # Servers - General
 
