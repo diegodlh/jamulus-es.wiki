@@ -1,4 +1,4 @@
-[Home](Home) \> [Using Jamulus](Software-Manual) \> Frequently Asked Questions
+[Home](Home) \> Frequently Asked Questions
 
 # Running Jamulus as a client (playing with others)
 
