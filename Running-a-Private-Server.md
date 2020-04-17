@@ -67,7 +67,7 @@ Yes. Please see [Server Types](Choosing-a-Server-Type)
 
 ### Q. Can I convert my private server to being a public one?
 
-Yes. Simply check the "Register..." box and fill out the details. A public server will be immediately available on the public network, but it might take time to appear in the catalog. As of April 2020, one possible reason is that there are already too many public servers in the catalog and your server [should have to wait for more room](https://github.com/corrados/jamulus/issues/50).  
+Yes. Simply check the "Make my Server Public" box in the server window and fill out the details. A public server will be immediately available on the public network, but it might take time to appear in the catalog. As of April 2020, one possible reason is that there are already too many public servers in the catalog and your server [should have to wait for more room](https://github.com/corrados/jamulus/issues/50).  
 
 
 
