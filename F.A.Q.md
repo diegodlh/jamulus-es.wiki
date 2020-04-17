@@ -31,6 +31,12 @@ You will need a minimum of 200Kbps multiplied by the number of people (who aren'
 
 A typical jam might have 4 people, for which you would need 200Kbps * 4 = 800Kbs (0.8Mbps) up and down. So if you have a 10Mbits down and 1Mbps up broadband connection, **you may start running out of bandwidth if a fifth player joins**, particularly if other musicians choose settings that increase their usage. You may want to [check that you have enough speed](https://fast.com) for that. [Read more](Quality,-delay-and-network-bandwidth) about bandwidth use at different quality settings. 
 
+# Servers - Public
+
+### Q. Why doesn't my server show up in the list?
+
+As of April 2020, there are various reasons for this, but we are working to make it better. If you or your friends can't see your server, you may need to wait, or start your client with the `--showallservers` option and try connecting from there ([see this page](Command-Line-Options) on how to start your client with a config option).
+
 # Servers - Private
 
 ### Q: **_Linux_**: I have created a server but it is joining the Central Server but I don't want it to.
@@ -61,5 +67,4 @@ Yes. Please see [Server Types](Choosing-a-Server-Type)
 Yes. Simply check the "Make my Server Public" box in the server window and fill out the details. A public server will be immediately available on the public network, but it might take time to appear in the catalog. As of April 2020, one possible reason is that there are already too many public servers in the catalog and your server [should have to wait for more room](https://github.com/corrados/jamulus/issues/50).  
 
 
-# Servers - Public
 
