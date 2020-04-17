@@ -9,5 +9,5 @@
 
 * [Jamulus The Movie - 28th March 2020](https://www.youtube.com/watch?v=2x-gwMmVK-s)
 
-
+* [introductory video showing setup](https://www.youtube.com/watch?v=lB4ZxDb9vnU) (not a Demo as such)
 
