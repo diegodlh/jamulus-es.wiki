@@ -14,7 +14,7 @@
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
 
-## How Jamulus Works
+## How Jamulus works
 
 Here's how things work in the default mode. You can also run your [own server](Running-a-Server) if you wish.
 
