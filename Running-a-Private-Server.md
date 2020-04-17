@@ -53,7 +53,7 @@ Given them your public IP (use [Google](https://www.google.com/search?q=whatsmyi
 <img src="https://github.com/corrados/jamulus/blob/master/src/res/homepage/connect.jpg"/>
 
 
-### Q: As IP for the server, do you use the official IP address or your local IP (192.168.x.x) ?
+### Q: As IP for the server, do you use the official IP address or your local IP address ?
 
 You should connect your own Jamulus client to the local IP address of the server since only you can see that. Everyone else needs your public address (see above question).
 
