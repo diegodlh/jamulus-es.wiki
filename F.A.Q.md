@@ -1,6 +1,6 @@
 [Home](Home) \> [Using Jamulus](Software-Manual) \> Frequently Asked Questions
 
-# Servers
+# Servers - General
 
 
 ### Q: Will having my own server makes things better? 
