@@ -40,9 +40,11 @@ Note also that your home router may also change the IP address of the machine th
 
 # Troubleshooting
 
-### Q: **Linux**: I have created a server but it is joining the Central Server but I don't want it to.
+**Note**: Please ensure you read [Server Types](Choosing-a-Server-Type), which explains the difference between public and private servers.
 
-To enable a private server, do not use the `--centralserver` (`-e`) when starting your server command line.
+### Q: **_Linux_**: I have created a server but it is joining the Central Server but I don't want it to.
+
+To enable a private server, do not use the `--centralserver` (`-e`) option when starting your server command line.
 
 ### Q: If I don't register on the Server List, how can my band members  connect?
 
