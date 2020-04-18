@@ -1,6 +1,8 @@
+# DRAFT DO NOT PUBLISH
+
 **Each Central Server can only list a maximum of 200 servers at any one time.**
 
-When you start a public server, you will see a message saying whether your server has been successfully listed or not.
+When you start a public server, you will see a message saying whether your server has been successfully listed or not (**Headless server operators: please see note below**).
 
 ![full](https://user-images.githubusercontent.com/4561747/79672388-60c2a500-81c9-11ea-9165-9a11241b3c89.png)
 
