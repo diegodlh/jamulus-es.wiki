@@ -39,11 +39,6 @@ As of April 2020, there are various reasons for this, but we are working to make
 
 # Servers - Private
 
-### Q: **_Linux_**: I have created a server but it is joining the Central Server but I don't want it to.
-
-To enable a private server, do not use the `--centralserver` (`-e`) option when starting your server command line.
-
-
 ### Q: As IP for the server, do you use the official IP address or your local IP address ?
 
 You should connect your own Jamulus client to the local IP address of the server since only you can see that. Everyone else needs your public address (see above question).
@@ -60,5 +55,7 @@ Yes. Please see [Server Types](Choosing-a-Server-Type)
 
 Yes. Simply check the "Make my Server Public" box in the server window and fill out the details. Remember that you also do not need to port forward if you have a public server.
 
+### Q: **Headless Linux**: I have created a server but it is joining the Central Server but I don't want it to.
 
+To enable a private server, do not use the `--centralserver` (`-e`) option when starting your server command line.
 
