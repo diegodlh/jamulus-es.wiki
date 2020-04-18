@@ -43,12 +43,6 @@ As of April 2020, there are various reasons for this, but we are working to make
 
 To enable a private server, do not use the `--centralserver` (`-e`) option when starting your server command line.
 
-### Q: If I don't register on the Server List, how can my band members  connect?
-
-Given them your public IP (use [Google](https://www.google.com/search?q=whatsmyip)). Instead of selecting a server in the public list, they should put this address in the "Server Name/Address" field:
-
-<img src="https://github.com/corrados/jamulus/blob/master/src/res/homepage/connect.jpg"/>
-
 
 ### Q: As IP for the server, do you use the official IP address or your local IP address ?
 
