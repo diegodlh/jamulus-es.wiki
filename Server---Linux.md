@@ -8,8 +8,6 @@
 
 If you plan to run a server on your desktop machine, you can refer to [the Macintosh instructions](Server---Mac), altering the path to Jamulus accordingly.
 
-You will then need to set up your sound card with Jack (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately) so that Jamulus is using the correct inputs and outputs. 
-
 # Running a "headless" server 
 
 The following guide is for running Jamulus as a "pure" server on hardware without audio (eg on a 3rd party/cloud host)
