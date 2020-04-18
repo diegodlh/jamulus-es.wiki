@@ -13,7 +13,9 @@ If the Central Server is full, please wait until a slot becomes available (your 
 
 As of April 2020, in order to minimise the problem of exceeding the 200 server limit, we have created two Central Servers.
 
-When you start your server, it will attempt to register at the nearest Central Server unless you change it manually. Similarly, when a Jamulus client starts up, it will by default connect to the nearest Central Server (currently either US or Rest of World) unless that is changed manually.
+When you start your server, it will attempt to register at the nearest Central Server unless you change it manually. 
+
+Similarly, when a **Jamulus client starts up**, it will by default connect to the nearest Central Server (currently either US or Rest of World) unless that is changed manually.
 
 
 
