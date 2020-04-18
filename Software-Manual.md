@@ -5,7 +5,7 @@
 
 1. A PC (either Windows 10, MacBook/iMac or Linux)
 
-1. Headphones (otherwise you will probably get echo or feedback - particularly if singing or playing acoustic instruments)
+1. Headphones to prevent echo or feedback (particularly if singing or playing acoustic instruments)
 
 1. An Internet connection speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
 
