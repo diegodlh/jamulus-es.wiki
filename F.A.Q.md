@@ -7,7 +7,7 @@
 Please see the [overview page](Software-Manual)
 
 
-# Servers - General
+# Servers (hostig musicans) - General
 
 ### Q: Will having my own server makes things better? 
 
