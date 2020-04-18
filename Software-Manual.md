@@ -36,7 +36,7 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 ### [For Linux users](Installation-for-Linux)
 
-## Using Jamulus
+## That's It! Now Get Playing With Jamulus!
 
 For detailed information on using Jamulus, please see the [Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md). 
 
