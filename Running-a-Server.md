@@ -25,11 +25,9 @@ The [F.A.Q](F.A.Q) page may also be helpful.
 
 ## Server installation guides
 
-1. [Windows](Server--Windows)
-1. [Macintosh](Server---Mac)
-1. [Linux](Server---Linux)
-1. [Raspberry Pi](Server---Raspberry-Pi)
+### [Windows](Server--Windows)
+### [Macintosh](Server---Mac)
+### [Linux](Server---Linux)
+### [Raspberry Pi](Server---Raspberry-Pi)
 
-## Running Servers
 
-Refer to the [command line options](Command-Line-Options) for the runtime configuration of your server. 
