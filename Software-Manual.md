@@ -5,11 +5,11 @@
 
 1. A PC (either Windows 10, MacBook/iMac or Linux)
 
-1. Either a microphone in the PC, or a socket on the side/back to plug a microphone in
-
 1. Headphones (otherwise you will probably get echo or feedback)
 
 1. An Internet connection speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
+
+1. Optional: If you want talk to other musicians, either a microphone in the PC, or a socket on the side/back to plug a microphone in. But you can communicate over the text chat window if you don't have a mic.
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
