@@ -6,7 +6,7 @@ When you start a public server, you will see a message saying whether your serve
 
 ![full](https://user-images.githubusercontent.com/4561747/79672388-60c2a500-81c9-11ea-9165-9a11241b3c89.png)
 
-If it does not, please wait until a slot becomes available (your server will keep trying). 
+If the Central Server is full, please wait until a slot becomes available (your server will keep trying). 
 
 
 ## US and Non-US Central Servers
