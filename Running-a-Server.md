@@ -4,7 +4,7 @@
 
 ## Server types
 
-It's **very important** that you read and understand what type of server you want to run. Please read the overview on [Server Types](Choosing-a-Server-Type)
+It's **very important** that you read and understand what type of server you want to run. **Please read the overview on [Server Types](Choosing-a-Server-Type)** then come back here.
 
 ## Speed and latency - are you sure?
 
