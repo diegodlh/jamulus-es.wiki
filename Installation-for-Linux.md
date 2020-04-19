@@ -2,12 +2,11 @@
 
 **Right now, we don't have any installation packages available, but compile the sources is quite easy.**
 
-Required packages: 
+Open up a terminal (command line) window and either use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to get the sources, or clone with git if you have git installed:
 
-- Build-Essential
-- Qt4/Qt5 (devel packages, too!)
-- Jack (devel packages, too!)
-- [QjackCtl](https://qjackctl.sourceforge.io/) can be a good help configure jack
+`git clone https://github.com/corrados/jamulus.git`
+
+## Install the dependent packages
 
 On the most common Linux distributions, the following command should prepare the system for compilation:
 
@@ -17,25 +16,27 @@ On Fedora use:
 
 `sudo dnf install jack-audio-connection-kit-dbus jack-audio-connection-kit-devel qt5-qtdeclarative-devel`
 
+Now `cd `into the jamulus directory and compile the sources with the following commands (may take several minutes to run):
+
 ~~~
 qmake Jamulus.pro
 make clean
 make
 ~~~
 
+You will then need to set up your sound card with Jack (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package) so that Jamulus is using the correct inputs and outputs. 
+
 Run the application with `$ ./Jamulus`
 
-Note that the "make clean" is essential to remove the automatically generated Qt files which are present in the .tar.gz file and may not match the Qt version you are using.
+## Notes for geeks
 
-To use an external shared OPUS library instead of the built-in use qmake `"CONFIG+=opus_shared_lib" Jamulus.pro`.
+* Note that the "make clean" is essential to remove the automatically generated Qt files which are present in the .tar.gz file and may not match the Qt version you are using.
 
-To use this file configure the software with `qmake "CONFIG+=noupcasename" Jamulus.pro` to make sure the output target name of this software is jamulus instead of Jamulus.
+* To use an external shared OPUS library instead of the built-in use qmake `"CONFIG+=opus_shared_lib" Jamulus.pro`.
 
-Jamulus is also compatible with Qt5.
+* To use this file configure the software with `qmake "CONFIG+=noupcasename" Jamulus.pro` to make sure the output target name of this software is jamulus instead of Jamulus.
 
-
-
-You will then need to set up your sound card with Jack (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately) so that Jamulus is using the correct inputs and outputs. 
+* Jamulus is also compatible with Qt5.
 
 ## All installed?
 
