@@ -4,7 +4,7 @@
 
 After installing Jamulus you will find an entry for "Jamulus server" in the Windows start menu.
 
-When starting the server, it automatically registers at the official central server. Just type in the name, city and country so that other users can easily identify you. **Please also this this [important note on Central Servers](Central-Servers).**
+When starting the server, it automatically registers at the official central server. Just type in the name, city and country so that other users can easily identify you. **Please also see this [important note on Central Servers](Central-Servers).**
 
 If you want the server to be started automatically on each Windows start, enable the corresponding check box. 
 
