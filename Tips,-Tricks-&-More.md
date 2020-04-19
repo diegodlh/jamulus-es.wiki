@@ -69,9 +69,9 @@ jack_connect Jamulus:'output right' system:playback_2
 
 ## Using the --ctrlmidich MIDI controller channel option
 
-Jamulus user [Ignotus](https://sourceforge.net/u/jammerman/profile/) writes - If you want to use a generic MIDI controller:
+Jamulus user [Ignotus](https://sourceforge.net/u/jammerman/profile/) writes: If you want to use a generic MIDI controller, you will need to re-compile the sources:
 
-In the file `src/soundbase.cpp`, go to line 290 and remove the ` - 70` at the end (not the semicolon). Save and compile.
+In the file `src/soundbase.cpp`, go to line 290 and remove the ` - 70` at the end (not the semicolon). Save and [compile](Compiling).
 
 MIDI CC messages consist of a Control Number, Controller Value, and Channel.
 
