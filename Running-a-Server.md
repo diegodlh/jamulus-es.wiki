@@ -27,7 +27,7 @@ A typical jam might have 4 people, for which you would need 200Kbps * 4 = 800Kbs
 
 - Running a server may require you to adjust any firewalls running on or outside of your machine. 
 
-- Running a **private server** will require you to port forward on your router. 
+- Running a **private server** (but not a public one) will require you to port forward on your router. 
 
 - Jamulus doesn't currently support IPv6
 
