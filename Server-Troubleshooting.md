@@ -15,9 +15,9 @@ If you are registered OK and you or your friends can't see your server, you may 
 It's best to connect your client to `localhost` (or the IP address of the server's machine on your network if it's not the same). Do not connect via the sever's public (WAN) address.
 
 
-### As IP for the server, do you use the official IP address or your local IP address ?
+### What address do I give to people so that they can connect to my server?
 
-You should connect your own Jamulus client to the local IP address of the server since only you can see that. Everyone else needs your public address (see above question).
+This should be your public IP address (find that with Google). Connect your own Jamulus client to your local IP address. Note that your public IP address can change - see the note on "dynamic DNS" in [this guide](Running-a-Private-Server).
 
 ### What port numbers can I use?
 
