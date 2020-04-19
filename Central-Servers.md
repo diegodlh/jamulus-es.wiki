@@ -1,5 +1,8 @@
 # DRAFT DO NOT PUBLISH
 
+[Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
+
+
 **Each Central Server can only list a maximum of 200 servers at any one time.**
 
 When you start a public server, you will see a message saying whether your server has been successfully listed or not (_Headless server operators: please see note below_).
@@ -22,7 +25,7 @@ Similarly, when a **Jamulus client starts up**, it will by default connect to th
 
 As of April 2020, you will need to register with the appropriate Central Server manually. 
 
-For servers in North America, add this port number to your `-e` option:
+For servers in North America, add this port number to your `-e` (`--centralserver`) option:
 
 `-e jamulus.fischvolk.de:22224`
 
