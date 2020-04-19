@@ -37,7 +37,7 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 # Installing Jamulus
 
-**For Windows users**: It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) before installing Jamulus. **Then simply [download and run the installer](https://sourceforge.net/projects/llcon/files/).** 
+**For Windows users**: It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) before installing Jamulus. **Then simply [download and run the installer](https://sourceforge.net/projects/llcon/files/)** (or [compile them yourself](Compiling) if you feel inclined).
 
 ### [For Macintosh users](Installation-for-Macintosh)
 
