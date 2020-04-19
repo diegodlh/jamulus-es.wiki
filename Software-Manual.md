@@ -14,9 +14,9 @@
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
 
-## How Jamulus works
+## How Jamulus works (in general)
 
-Here's how things work in the default mode. You can also run your [own server](Running-a-Server) if you wish.
+**Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over he world:**
 
 ![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
 
