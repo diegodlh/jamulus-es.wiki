@@ -2,7 +2,7 @@
 
 _We are currently compiling a list of common problems and solutions._
 
-* **You must mute your direct signal and only hear your instrument signal coming back from the server**. Otherwise you will not be in sync with the other musicians.
+* Finding it difficult to keep together? **You MUST mute your direct signal and only hear your instrument signal coming back from the server**. Otherwise you will not be in sync with the other musicians.
 
 * UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue with you not being able to see list of servers. "Block Fragmented IP Packets" should not be checked.
 
