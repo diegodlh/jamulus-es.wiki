@@ -1,5 +1,3 @@
-# DRAFT DO NOT PUBLISH
-
 [Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
 
 
