@@ -23,24 +23,17 @@ The following guide is for running Jamulus as a "pure" server on **hardware with
 
 _**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/profile/) maintains a [Docker image for Jamulus](https://hub.docker.com/r/grundic/jamulus) which you can use_
 
-Use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to get the sources, or clone with git:
+Get the sources and compile them according to the [Linux client install guide](Installation-for-Linux) **with the following changes:**
 
-`git clone https://github.com/corrados/jamulus.git`
+1. Do **NOT** install Jack package(s) (you don't need them on a headless server): 
 
-Install the dependent packages:
+* Debian/Ubuntu: libjack-jackd2-dev 
 
-`sudo apt-get install build-essential libqt4-dev`
+* Fedora: jack-audio-connection-kit-dbus and jack-audio-connection-kit-devel)
 
-Now `cd `into the jamulus directory and compile the sources with the following commands (may take several minutes to run):
+2. Compile the sources with `qmake "CONFIG+=nosound" Jamulus.pro` to ignore Jack.
 
-`qmake "CONFIG+=nosound" Jamulus.pro`
-
-`make clean`
-
-`make`
-
-
-Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory). 
+3. Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory). 
 
 The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`
 
