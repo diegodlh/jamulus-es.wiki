@@ -14,8 +14,6 @@
 
 ## More
 
-> #### [FAQ](F.A.Q)
-
 > #### [Demos](Demos)
 
 > #### [Configuration](Command-Line-Options) 
