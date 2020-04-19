@@ -26,7 +26,7 @@ make clean
 make
 ~~~
 
-You will then need to set up your sound card with Jack (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package) so that Jamulus is using the correct inputs and outputs. 
+**You will then need to set up your sound card with Jack** (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package) so that Jamulus is using the correct inputs and outputs. 
 
 **Run the application with `$ ./Jamulus`** (you should see the Jamulus client window appear)
 
