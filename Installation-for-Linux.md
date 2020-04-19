@@ -18,7 +18,7 @@ On Fedora use:
 
 ## Compile this bad boy
 
-Now `cd `into the jamulus directory and compile the sources with the following commands (the last `make` may take several minutes to run):
+Now `cd` into the jamulus sources directory and compile the sources with the following commands (the last `make` may take several minutes to run):
 
 ~~~
 qmake Jamulus.pro
