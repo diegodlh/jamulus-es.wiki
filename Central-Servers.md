@@ -30,7 +30,7 @@ For servers in the rest of the world:
 
 `-e jamulus.fischvolk.de`
 
-*Note also that as of time of writing, you will not see a message in the logs about whether you have successfully connected or not.*
+*Note also that as of time of writing, you will not see a message in the logs about whether you have successfully connected.*
 
 
 
