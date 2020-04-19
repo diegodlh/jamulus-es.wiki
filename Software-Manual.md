@@ -28,7 +28,7 @@ To avoid "latency" (delay between you playing your instrument and you hearing it
 
 While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on.  
 
-## Installing Jamulus
+# Installing Jamulus
 
 **For Windows users**: It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) before installing Jamulus. **Then simply [download and run the installer](https://sourceforge.net/projects/llcon/files/).** 
 
@@ -36,7 +36,7 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 ### [For Linux users](Installation-for-Linux)
 
-## All installed?
+# All installed?
 
 Have a look [Hardware Setup](Hardware-Setup) 
 
@@ -44,7 +44,7 @@ For detailed information on using Jamulus, please see the [Help Manual](https://
 
 **Also [this excellent guide](http://web.archive.org/web/20200406181452/https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) (or [directly on Facebook](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/)).**
 
-## Having trouble?
+# Having trouble?
 
 Please see the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
 
