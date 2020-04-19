@@ -11,5 +11,5 @@
 
 * [Introductory video showing setup](https://www.youtube.com/watch?v=lB4ZxDb9vnU) (not a demo as such)
 
-![A typical Jamulus jam. Rippin' in up in real time!](https://user-images.githubusercontent.com/4561747/79686092-969d7300-8235-11ea-84ab-9104f74753ca.png)
+![A typical Jamulus jam!](https://user-images.githubusercontent.com/4561747/79686157-1f1c1380-8236-11ea-9fdb-8a791dd2713f.png)
 
