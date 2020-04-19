@@ -10,6 +10,7 @@
 
 1. You can remove the folder in the Downloads directory containing the `.dmg` file. It is no longer needed.
 
+You can also [compile your own binary](Compiling) if you feel so inclined.
 
 ***
 
