@@ -30,8 +30,6 @@ function loadserverstat ( $statfilename )
 
 
 
-***
-
 ## Jamulus client Linux start script
 
 Here's a Linux start script for Jamulus using an old Audigy4 sound card, the large number of available audio faders for which makes it hard to get the correct settings. 
