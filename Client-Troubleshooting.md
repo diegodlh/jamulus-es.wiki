@@ -4,9 +4,10 @@ _We are currently compiling a list of common problems and solutions._
 
 * **You must mute your direct signal and only hear your instrument signal coming back from the server**. Otherwise you will not be in sync with the other musicians.
 
+* UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue with you not being able to see list of servers. "Block Fragmented IP Packets" should **not **be checked.
+
+* Trouble using Garageband (or other DAW) with Jamulus? See [this forum discussion](https://sourceforge.net/p/llcon/discussion/533517/thread/d3dd58eedc/#b994)
+
 * When using a microphone while playing your other instrument, you can use a stereo audio input signal in your settings where one channel is connected to the instrument and the other channel is connected to a microphone signal. On the microphone channel an optional reverberation effect can be applied.
-
-* See also [this forum discussion](https://sourceforge.net/p/llcon/discussion/533517/thread/d3dd58eedc/#b994) about using Garageband with Jamulus.
-
 
 For anything else, please search or post on the [Discussion Forums](https://sourceforge.net/p/llcon/discussion/software/)
