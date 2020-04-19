@@ -39,6 +39,6 @@ A typical jam might have 4 people, for which you would need 200Kbps * 4 = 800Kbs
 
 # Having problems? Got issues?
 
-See the Server Troubleshooting FAQ
+See the [Server Troubleshooting FAQ](Server-Troubleshooting)
 
 
