@@ -4,7 +4,7 @@
 
 **_Please make sure you read the overview on [Server Types](Choosing-a-Server-Type)_.** 
 
-## Speed and latency
+## Speed and latency - are you sure?
 
 _The capability of the server itself (and the network it's on) is not the main determinant of the quality of a Jamulus session_
 
