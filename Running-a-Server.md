@@ -30,7 +30,7 @@ A typical jam might have 4 people, for which you would need 200Kbps * 4 = 800Kbs
 - Running a **private server** will require you to port forward on your router. 
 
 
-# All OK? Get installing!
+# All OK? Get set up!
 
 ### [Windows](Server--Windows)
 ### [Macintosh](Server---Mac)
