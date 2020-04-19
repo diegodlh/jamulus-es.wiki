@@ -20,6 +20,7 @@ If all is well, run in your chosen server mode as follows (or use systemd unit s
 
 `sudo chrt 99 ionice -c1 nice -n -20 ./Jamulus -s -n -e jamulus.fischvolk.de -o "yourServerName;yourCity;[country ID]"&`
 
+**Please also see this [important note on Central Servers](Central-Servers).**
 
 ***
 
