@@ -1,12 +1,12 @@
-# DRAFT DO NOT PUBLISH
-
 [Home](Home) \> [Running a Server](Running-a-Server) \> Troubleshooting FAQ
 
 # Servers - Public
 
-### Q. Why doesn't my server show up in the list?
+### Q. Why doesn't my server show up in the list? Why isn't in registering?
 
-As of April 2020, there are various reasons for this, but we are working to make it better. If you or your friends can't see your server, you may need to wait, or start your client with the `--showallservers` option and try connecting from there ([see this page](Command-Line-Options) on how to start your client with a config option).
+As of April 2020, there are various reasons for this, but please see this important note on [Central Server limits](Central-Servers).
+
+If you are registered OK and you or your friends can't see your server, you may need to wait, or start your client with the `--showallservers` option and try connecting from there ([see this page](Command-Line-Options) on how to start your client with a config option).
 
 # Servers - Private
 
