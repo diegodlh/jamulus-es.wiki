@@ -1,5 +1,11 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Troubleshooting FAQ
 
+# All server types
+
+## I'm running my client on the same machine as my server but I can't connect to it
+
+It's best to connect your client to `localhost` (or the IP address of the server's machine on your network if it's not the same). Do not connect via the sever's public (WAN) address.
+
 # Servers - Public
 
 ### Why doesn't my server show up in the list? Why isn't in registering?
@@ -30,3 +36,6 @@ Yes. Simply check the "Make my Server Public" box in the server window and fill 
 
 To enable a private server, do not use the `--centralserver` (`-e`) option when starting your server command line.
 
+## Nobody can connect to my server - but I'm port forwarding and can connect locally
+
+If you experience problems such as being unable to [connect to servers or an empty server list](https://sourceforge.net/p/llcon/discussion/533517/thread/b3eea395c4/), you may need to ask your ISP to give you a fixed address, if possible. Some ISPs in Europe are using the [Address plus Port (A+P)](https://en.wikipedia.org/wiki/Address_plus_Port) technique to conserve address space. This will break Jamulus for those running servers at home. 
