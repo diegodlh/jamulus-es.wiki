@@ -7,7 +7,7 @@ Required packages:
 - Build-Essential
 - Qt4/Qt5 (devel packages, too!)
 - Jack (devel packages, too!)
-- qjackctl can be a good help configure jack.
+- [QjackCtl](https://qjackctl.sourceforge.io/) can be a good help configure jack
 
 On the most common Linux distributions, the following command should prepare the system for compilation:
 
