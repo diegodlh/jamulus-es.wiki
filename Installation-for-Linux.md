@@ -16,7 +16,9 @@ On Fedora use:
 
 `sudo dnf install jack-audio-connection-kit-dbus jack-audio-connection-kit-devel qt5-qtdeclarative-devel`
 
-Now `cd `into the jamulus directory and compile the sources with the following commands (may take several minutes to run):
+## Compile this bad boy
+
+Now `cd `into the jamulus directory and compile the sources with the following commands (the last `make` may take several minutes to run):
 
 ~~~
 qmake Jamulus.pro
@@ -26,11 +28,11 @@ make
 
 You will then need to set up your sound card with Jack (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package) so that Jamulus is using the correct inputs and outputs. 
 
-Run the application with `$ ./Jamulus`
+**Run the application with `$ ./Jamulus`** (you should see the Jamulus client window appear)
 
 ## Notes for geeks
 
-* Note that the "make clean" is essential to remove the automatically generated Qt files which are present in the .tar.gz file and may not match the Qt version you are using.
+* The "make clean" is essential to remove the automatically generated Qt files which are present in the .tar.gz file and may not match the Qt version you are using.
 
 * To use an external shared OPUS library instead of the built-in use qmake `"CONFIG+=opus_shared_lib" Jamulus.pro`.
 
