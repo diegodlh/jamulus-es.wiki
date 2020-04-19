@@ -1,11 +1,5 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Troubleshooting FAQ
 
-# All server types
-
-### I'm running my client on the same machine as my server but I can't connect to it
-
-It's best to connect your client to `localhost` (or the IP address of the server's machine on your network if it's not the same). Do not connect via the sever's public (WAN) address.
-
 # Servers - Public
 
 ### Why doesn't my server show up in the list? Why isn't in registering?
@@ -15,6 +9,11 @@ It's best to connect your client to `localhost` (or the IP address of the server
 If you are registered OK and you or your friends can't see your server, you may need to wait, or start your client with the `--showallservers` option and try connecting from there ([see this page](Command-Line-Options) on how to start your client with a config option).
 
 # Servers - Private
+
+### I'm running my client on the same machine as my server but I can't connect to it
+
+It's best to connect your client to `localhost` (or the IP address of the server's machine on your network if it's not the same). Do not connect via the sever's public (WAN) address.
+
 
 ### As IP for the server, do you use the official IP address or your local IP address ?
 
