@@ -2,7 +2,9 @@
 
 # Points to note before you start
 
-**_Please make sure you read the overview on [Server Types](Choosing-a-Server-Type)_.** 
+## Server types
+
+It's **very important** that you read and understand what type of server you want to run. Please read the overview on [Server Types](Choosing-a-Server-Type)
 
 ## Speed and latency - are you sure?
 
