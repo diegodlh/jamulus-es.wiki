@@ -1,5 +1,7 @@
 # DRAFT DO NOT PUBLISH
 
+[Home](Home) \> [Running a Server](Running-a-Server) \> Troubleshooting FAQ
+
 # Servers (hosting musicians) - General
 
 ### Q: Will having my own server makes things better? 
