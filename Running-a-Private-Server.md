@@ -24,8 +24,6 @@ Once you have your router set up, you can get your external (WAN) IP address [us
 
 ### Points to note
 
-* If you are running a client on same machine as the server, it's best to connect your client to localhost (or the IP address of the server's machine on your network if it's not the same). Do not connect via the sever's public (WAN) address. 
-
 * You do not need to open a port range as shown in the example above as long as you want to start only one instance of the Jamulus server on the same machine.
 
 * If using a different port than the default port (22124) you have to enter the port number after the server name or IP address separated by a colon in the Jamulus client (e. g. jamulus.dyndns.org:22120).
