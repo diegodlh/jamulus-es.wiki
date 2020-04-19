@@ -17,7 +17,7 @@ It's best to connect your client to `localhost` (or the IP address of the server
 
 ### What address do I give to people so that they can connect to my server?
 
-This should be your public IP address (find that with Google). Connect your own Jamulus client to your local IP address. Note that your public IP address can change - see the note on "dynamic DNS" in [this guide](Running-a-Private-Server).
+This should be your public IP address (find that with [Google](https://www.google.com/search?q=whatsmyip)). Connect your own Jamulus client to your local IP address. Note that your public IP address can change - see the note on "dynamic DNS" in [this guide](Running-a-Private-Server).
 
 ### What port numbers can I use?
 
