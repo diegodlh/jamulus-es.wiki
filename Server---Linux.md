@@ -30,7 +30,7 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 **The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`**
 
-Create a non-privileged system user for the server to run as (will run as user jamulus, group nogroup):
+Create a non-privileged system user for the server to run as (will run as user _jamulus_, group _nogroup_):
 
 `sudo adduser --system --no-create-home`
 
