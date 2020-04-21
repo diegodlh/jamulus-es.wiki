@@ -22,7 +22,7 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 * Debian/Ubuntu: libjack-jackd2-dev 
 
-* Fedora: jack-audio-connection-kit-dbus and jack-audio-connection-kit-devel)
+* Fedora: jack-audio-connection-kit-dbus and jack-audio-connection-kit-devel
 
 2. Compile the sources with `qmake "CONFIG+=nosound" Jamulus.pro` to ignore Jack.
 
