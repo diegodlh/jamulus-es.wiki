@@ -28,7 +28,7 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 3. Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory). 
 
-The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`
+**The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`**
 
 Create a non-privileged system user for the server to run as (will run as user jamulus, group nogroup):
 
@@ -40,15 +40,12 @@ Once you have decided which mode you want your server to run in, use systemd to 
 
 Create a systemd unit file that will start the server at boot time (thanks to [David Harrold](https://sourceforge.net/u/dkxl/profile/) for this). 
 
-The unit file applies high priority CPU and I/O scheduling to the server process. This is optional (and may be ignored on some hosts). See also the note on low-latency kernels above. 
+The unit file applies high priority CPU and I/O scheduling to the server process. This is optional (and may be ignored on some hosts).
 
 Note also that the server log entries will go to journalctl (use [journald](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs) to see it ). 
 
 * _If the 'jamulus' user was created as belonging to no group, change the `Group=jamulus` to `Group=nogroup`. Otherwise startup of the service will fail._
-* If you are in North America change the  
-`ExecStart=/usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de -o "yourServerName;yourCity;[country ID]"`  
-line to   
-`ExecStart=/usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de:22224 -o "yourServerName;yourCity;[country ID]"`
+
 
 ~~~
 [Unit]
