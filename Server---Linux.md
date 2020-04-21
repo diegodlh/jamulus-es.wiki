@@ -44,9 +44,6 @@ The unit file applies high priority CPU and I/O scheduling to the server process
 
 Note also that the server log entries will go to journalctl (use [journald](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs) to see it ). 
 
-* _If the 'jamulus' user was created as belonging to no group, change the `Group=jamulus` to `Group=nogroup`. Otherwise startup of the service will fail._
-
-
 ~~~
 [Unit]
 Description=Jamulus-Server
@@ -55,7 +52,7 @@ After=network.target
 [Service]
 Type=simple
 User=jamulus
-Group=jamulus
+Group=nogroup
 NoNewPrivileges=true
 ProtectSystem=true
 ProtectHome=true
