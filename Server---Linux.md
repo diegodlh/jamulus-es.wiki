@@ -10,14 +10,7 @@ If you plan to run a server on your desktop machine, you can refer to [the Macin
 
 # Running a "headless" server 
 
-The following guide is for running Jamulus as a "pure" server on **hardware without audio** (eg on a 3rd party/cloud host)
-
-
-
-* This guide has been written for Ubuntu/Debian distributions using systemd.
-
-* You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.com/community/UbuntuStudio/RealTimeKernel) (eg. for Ubuntu 18.04: `sudo apt-get install linux-lowlatency-hwe-18.04`) but it is not essential.
-
+The following guide is for running Jamulus as a "pure" server on **hardware without audio** (eg on a 3rd party/cloud host) and assumes Ubuntu/Debian distributions using systemd.
 
 ## Compile sources, create a user
 
