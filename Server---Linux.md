@@ -32,7 +32,7 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 Create a non-privileged system user for the server to run as (will run as user jamulus, group nogroup):
 
-`sudo adduser --system --no-create-home --group jamulus`
+`sudo adduser --system --no-create-home`
 
 ## Create a start script
 
