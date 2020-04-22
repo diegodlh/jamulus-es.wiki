@@ -38,7 +38,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-s |--server         | Start in server mode                                                               |
 |-u |--numchannels    | Maximum number of channels. Default is 10, max 50 (server only)                                    |
 |-w |--welcomemessage | Welcome message on connect (server only)                                    |
-|-y  |--history        | Enable connection history and set file name .svg (server only)                   |
+|-y  |--history        | Enable connection history and set file name as `.svg` format (server only)                   |
 |-D |--histdays       | Number of days of history to display (server only)                          |
 |-z |--startminimized | Start minimizied (server only)                                              |
 |  |--ctrlmidich     | MIDI controller channel to listen on (client only, see [Tips & Tricks](Tips,-Tricks-&-More))                             |
