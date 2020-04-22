@@ -29,7 +29,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Line 6 Helix Stomp, read [Remote Jamming with Helix and Jamulus](https://jimamsden.wordpress.com/2020/04/04/remote-jamming-with-helix-and-jamulus/) for setup on a Mac.
 
-* resident audio T4 (Thunderbolt audio)
+* resident audio T4 (Thunderbolt 2)
 
 * Zoom TAC-2 (Thunderbolt 2)
 * Zoom H4 (regular USB) - Works also with a Raspberry Pi4
