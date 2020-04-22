@@ -35,5 +35,5 @@ This page lists hardware known to work or not work with Jamulus (although it may
 * Zoom H4 (regular USB) - Works also with a Raspberry Pi4
 
 * Steinberg UR22C (USB3, USBC 32bits 192khz)
-- Works directly on a Mac with a beautiful sound even with un-balanced jack.
-- Works on a Raspberry PI4 provided jackd version used is the one from /usr/bin. (Tweaking raspijamulus.sh)
+** Works directly on a Mac with a beautiful sound even with un-balanced jack.
+** Works on a Raspberry PI4 provided jackd version used is the one from /usr/bin. (Tweaking raspijamulus.sh)
