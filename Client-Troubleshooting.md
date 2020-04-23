@@ -12,7 +12,7 @@ You can set your "New Client Level" to a low value (eg 10), or set the musicians
 
 ### Not seeing a list of servers?
 
-UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue with you . "Block Fragmented IP Packets" should not be checked.
+UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue. "Block Fragmented IP Packets" should not be checked.
 
 ### Trouble using Garageband (or other DAW) with Jamulus? 
 
