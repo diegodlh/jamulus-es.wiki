@@ -4,6 +4,8 @@ _We are currently compiling a list of common problems and solutions._
 
 * Finding it difficult to keep together? **You MUST mute your direct signal and only hear your instrument signal coming back from the server**. Otherwise you will not be in sync with the other musicians.
 
+* **Getting hit by somebody joining your jam with feedback or noise? ** You can set your "New Client Level" to a low value (eg 10), or set the musicians you are playing with to "Solo" state (in the mixer panel on the right side). That way, either new entrants will be very quiet, or you won't hear them at all.
+
 * UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue with you not being able to see list of servers. "Block Fragmented IP Packets" should not be checked.
 
 * Trouble using Garageband (or other DAW) with Jamulus? See [this forum discussion](https://sourceforge.net/p/llcon/discussion/533517/thread/d3dd58eedc/#b994)
