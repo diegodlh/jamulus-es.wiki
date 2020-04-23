@@ -22,4 +22,8 @@ See [this forum discussion](https://sourceforge.net/p/llcon/discussion/533517/th
 
 When using a microphone while playing your other instrument, you can use a stereo audio input signal in your settings where one channel is connected to the instrument and the other channel is connected to a microphone signal. On the microphone channel an optional reverberation effect can be applied.
 
+
+***
+
+
 For anything else, please search or post on the [Discussion Forums](https://sourceforge.net/p/llcon/discussion/software/)
