@@ -12,6 +12,10 @@ On the most common Linux distributions, the following command should prepare the
 
 `sudo apt-get install build-essential libqt4-dev libjack-jackd2-dev`
 
+On Ubuntu (and Ubuntu Studio) 20.04, the following command should prepare the system for compilation:
+
+`sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev libjack-jackd2-dev`
+
 On Debian 11 (bullseye) or later use:
 
 `sudo apt-get install build-essential qtdeclarative5-dev libjack-jackd2-dev` 
