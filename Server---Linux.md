@@ -24,7 +24,7 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 * Fedora: jack-audio-connection-kit-dbus and jack-audio-connection-kit-devel
 
-2. Compile the sources with `qmake "CONFIG+=nosound" Jamulus.pro` to ignore Jack.
+2. Compile the sources with `qmake "CONFIG+=nosound" Jamulus.pro && make clean && make` to ignore Jack.
 
 3. Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory). 
 
@@ -32,7 +32,7 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 Create a non-privileged system user for the server to run as (will run as user _jamulus_, group _nogroup_):
 
-`sudo adduser --system --no-create-home`
+`sudo adduser --system --no-create-home jamulus`
 
 ## Create a start script
 
