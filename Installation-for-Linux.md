@@ -14,7 +14,7 @@ On the most common Linux distributions, the following command should prepare the
 
 On Ubuntu (and Ubuntu Studio) 20.04, use this instead:
 
-`sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev libjack-jackd2-dev`
+`sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev libjack-jackd2-dev qt5-default`
 
 On Debian 11 (bullseye) or later use:
 
