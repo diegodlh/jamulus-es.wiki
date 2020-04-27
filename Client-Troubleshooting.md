@@ -14,6 +14,8 @@ You can set your "New Client Level" to a low value (eg 10), or set the musicians
 
 UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue. "Block Fragmented IP Packets" should not be checked.
 
+In some cases, it may be your ISP that is blocking your use of Jamulus. See the note on the [server troubleshooting page](Server-Troubleshooting) about "Nobody can connect to my server" 
+
 ### Trouble using Garageband (or other DAW) with Jamulus? 
 
 See [this forum discussion](https://sourceforge.net/p/llcon/discussion/533517/thread/d3dd58eedc/#b994)
@@ -24,6 +26,5 @@ When using a microphone while playing your other instrument, you can use a stere
 
 
 ***
-
 
 For anything else, please search or post on the [Discussion Forums](https://sourceforge.net/p/llcon/discussion/software/)
