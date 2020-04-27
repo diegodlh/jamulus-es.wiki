@@ -1,4 +1,4 @@
-IN PROGRESS DO NOT PUBLISH
+# IN PROGRESS DO NOT PUBLISH
 
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on FreeBSD
 
