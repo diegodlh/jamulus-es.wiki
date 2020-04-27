@@ -1,5 +1,11 @@
 # IN PROGRESS DO NOT PUBLISH
 
+Gilgongo note: This was added by somebody to the client install section, but it's instructions for compiling a headless server. Much of it duplicates the Linux install, which is risky if things change later. So I'd rather combine it with the Linux install stuff once I've tested both client and server installs on BSD to make sure it actually works.
+
+
+***
+
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on FreeBSD
 
 **NOTE: This guide will only install Jamulus Server** 
