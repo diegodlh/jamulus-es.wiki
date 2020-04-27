@@ -1,4 +1,6 @@
-[Home](Home) \> [Using Jamulus](Software-Manual) \> FreeBSD installation
+IN PROGRESS DO NOT PUBLISH
+
+[Home](Home) \> [Running a Server](Running-a-Server) \> Installing on FreeBSD
 
 **NOTE: This guide will only install Jamulus Server** 
 
