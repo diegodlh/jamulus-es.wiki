@@ -43,8 +43,6 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 ### [For Linux users](Installation-for-Linux)
 
-### [For FreeBSD users](Installation-for-FreeBSD)
-
 # All installed?
 
 Have a look [Hardware Setup](Hardware-Setup) 
