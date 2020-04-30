@@ -10,7 +10,7 @@ Success with Jamulus is partially dependent on the quality of your audio device 
 
 ## Points to note about inputs
 
-- If you want to connect 2 or more sources (eg voice + synth + guitar), it is important to note that the Jamulus client app currently handles only input 2 channels (L/R). So the hardware being used must provide a mixed-down stereo output to Jamulus _(NOTE: As of April 2020 we are working on an audio mixer inside Jamulus which will allow multiple inputs)_
+- If you want to connect 2 or more sources (eg voice + synth + guitar), it is important to note that the Jamulus client app currently handles only input 2 channels (L/R). So the hardware being used must provide a mixed-down stereo output to Jamulus.
 - Audio interfaces generally output a mixed signal on their analog output, but separate signals (1 per source) on their digital output (USB/Firewire/Thunderbolt).
 - Mixers generally only output mixed-down signals on their analog output.
 - Mixers with USB/Firewire/Thunderbolt generally output mixed-down signal on their **analog** output AND separate signals only (no mixed-down signal) on their **digital** output.
