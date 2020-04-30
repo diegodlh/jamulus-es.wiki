@@ -6,6 +6,8 @@ Several users have reported success allowing a "virtual audience" for a Jamulus 
 
 You can also use Voicemeeter (Banana) to route Jamulus output to multiple destinations, for example to your headphones and the meeting application at the same time.
 
+
+
 ## Making a server status page
 
 With the `-m` and `-a` command line arguments a server statistic information can be generated to be put on a web page. 
@@ -67,6 +69,7 @@ jack_connect Jamulus:'output right' system:playback_2
 ~~~
 
 
+
 ## Using the --ctrlmidich MIDI controller channel option
 
 Jamulus user [Ignotus](https://sourceforge.net/u/jammerman/profile/) writes: If you want to use a generic MIDI controller, you will need to either make adjustments to your controller or re-compile the sources:
@@ -82,9 +85,12 @@ If you can change the Control Number in your MIDI controller, just set it to 70 
 If you can't change the Control Numbers in your controller, you will need to modify and re-compile the sources:
 In the file `src/soundbase.cpp`, go to line 290, remove the `- 70` at the end (not the semicolon) to use Control Number 0 for the first fader, or replace that number with the initial Control Number your MIDI device sends. Save, [compile](Compiling) and install.
 
+
+
 ## Running Jamulus with multiple Audio Interfaces
 
 It is possible to run Jamulus with multiple Audio Interfaces on all three operating systems. Useful when we need to output an instrument through external audio card for minimal latency and computer microphone for communication. Other use cases may apply.
+
 
 ### Windows
 
@@ -112,9 +118,11 @@ Under Windows, the best option to run multiple interfaces through Jamulus at the
 * If you're using VoiceMeeter Banana or Potato, you can apply Gate to your microphone (useful to cut undesirable noises when you're not speaking);
 * If you set your default playback device under Windows to one of VoiceMeeter's virtual inputs, you can route audio from your computer into JackRouter (and consequently, into Jamulus) by enabling the _A1_ button on the relevant input under _Virtual Inputs_. This is useful if you wish to play some audio through Jamulus (backing tracks, youtube, recordings, etc...)
 
+
 ### MacOS X
 
 Just [create an aggregate device](https://support.apple.com/en-us/HT202000) and use it on Jamulus.
+
 
 ### Linux
 
