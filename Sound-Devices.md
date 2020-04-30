@@ -44,4 +44,4 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Universal Audio Arrow (Thunderbolt 3). Achieved lowest-ever latency with this device.
 
-* Native Instruments Komplete Audio 2, Tested on Win10 with 64 sample buffer and am getting great sound and total latency less than 20ms over the ping time.
+* Native Instruments Komplete Audio 2, Tested on Win10 with 64 sample buffer and am getting great sound and total latency around 15ms over the ping time.
