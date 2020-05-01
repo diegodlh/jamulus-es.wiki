@@ -120,7 +120,7 @@ Under Windows, the best option to run multiple interfaces through Jamulus at the
 
 ### MacOS X
 
-Just [create an aggregate device](https://support.apple.com/en-us/HT202000) and use it on Jamulus.
+_Researching_ (if you know how to do this feel free to add, aggregate devices don't seem to work well with Jamulus)
 
 
 ### Linux
