@@ -45,3 +45,5 @@ This page lists hardware known to work or not work with Jamulus (although it may
 * Universal Audio Arrow (Thunderbolt 3). Achieved lowest-ever latency with this device.
 
 * Native Instruments Komplete Audio 2, Tested on Win10 with 64 sample buffer and am getting great sound and total latency around 15ms over the ping time.
+
+* I'm using a Tascam DR-07X stereo recorder , usb cable into computer,  headphones in line-out of the recorder. It can also be used with an external mic in the line-in (had to use a pre-amp with that).
