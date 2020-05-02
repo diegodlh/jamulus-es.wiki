@@ -12,7 +12,7 @@ If you are registered OK and you or your friends can't see your server, you may 
 
 ### I'm running my client on the same machine as my server but I can't connect to it
 
-It's best to connect your client to `localhost` (or the IP address of the server's machine on your network if it's not the same; note that on MacOS, `localhost` may not work properly in which case try `127.0.0.1`). Do not connect via the server's public (WAN) address.
+It's best to connect your client to `127.0.0.1` (or `localhost` if that works for you). If you're running the client on a different machine to the server on your network, then connect to the _local _address of the server. Do not connect via the server's public (WAN) address.
 
 ### What address do I give to people so that they can connect to my server?
 
