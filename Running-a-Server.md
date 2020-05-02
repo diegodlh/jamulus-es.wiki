@@ -2,7 +2,7 @@
 
 # Do I need to run a server to use Jamulus?
 
-No. If you just want to play with other people, just choose somebody else's server from your list and get going. 
+Not if you don't want to. If you just want to play with other people, just choose somebody else's server from your list and get going. 
 
 ## I REALLY want to run one - what do I need to know?
 
