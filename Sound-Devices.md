@@ -4,7 +4,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 ### Known to Work with Jamulus
 
-* Ammoon AGM-04 USB mixer: relatively inexpensive 4 channel USB mixer, tested on MacOS Catalina.
+* Ammoon AGM-02 and AGM-04 USB mixer: relatively inexpensive 4 channel USB mixers, both tested on MacOS Catalina.
 
 * Soundblaster live with kX ASIO driver
 
