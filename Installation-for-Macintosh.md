@@ -4,9 +4,9 @@
 
 1. Double-click on the .zip file, which will create new folder of same name. The folder contains the license file and a `.dmg` file containing the application.
 
-1. Double-click the `.dmg` file to open it. It will unpack and you will see a single file: drag it to your Applications folder.
+1. Double-click the `.dmg` file to open it. It will unpack and you will see two files (Jamulus client and server): drag them to your Applications folder.
 
-1. Now you should be able to use it just like any other application. You can add it to your Dock if you want. 
+1. Now you should be able to use Jamulus just like any other application. 
 
 1. You can remove the folder in the Downloads directory containing the `.dmg`. It is no longer needed.
 
