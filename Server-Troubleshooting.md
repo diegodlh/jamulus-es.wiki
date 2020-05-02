@@ -10,9 +10,9 @@ If you are registered OK and you or your friends can't see your server, you may 
 
 # Servers - Private
 
-### I'm running my client on the same machine as my server but I can't connect to it
+### I'm running my client on the same machine/network as my server but I can't connect to it
 
-It's best to connect your client to `127.0.0.1` (or `localhost` if that works for you). If you're running the client on a different machine to the server on your network, then connect to the _local_ address of the server. Do not connect via the server's public (WAN) address.
+Connect your client to `127.0.0.1` (or `localhost` if that works for you). If you're running the client on a different machine to the server but on the same network, then connect to the _local network_ address of the server. Do not connect via the server's public (WAN) address.
 
 ### What address do I give to people so that they can connect to my server?
 
