@@ -17,6 +17,20 @@ Jamulus --nogui --server \
         --serverinfo "yourServerName;yourCity;[country ID]"
 ~~~ 
 
+
+***
+
+
+**As of April 2020**
+
+It you are in North America, you should ensure that you register your server there. 
+
+See this [important note about Central Servers](Central-Servers). 
+
+
+***
+
+
 (See also  [Command Line Options](Command-Line-Options))
 
 ### Private
