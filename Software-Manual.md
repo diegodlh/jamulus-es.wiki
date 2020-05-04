@@ -20,12 +20,6 @@ _Les francophones peuvent consulter une petite doc [en français ici](https://gi
 
 ![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
 
-# Rule Number One!
-
-**DO. NOT. LISTEN. TO. YOUR. DIRECT. SIGNAL!** 
-
-This is obviously hard for singers and some acoustic musicians, but even if your connection is good, if players aren't listening to their **own signal coming back from the server**, your synchronisation **will** suffer.
-
 ## Highly recommended: an audio interface!
 
 To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
@@ -34,8 +28,7 @@ To avoid "latency" (delay between you playing your instrument and you hearing it
 
 While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on.  
 
-
-# Installing Jamulus
+# Ready? Install Jamulus!
 
 **For Windows users**: It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) before installing Jamulus. **Then simply [download and run the installer](https://sourceforge.net/projects/llcon/files/)** (or [compile Jamulus yourself](Compiling) if you feel inclined).
 
@@ -51,7 +44,11 @@ For detailed information on using Jamulus, please see the [Help Manual](https://
 
 **Also [this excellent guide](http://web.archive.org/web/20200406181452/https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) (or [directly on Facebook](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/)).**
 
-# Having trouble?
+# Having trouble? Can't keep in time?
 
-Please see the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
+**DO. NOT. LISTEN. TO. YOUR. DIRECT. SIGNAL!** 
+
+This is obviously hard for singers and some acoustic musicians, but even if your connection is good, if players aren't listening to their **own signal coming back from the server**, your synchronisation **will** suffer.
+
+For everything else, please see the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
 
