@@ -36,6 +36,8 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 ### [For Linux users](Installation-for-Linux)
 
+### NEW! [Jamulus OS](https://sourceforge.net/projects/jamulus-os/files/JamulusOS/v1/): Run it on any computer using a USB stick (64-bit systems only)
+
 # All installed?
 
 Have a look [Hardware Setup](Hardware-Setup) 
