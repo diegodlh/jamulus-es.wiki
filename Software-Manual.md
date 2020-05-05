@@ -38,7 +38,7 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 ### NEW! [Jamulus OS!](https://sourceforge.net/projects/jamulus-os/files/JamulusOS/v1/)
 
-Run Jamulus on any computer using a USB stick (64-bit systems only). Checks your hardware and sets you up like a boss!
+Run Jamulus on any computer using a USB stick (64-bit systems only). Checks your hardware and sets you up like a boss straight out of the box!
 
 # All installed?
 
