@@ -20,6 +20,8 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Behringer XR18/XR16/XR12 digital mixers (USB Audio)
 
+* Behringer X32 digital mixer with X-USB 32-in/32out USBCard
+
 * Behringer UMC202HD and UMC404HD interfaces (USB Audio)
 
 * Lexicon Omega (USB audio)
