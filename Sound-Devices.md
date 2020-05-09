@@ -24,7 +24,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Behringer UMC202HD and UMC404HD interfaces (USB Audio)
 
-* Lexicon Omega (USB audio)
+* Lexicon Omega (USB audio) _Note: Works best on Mac and Linux. There is a driver for Windows but this does not allow to use 64 samples buffer size and adds some latency compared to, e.g., the Mac driver._
 
 * Yamaha AG03 (USB audio)
 
