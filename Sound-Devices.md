@@ -6,11 +6,11 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Ammoon AGM-02 and AGM-04 USB mixer: relatively inexpensive 4 channel USB mixers, both tested on MacOS Catalina.
 
-* Soundblaster live with kX ASIO driver
-
-* Soundblaster Audigy 4
-
 * Behringer UCA222 & UCA202 U-Control (USB audio) _Note: Works best on Mac and Linux. On Windows, [ASIO4ALL](http://www.asio4all.org/) driver works OK but not great. There is also the [native driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip) which Behringer withdrew support for a while ago, and therefore removed from their download section._
+
+* Behringer UMC202HD and UMC404HD interfaces (USB Audio)
+
+* Behringer X32 digital mixer with X-USB 32-in/32out USBCard
 
 * Behringer XENYX 302USB (USB audio) [Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip)
 
@@ -20,32 +20,34 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Behringer XR18/XR16/XR12 digital mixers (USB Audio)
 
-* Behringer X32 digital mixer with X-USB 32-in/32out USBCard
-
-* Behringer UMC202HD and UMC404HD interfaces (USB Audio)
-
-* Lexicon Omega (USB audio) _Note: Works best on Mac and Linux. There is a driver for Windows but this does not allow to use 64 samples buffer size and adds some latency compared to, e.g., the Mac driver._
-
-* Yamaha AG03 (USB audio)
-
 * Focusrite Scarlett interfaces (USB Audio) _Note: if you have issues with the buffer size going to 136 download the updated driver version `4.64.15.598` from [http://beta.focusrite.com/](http://beta.focusrite.com/)_
 
 * Focusrite Clarett 4pre interfaces (Thunderbolt 2)
 
+* Lexicon Omega (USB audio) _Note: Works best on Mac and Linux. There is a driver for Windows but this does not allow to use 64 samples buffer size and adds some latency compared to, e.g., the Mac driver._
+
 * Line 6 Helix Stomp, read [Remote Jamming with Helix and Jamulus](https://jimamsden.wordpress.com/2020/04/04/remote-jamming-with-helix-and-jamulus/) for setup on a Mac.
-
-* resident audio T4 (Thunderbolt 2)
-
-* Zoom TAC-2 (Thunderbolt 2)
-
-* Zoom H4 (regular USB) - Works also Mac, PC and Raspberry Pi4
-
-* Steinberg UR22C (USB3, USBC 32bits 192khz). Works directly on a Mac with a beautiful sound even with un-balanced jack. Works on a Raspberry PI4 provided jackd version used is the one from /usr/bin (Tweaking raspijamulus.sh).  Not tested on PC.
-
-* Steinberg UR22 mkII. Sounds great, can achieve 64 frame buffer and works on Windows and Linux. Not tested on Mac.
-
-* Universal Audio Arrow (Thunderbolt 3). Achieved lowest-ever latency with this device.
 
 * Native Instruments Komplete Audio 2, Tested on Win10 with 64 sample buffer and am getting great sound and total latency around 15ms over the ping time.
 
-* I'm using a Tascam DR-07X stereo recorder , usb cable into computer,  headphones in line-out of the recorder. It can also be used with an external mic in the line-in (had to use a pre-amp with that). Windows 10.
+* Resident Audio T4 (Thunderbolt 2)
+
+* Soundblaster live with kX ASIO driver
+
+* Soundblaster Audigy 4
+
+* Steinberg UR22C (USB3, USBC 32bits 192khz). Works directly on a Mac with a beautiful sound even with un-balanced jack. Works on a Raspberry PI4 provided jackd version used is the one from /usr/bin (Tweaking raspijamulus.sh).  Not tested on PC.
+
+* Steinberg UR22 MKII. Sounds great, can achieve 64 frame buffer and works on Windows and Linux. Not tested on Mac.
+
+* Tascam DR-07X stereo recorder with USB audio into computer,  headphones in line-out of the recorder. It can also be used with an external mic in the line-in (had to use a pre-amp with that). Windows 10.
+
+* Tascam DR-40X stereo recorder as above. Set "Monitor" to "PC/Mac". Ubuntu 18.04.
+
+* Universal Audio Arrow (Thunderbolt 3). Achieved lowest-ever latency with this device.
+
+* Yamaha AG03 (USB audio)
+
+* Zoom H4 (regular USB) - Works also Mac, PC and Raspberry Pi4
+
+* Zoom TAC-2 (Thunderbolt 2)
