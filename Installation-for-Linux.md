@@ -18,7 +18,7 @@ On Ubuntu (and Ubuntu Studio) 20.04, use this instead:
 
 On Debian 11 (bullseye) or later use:
 
-`sudo apt-get install build-essential qtdeclarative5-dev libjack-jackd2-dev` 
+`sudo apt-get install build-essential qtdeclarative5-dev qttools5-dev-tools libjack-jackd2-dev` 
 
 On Fedora use:
 
