@@ -8,10 +8,6 @@ Open up a terminal (command line) window and either use the [Download Snapshot](
 
 ## Install the dependent packages
 
-On the most common Linux distributions, the following command should prepare the system for compilation:
-
-`sudo apt-get install build-essential libqt4-dev libjack-jackd2-dev`
-
 On Ubuntu (and Ubuntu Studio) 20.04, use this instead:
 
 `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev libjack-jackd2-dev qt5-default`
