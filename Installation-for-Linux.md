@@ -8,7 +8,7 @@ Open up a terminal (command line) window and either use the [Download Snapshot](
 
 ## Install the dependent packages
 
-On Ubuntu (and Ubuntu Studio) 20.04, and on Debian 9 or 10, use this:
+On Ubuntu (and Ubuntu Studio) 18.04+, and on Debian 9 or 10, use this:
 
 `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
 
