@@ -10,7 +10,7 @@ Open up a terminal (command line) window and either use the [Download Snapshot](
 
 On Ubuntu (and Ubuntu Studio) 20.04, and on Debian 9 or 10, use this:
 
-`sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev libjack-jackd2-dev qt5-default`qttools5-dev-tools
+`sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev libjack-jackd2-dev qt5-default qttools5-dev-tools`
 
 On Debian 11 (bullseye) or later use:
 
