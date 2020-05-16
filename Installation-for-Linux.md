@@ -36,6 +36,8 @@ make
 
 **Run the application with `$ ./Jamulus`** (you should see the Jamulus client window appear)
 
+You can put the `Jamulus` binary file (the application you just compiled) somewhere convenient (eg `/usr/local/bin`), and delete the sources directory if you wish.
+
 ## Notes for geeks
 
 * The "make clean" is essential to remove the automatically generated Qt files which are present in the .tar.gz file and may not match the Qt version you are using.
