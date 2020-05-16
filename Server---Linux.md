@@ -18,7 +18,7 @@ _**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/prof
 
 Get the sources and compile them according to the [Linux client install guide](Installation-for-Linux) **with the following changes:**
 
-1. Do **NOT** install Jack package(s) (you don't need them on a headless server): 
+1. Do **NOT** install Jack package(s) - you don't need them on a headless server: 
 
 * Debian/Ubuntu: libjack-jackd2-dev 
 
