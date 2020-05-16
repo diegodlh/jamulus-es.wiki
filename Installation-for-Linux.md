@@ -46,7 +46,7 @@ You can put the `Jamulus` binary file (the application you just compiled) somewh
 
 * To use this file configure the software with `qmake "CONFIG+=noupcasename" Jamulus.pro` to make sure the output target name of this software is jamulus instead of Jamulus.
 
-* Jamulus is also compatible with Qt5.
+* As of version 3.5.3, Jamulus is no longer compatible with Qt4.
 
 ## All installed?
 
