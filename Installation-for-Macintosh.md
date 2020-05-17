@@ -1,4 +1,4 @@
-[Home](Home) \> [Using Jamulus](Software-Manual) \> Macintosh installation
+[Home](Home) \> [Using Jamulus](Getting-Started) \> Macintosh installation
 
 1. [Download the file](https://sourceforge.net/projects/llcon/files/) for Jamulus (eg Jamulus-3.4.4-mac.zip) 
 
