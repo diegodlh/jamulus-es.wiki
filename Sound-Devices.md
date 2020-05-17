@@ -1,4 +1,4 @@
-[Home](Home) \> [Using Jamulus](Software-Manual) \> [Hardware Setup](Hardware-Setup) \> Known good devices
+[Home](Home) \> [Using Jamulus](Getting-Started) \> [Hardware Setup](Hardware-Setup) \> Known good devices
 
 This page lists hardware known to work or not work with Jamulus (although it may vary between Windows, Mac and Linux). Please update with any new information you have (and indicate the platform(s) you have used).
 
