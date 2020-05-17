@@ -6,6 +6,10 @@ _We are currently compiling a list of common problems and solutions._
 
 **You MUST mute your direct signal and only hear your instrument signal coming back from the server**. Otherwise you will not be in sync with the other musicians.
 
+### Getting frustrated with software channels, audio routing, sample rates and more?
+
+It's usually far easier and more reliable to have a [mixing desk](https://www.thomann.de/pics/bdb/191244/7355025_800.jpg) to connect your kit (instruments, mic, recorder etc.) and then send a simple stereo signal to your sound interface (be sure to listen to the resulting sound from the Jamulus server via your computer though!). The huge variety of possible hardware, software and instrument combinations means that setting up your sound card to work with your particular configuration can otherwise get complicated very fast.
+
 ### Getting blasted by somebody joining your jam with feedback or noise?
 
 You can set your "New Client Level" to a low value (eg 10), or set the musicians you are playing with to "Solo" state (in the mixer panel on the right side). That way, either new entrants will be very quiet, or you won't hear them at all.
