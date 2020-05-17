@@ -1,4 +1,4 @@
-[Home](Home) \> [Using Jamulus](Software-Manual) \> Troubleshooting FAQ
+[Home](Home) \> [Using Jamulus](Getting-Started) \> Troubleshooting FAQ
 
 _We are currently compiling a list of common problems and solutions._
 
