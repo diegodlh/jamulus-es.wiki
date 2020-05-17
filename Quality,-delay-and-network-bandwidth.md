@@ -1,4 +1,4 @@
-[Home](Home) \> [Using Jamulus](Software-Manual) \> Network requirements
+[Home](Home) \> [Using Jamulus](Getting-Started) \> Network requirements
 
 # Audio bandwidth
 
