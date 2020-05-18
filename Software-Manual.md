@@ -3,7 +3,7 @@
 
 ## You will need
 
-1. A PC (either Windows 10, MacBook/iMac or Linux)
+1. A PC with either Windows 10, MacBook/iMac OS X El Capitan (v10.11) or higher, or Linux
 
 1. Headphones to prevent echo or feedback (particularly if singing or playing acoustic instruments)
 
