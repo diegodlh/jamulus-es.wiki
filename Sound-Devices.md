@@ -10,7 +10,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Behringer UMC202HD, UMC204HD, and UMC404HD interfaces, [Windows 7 to 10 ASIO Driver](http://downloads.music-group.com/software/behringer/UMC/UMC-Driver_4-59-0.zip) (USB Audio)
 
-* Behringer X32 digital mixer with X-USB 32-in/32out USBCard
+* Behringer X32 digital mixer with X-USB 32-in/32out (USB audio)
 
 * Behringer XENYX 302USB (USB audio) [Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip)
 
