@@ -16,7 +16,7 @@ You can set your "New Client Level" to a low value (eg 10), or set the musicians
 
 ### Not seeing a list of servers?
 
-In the UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue. "Block Fragmented IP Packets" should not be checked.
+In the UK (and possibly other regions/routers) the Virgin Media Cable Internet Modem setting can cause an issue. "Block Fragmented IP Packets" should not be checked. For other routers/ISP, also try turning off SPI (Stateful Packet Inspection).
 
 In some cases, it may be your ISP that is blocking your use of Jamulus. See the note on the [server troubleshooting page](https://github.com/corrados/jamulus/wiki/Server-Troubleshooting#nobody-can-connect-to-my-server---but-im-port-forwarding-and-can-connect-locally) about "Nobody can connect to my server" 
 
