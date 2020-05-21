@@ -23,13 +23,13 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Focusrite Scarlett interfaces (USB Audio) _Note: if you have issues with the buffer size going to 136 download the updated driver version `4.64.15.598` from [http://beta.focusrite.com/](http://beta.focusrite.com/)_
 
-* Focusrite Clarett 4pre interfaces (Thunderbolt 2)
+* Focusrite Clarett 4Pre interface (Thunderbolt 2)
 
 * Lexicon Omega (USB audio) _Note: Works best on Mac and Linux. There is a driver for Windows but this does not allow to use 64 samples buffer size and adds some latency compared to, e.g., the Mac driver._
 
-* Line 6 Helix Stomp, read [Remote Jamming with Helix and Jamulus](https://jimamsden.wordpress.com/2020/04/04/remote-jamming-with-helix-and-jamulus/) for setup on a Mac.
+* Line 6 Helix Stomp, read [Remote Jamming with Helix and Jamulus](https://jimamsden.wordpress.com/2020/04/04/remote-jamming-with-helix-and-jamulus/) for setup on a Mac. (USB Audio)
 
-* Native Instruments Komplete Audio 2, Tested on Win10 with 64 sample buffer and am getting great sound and total latency around 15ms over the ping time.
+* Native Instruments Komplete Audio 2, Tested on Win10 with 64 sample buffer and am getting great sound and total latency around 15ms over the ping time. (USB Audio)
 
 * Resident Audio T4 (Thunderbolt 2)
 
