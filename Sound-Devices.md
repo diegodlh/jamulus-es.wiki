@@ -52,3 +52,6 @@ This page lists hardware known to work or not work with Jamulus (although it may
 * Zoom H4 (regular USB) - Works also Mac, PC and Raspberry Pi4
 
 * Zoom TAC-2 (Thunderbolt 2)
+
+### Known Not to work with Jamulus
+* Zoom B3 bass amp-modeling pedal. Does not support 48000 Hz. (USB Audio)
