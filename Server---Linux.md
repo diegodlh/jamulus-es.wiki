@@ -125,20 +125,18 @@ Note: Press q to exit the service status
 
 Read the system log file, filtered for the Jamulus service
 'journalctl -u jamulus.service'
-
 Or, you can drop the .service part and enter
 'journalctl -u jamulus'
 
 Read the log file for today’s entries
 'journalctl -u jamulus.service --since today'
-Or --since "1 hour ago"
+Or for the last hour 'journalctl -u jamulus --since "1 hour ago"'
 
-Filter the log to see connections to your Jamulus server
+Filter the log to see connection messages for your Jamulus server
 'journalctl -u jamulus.service | grep connected'
 
 Follow (show on screen) Jamulus log messages as they occur
 'journalctl -f -u jamulus'
-
 **Note:** To exit following Jamulus, press Ctrl-C
 
 ***
