@@ -122,6 +122,9 @@ shows whether Jamulus is running OK, and the last few lines of the log (where yo
 Note: Press q to exit the service status
 
 ### View The Logs
+Jamulus will log to the system file if you left the 'StandardOutput=journal' setting in the unit file. Logging to the system log is recommended, as the system will manage the log file for you, no need to come back and purge it later, or worry about filling up your disk space.
+
+To view the log, use journalctl.
 
 Read the system log file, filtered for the Jamulus service
 'journalctl -u jamulus.service'
