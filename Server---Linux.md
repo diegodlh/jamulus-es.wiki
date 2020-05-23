@@ -122,17 +122,23 @@ shows whether Jamulus is running OK, and the last few lines of the log (where yo
 Note: Press q to exit the service status
 
 ### View The Logs
+
 Read the system log file, filtered for the Jamulus service
 'journalctl -u jamulus.service'
+
 Or, you can drop the .service part and enter
 'journalctl -u jamulus'
+
 Read the log file for today’s entries
 'journalctl -u jamulus.service --since today'
 Or --since "1 hour ago"
+
 Filter the log to see connections to your Jamulus server
 'journalctl -u jamulus.service | grep connected'
+
 Follow (show on screen) Jamulus log messages as they occur
 'journalctl -f -u jamulus'
+
 **Note:** To exit following Jamulus, press Ctrl-C
 
 ***
