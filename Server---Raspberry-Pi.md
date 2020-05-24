@@ -6,7 +6,7 @@ _The following has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Fr√
 
 1. Install Raspbian Buster (allow [VNC](https://www.raspberrypi.org/documentation/remote-access/vnc/) and [SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md) for comfort, but will ultimately run without VNC for higher speed)
 1. Edit [config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/) to enable boot without HDMI by adding `hdmi_force_hotplug=0`
-1. Make sure you have the latest dependant packages, including QT5
+1. Make sure you have the latest dependant packages, including Qt5
 `sudo apt-get install build-essential qtdeclarative5-dev qttools5-dev-tools libjack-jackd2-dev`
 1. Use the link to [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) to get the latest sources, or clone with git: `git clone https://git.code.sf.net/p/llcon/jamulus llcon-jamulus`
 1. If necessary, unpack sources with `tar xvf Jam*.gz` 
