@@ -46,7 +46,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 
 ### NOTES
 
-As of Jamulus v3.5.6, you can set a musical genre using `--centralserver` as follows. This will put the server in the relevant list when viewed by the client.
+As of Jamulus v3.5.4, you can set a musical genre using `--centralserver` as follows. This will put the server in the relevant list when viewed by the client.
 
 | Genre |   Server address           |
 |-----------|------------------|
