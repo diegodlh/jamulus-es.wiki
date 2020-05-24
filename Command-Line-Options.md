@@ -46,10 +46,11 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 
 ### NOTES
 
-As of Jamulus v3.5.6, you can optionally set a musical genre using `--centralserver` as follows:
+As of Jamulus v3.5.6, you can optionally set a musical genre using `--centralserver` as follows. This will put the server in the relevant server list when viewed by the client.
 
-* **All genres** (default):         `jamulusallgenres.fischvolk.de:22224`
+|  |              |
+|-----------|------------------|
+|**All/any genre** |`jamulusallgenres.fischvolk.de:22224`    |
+|**Rock**|`jamulusrock.fischvolk.de:22424`|
+|**Jazz**|`jamulusjazz.fischvolk.de:22324`|
 
-* **Rock**:               `jamulusrock.fischvolk.de:22424`
-
-* **Jazz**:              `jamulusjazz.fischvolk.de:22324`
