@@ -13,7 +13,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 
 
 
-|  |              |                                                                             |
+| Short |    Long name         |                                                                             |
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status (server only)                         |
 |-c |--connect        | Connect to given server address on startup (client only)                    |
@@ -48,9 +48,9 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 
 As of Jamulus v3.5.6, you can optionally set a musical genre using `--centralserver` as follows. This will put the server in the relevant server list when viewed by the client.
 
-|  |              |
+| Genre |   Server address           |
 |-----------|------------------|
-|**All/any genre** |`jamulusallgenres.fischvolk.de:22224`    |
+|**All/Any** |`jamulusallgenres.fischvolk.de:22224`    |
 |**Rock**|`jamulusrock.fischvolk.de:22424`|
 |**Jazz**|`jamulusjazz.fischvolk.de:22324`|
 
