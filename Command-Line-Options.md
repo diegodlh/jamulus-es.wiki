@@ -17,7 +17,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status (server only)                         |
 |-c |--connect        | Connect to given server address on startup (client only)                    |
-|-e |--centralserver  | Use to enable public servers. [See note below](https://github.com/corrados/jamulus/wiki/Command-Line-Options#notes). (server only)                                 |
+|-e |--centralserver  | Makes the server public. [See note below](https://github.com/corrados/jamulus/wiki/Command-Line-Options#notes). (server only)                                 |
 |-F |--fastupdate    | Use 64 samples frame size mode (server only)            |
 |-g |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
 |-h,-?|--help           | This help text                                                              |
