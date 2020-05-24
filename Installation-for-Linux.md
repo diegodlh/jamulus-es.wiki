@@ -12,7 +12,7 @@ On Ubuntu (and Ubuntu Studio) 18.04+, and on Debian 9 or 10, use this:
 
 `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
 
-On Debian 11 (bullseye) or later use:
+On Debian 11 (bullseye) or later, and Raspberry Pi Raspbian Buster release or later, use:
 
 `sudo apt-get install build-essential qtdeclarative5-dev qttools5-dev-tools libjack-jackd2-dev` 
 
