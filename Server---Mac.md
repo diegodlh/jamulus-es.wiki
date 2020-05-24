@@ -1,10 +1,10 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Mac
 
-# As of Jamulus 3.5.2 THIS PAGE IS OUT OF DATE. 
+# As of Jamulus 3.5.4 THIS PAGE IS OUT OF DATE. 
 
 ## For current releases, please refer to [server instructions here](Server--Windows).
 
-Following instructions are for Jamulus <= 3.5.1
+Following instructions are for Jamulus <= 3.5.3
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
