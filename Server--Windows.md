@@ -1,12 +1,12 @@
-[Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Windows
+[Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Windows or Macintosh
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
-After installing Jamulus you will find an entry for "Jamulus server" in the Windows start menu.
+After installing Jamulus you will find an entry for "Jamulus server" in the Windows start menu, or in Applications on Mac (assuming you put the files from the install there from [these instructions](Installation-for-Macintosh)).
 
 When starting the server, it automatically registers at the official central server. Just type in the name, city and country so that other users can easily identify you. **Please also see this [important note on Central Servers](Central-Servers).**
 
-If you want the server to be started automatically on each Windows start, enable the corresponding check box. 
+If you want the server to be started automatically on system start, enable the corresponding check box. 
 
 See also this excellent [guide to running a private server](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/how-to-create-a-private-server-for-band-rehearsals/508642543044030/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) on Facebook.  
 
