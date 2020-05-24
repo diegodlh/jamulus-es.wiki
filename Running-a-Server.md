@@ -35,7 +35,7 @@ A typical jam might have 4 people, for which you would need 200Kbps * 4 = 800Kbs
 
 # All OK? Get set up!
 
-### [For Windows or Macintosh users](Server--Windows)
+### [For Windows or Macintosh users](Server--Windows-&-Mac)
 ### [For Linux users](Server---Linux)
 ### [For Raspberry Pi](Server---Raspberry-Pi)
 
