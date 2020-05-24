@@ -2,7 +2,7 @@
 
 # As of Jamulus 3.5.4 THIS PAGE IS OUT OF DATE. 
 
-## For current releases, please refer to [server instructions here](Server--Windows).
+## For current releases, please refer to [server instructions here](Server--Windows-&-Mac).
 
 Following instructions are for Jamulus <= 3.5.3
 
