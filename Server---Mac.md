@@ -1,5 +1,8 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Mac
 
+# THIS PAGE IS OUT OF DATE. DO NOT PUBLISH.
+
+
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
 After installing Jamulus, you can run it in your chosen [server mode](Choosing-a-Server-Type) using the [Terminal program](https://www.macworld.co.uk/how-to/mac-software/how-use-terminal-on-mac-3608274/) to call Jamulus with the `-s` option as follows:
