@@ -60,7 +60,8 @@ Nice=-20
 IOSchedulingClass=realtime
 IOSchedulingPriority=0
 
-#### Change this ####
+#### Change this to set genre, location and other parameters.
+#### For more details, see https://github.com/corrados/jamulus/wiki/Command-Line-Options ####
 ExecStart=/usr/local/bin/Jamulus -s -n -e jamulus.fischvolk.de -o "yourServerName;yourCity;[country ID]"
      
 Restart=on-failure
