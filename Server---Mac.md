@@ -2,6 +2,13 @@
 
 # THIS PAGE IS OUT OF DATE. DO NOT PUBLISH.
 
+Please refer to the combined Windows & Mac [server instructions here](Server--Windows).
+
+
+
+
+***
+
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
