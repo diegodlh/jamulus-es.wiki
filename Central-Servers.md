@@ -1,39 +1,32 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
 
 
-**Each Central Server can only list a maximum of 200 servers at any one time.**
+**Each Central Server can only list a maximum of 150 servers at any one time.**
 
 When you start a public server, you will see a message saying whether your server has been successfully listed or not (_Headless server operators: please see note below_).
 
 ![full](https://user-images.githubusercontent.com/4561747/79672388-60c2a500-81c9-11ea-9165-9a11241b3c89.png)
 
-If the Central Server is full, please wait until a slot becomes available (your server will keep trying). 
+If the Central Server is full, please choose another server list to register your server to. 
 
-
-## US and Non-US Central Servers
-
-As of April 2020, in order to minimise the problem of exceeding the 200 server limit, we have created two Central Servers.
-
-When you start your server, it will attempt to register at the nearest Central Server unless you change it manually (_Headless server operators: please see note below_). 
-
-Similarly, when a **Jamulus client starts up**, it will by default connect to the nearest Central Server (currently either US or Rest of World) unless that is changed manually.
+As of May 2020, in order to minimise the problem of exceeding the server limit, we have created genre-based Central Servers. So there should always be a list available which has empty slots for your server.
 
 
 ## Headless servers
 
-As of April 2020, you will need to register with the appropriate Central Server manually. 
+As of May 2020, you will need to register with the appropriate Central Server manually. Here is a list of supported Central Servers:
 
-For servers in North America, add this port number to your `-e` (`--centralserver`) option:
+- Default : `jamulus.fischvolk.de`
 
-`-e jamulus.fischvolk.de:22224`
+- All Genres : `jamulusallgenres.fischvolk.de:22224`
 
-For servers in the rest of the world:
+- Genre Rock : `jamulusrock.fischvolk.de:22424`
 
-`-e jamulus.fischvolk.de`
+- Genre Jazz : `jamulusjazz.fischvolk.de:22324`
 
-*Note also that as of time of writing, you will not see a message in the logs about whether you have successfully connected.*
+- Genre Classical/Folk/Choir : `jamulusclassical.fischvolk.de:22524`
 
-
+Use the selected address to your `-e` (`--centralserver`) option, e.g.: `-e jamulusrock.fischvolk.de:22424`
 
 
 
