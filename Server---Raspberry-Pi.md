@@ -52,17 +52,11 @@ If you are running Jamulus as a service, stop it
 `sudo systemctl stop jamulus`
 
 `cd jamulus/
-
 git pull
-
 git checkout r3_5_4
-
 qmake "CONFIG+=nosound" Jamulus.pro
-
 make
-
 sudo cp Jamulus /usr/local/bin/Jamulus`
-
 
 Optionally, you can run `sudo make install` which copies the file for you
 
