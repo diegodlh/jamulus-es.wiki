@@ -24,9 +24,9 @@ this will download the source to a local folder named jamulus
  
     `sudo make install`
 
-which will move the executable to /usr/local/bin/Jamulus
+    which will move the executable to /usr/local/bin/Jamulus
 
-For additional information, read the [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions, and the [Linux headless server](https://github.com/corrados/jamulus/wiki/Server---Linux) instructions
+_For additional information, read the [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions, and the [Linux headless server](https://github.com/corrados/jamulus/wiki/Server---Linux) instructions_
 
 Connect Raspberry Pi with Ethernet cable to your router.
 
