@@ -12,7 +12,7 @@ _Jamulus has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéri
 1. Use git to clone the source files to your system: 'git clone https://github.com/corrados/jamulus.git', this will download the source to a local folder named jamulus
 1. Checkout the latest release with the 'git checkout <release_number>' command, where release_number is the latest tagged official release. Then compile the source code. ** Note: **compiling with the 'qmake "CONFIG+=nosound' option removes the ability to run Jamulus as a client with Jack audio, use this option if you are planning to only use your Raspberry Pi as a server:
 
-cd jamulus
+    cd jamulus
 git checkout r3_5_4
 qmake "CONFIG+=nosound" Jamulus.pro
 make
