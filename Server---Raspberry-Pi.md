@@ -20,11 +20,11 @@ this will download the source to a local folder named jamulus
 
     `qmake "CONFIG+=nosound" Jamulus.pro`
 
-    `make`
-
-1. Copy the new executable file into the bin folder, for example:
+1. Run make and then install:
  
-    `sudo cp Jamulus /usr/local/bin/llcon-jamulus/`
+    `sudo make install`
+
+which will move the executable to /usr/local/bin/Jamulus
 
 For additional information, read the [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions, and the [Linux headless server](https://github.com/corrados/jamulus/wiki/Server---Linux) instructions
 
