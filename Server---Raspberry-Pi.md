@@ -15,11 +15,12 @@ _Jamulus has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéri
 `cd jamulus
 git checkout r3_5_4
 qmake "CONFIG+=nosound" Jamulus.pro
-make
+make'
 
-1. Copy the new executable file into the bin folder, for example: 'sudo cp Jamulus /usr/local/bin/llcon-jamulus/'
+1. Copy the new executable file into the bin folder, for example: 
+'sudo cp Jamulus /usr/local/bin/llcon-jamulus/'
 
-1. For additional infor, follow [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions
+1. For additional information, read the [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions, and the [Linux headless server](https://github.com/corrados/jamulus/wiki/Server---Linux) instructions
 
 Connect Raspberry Pi with Ethernet cable to your router.
 
