@@ -26,7 +26,7 @@ this will download the source to a local folder named jamulus
  
 `sudo cp Jamulus /usr/local/bin/llcon-jamulus/`
 
-1. For additional information, read the [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions, and the [Linux headless server](https://github.com/corrados/jamulus/wiki/Server---Linux) instructions
+For additional information, read the [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions, and the [Linux headless server](https://github.com/corrados/jamulus/wiki/Server---Linux) instructions
 
 Connect Raspberry Pi with Ethernet cable to your router.
 
