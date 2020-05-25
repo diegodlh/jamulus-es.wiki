@@ -24,7 +24,7 @@ this will download the source to a local folder named jamulus
 
 1. Copy the new executable file into the bin folder, for example:
  
-`sudo cp Jamulus /usr/local/bin/llcon-jamulus/`
+    `sudo cp Jamulus /usr/local/bin/llcon-jamulus/`
 
 For additional information, read the [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions, and the [Linux headless server](https://github.com/corrados/jamulus/wiki/Server---Linux) instructions
 
