@@ -16,7 +16,7 @@ this will download the source to a local folder named jamulus
 
     `cd jamulus`
 
-    `git checkout r3_5_4`  _Replace r3_5_4 with the latest official release version
+    `git checkout r3_5_4`  _Replace r3_5_4 with the latest official release version_
 
     `qmake "CONFIG+=nosound" Jamulus.pro`
 
