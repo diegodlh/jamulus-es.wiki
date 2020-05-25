@@ -46,17 +46,23 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 # Upgrade Jamulus on Raspberry Pi
 
-To upgrade Jamulus server, change the version in the `git checkout` command to the latest offical tagged release. These commands also assume you are running Jamulus as a service with the name `jamulus` (detailed in the Headless server instructions).
+To upgrade Jamulus server, change the version in the `git checkout` command below to the latest offical tagged release.
 
 If you are running Jamulus as a service, stop it
 `sudo systemctl stop jamulus`
 
 `cd jamulus/
+
 git pull
+
 git checkout r3_5_4
+
 qmake "CONFIG+=nosound" Jamulus.pro
+
 make
+
 sudo cp Jamulus /usr/local/bin/Jamulus`
+
 
 Optionally, you can run `sudo make install` which copies the file for you
 
