@@ -54,5 +54,5 @@ As of Jamulus v3.5.4, you can set a musical genre using `--centralserver` as fol
 |**Rock**|`jamulusrock.fischvolk.de:22424`|
 |**Jazz**|`jamulusjazz.fischvolk.de:22324`|
 |**Classical/Folk/Choir**|`jamulusclassical.fischvolk.de:22524`|
-|_Default_|`jamulus.fischvolk.de:22124`|
+|Default _(deprecated as of Jamulus v3.5.4)_|`jamulus.fischvolk.de:22124`|
 
