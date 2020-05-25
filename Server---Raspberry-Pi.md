@@ -62,3 +62,18 @@ Optionally, instead of make and cp, you can run `sudo make install` which copies
 
 If you run Jamulus as a service, restart it
 `sudo systemctl start jamulus`
+
+## If You Installed Jamulus Using the Old Wiki Instructions
+If you installed Jamulus using the old Raspberry Pi Wiki Instructions, with the source files coming from SourceForge and going into a folder named "llcon-jamulus", (the command was `git clone https://git.code.sf.net/p/llcon/jamulus llcon-jamulus`) use these commands to upgrade.
+
+If you are running Jamulus as a service, stop it
+`sudo systemctl stop jamulus`
+
+`cd llcon-jamulus/
+git pull
+qmake "CONFIG+=nosound" Jamulus.pro
+make
+sudo cp Jamulus /usr/local/bin/Jamulus`
+
+If you run Jamulus as a service, restart it
+`sudo systemctl start jamulus`
