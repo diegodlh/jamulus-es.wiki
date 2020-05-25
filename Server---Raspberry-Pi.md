@@ -69,11 +69,11 @@ If you installed Jamulus using the old Raspberry Pi Wiki Instructions, with the 
 If you are running Jamulus as a service, stop it
 `sudo systemctl stop jamulus`
 
-`cd llcon-jamulus/
-git pull
-qmake "CONFIG+=nosound" Jamulus.pro
-make
-sudo cp Jamulus /usr/local/bin/Jamulus`
+    `cd llcon-jamulus/`
+    `git pull`
+    `qmake "CONFIG+=nosound" Jamulus.pro`
+    `make`
+    `sudo cp Jamulus /usr/local/bin/Jamulus`
 
 If you run Jamulus as a service, restart it
 `sudo systemctl start jamulus`
