@@ -26,9 +26,10 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 2. Compile the sources with `qmake "CONFIG+=nosound" Jamulus.pro && make clean && make` to ignore Jack.
 
-3. Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory). 
+3. Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory):
+```sudo make install```
 
-**The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`**
+**The rest of this guide assumes you are using  `/usr/local/bin/Jamulus` (what `make install` creates)**
 
 Create a non-privileged system user for the server to run as (will run as user _jamulus_, group _nogroup_):
 
