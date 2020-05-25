@@ -2,15 +2,24 @@
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**
 
-_The following has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéric](https://sourceforge.net/u/fredsiva/profile/)_
+_Jamulus has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéric](https://sourceforge.net/u/fredsiva/profile/)_
 
 1. Install Raspbian Buster (allow [VNC](https://www.raspberrypi.org/documentation/remote-access/vnc/) and [SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md) for comfort, but will ultimately run without VNC for higher speed)
 1. Edit [config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/) to enable boot without HDMI by adding `hdmi_force_hotplug=0`
-1. Make sure you have the latest dependant packages, including Qt5
+1. Make sure you have the latest dependent packages, including Qt5:
 `sudo apt-get install build-essential qtdeclarative5-dev qttools5-dev-tools libjack-jackd2-dev`
-1. Use the link to [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) to get the latest sources, or clone with git: `git clone https://git.code.sf.net/p/llcon/jamulus llcon-jamulus`
-1. If necessary, unpack sources with `tar xvf Jam*.gz` 
-1. Follow [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions
+1. Find the latest official tagged release on this list: https://github.com/corrados/jamulus/releases
+1. Use git to clone the source files to your system: 'git clone https://github.com/corrados/jamulus.git', this will download the source to a local folder named jamulus
+1. Checkout the latest release with the 'git checkout <release_number>' command, where release_number is the latest tagged official release. Then compile the source code. ** Note: **compiling with the 'qmake "CONFIG+=nosound' option removes the ability to run Jamulus as a client with Jack audio, use this option if you are planning to only use your Raspberry Pi as a server:
+
+cd jamulus
+git checkout r3_5_4
+qmake "CONFIG+=nosound" Jamulus.pro
+make
+sudo cp Jamulus /usr/local/bin/llcon-jamulus/
+sudo systemctl restart jamulus
+
+1. For additional infor, follow [install.md](https://github.com/corrados/jamulus/blob/master/INSTALL.md) instructions
 
 Connect Raspberry Pi with Ethernet cable to your router.
 
