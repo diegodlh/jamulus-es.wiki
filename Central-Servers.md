@@ -1,5 +1,11 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
 
+# As of Jamulus v3.5.4 THIS PAGE IS OUT OF DATE
+
+The following applies only to earlier versions.
+
+
+***
 
 **Each Central Server can only list a maximum of 150 servers at any one time.**
 
