@@ -40,10 +40,8 @@ If all is well, run in your chosen server mode as follows (or use systemd unit s
 
 **Please also see this [important note on Central Servers](Central-Servers).**
 
-***
-
 See also [Command Line Options](Command-Line-Options) for other parameters you can set.
-
+***
 # Upgrade Jamulus on Raspberry Pi
 
 To upgrade Jamulus server, change the version in the `git checkout` command below to the latest offical tagged release.
