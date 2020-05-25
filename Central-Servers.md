@@ -6,4 +6,12 @@ When you start a public server, you will see a message saying whether your serve
 
 ## Headless servers
 
-You will need to specify the central (genre) server manually. [Please see the note](Command-Line-Options) for the `--centralserver` option in the configuration documentation.
+As of Jamulus v3.5.4, you will need to set central (genre) server manually using the `--centralserver` option as follows:
+
+| Genre |   Server address           |
+|-----------|------------------|
+|**All/Any** |`jamulusallgenres.fischvolk.de:22224`    |
+|**Rock**|`jamulusrock.fischvolk.de:22424`|
+|**Jazz**|`jamulusjazz.fischvolk.de:22324`|
+|**Classical/Folk/Choir**|`jamulusclassical.fischvolk.de:22524`|
+|Default _(deprecated as of Jamulus v3.5.4)_|`jamulus.fischvolk.de:22124`|
