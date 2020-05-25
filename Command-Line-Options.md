@@ -17,7 +17,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status (server only)                         |
 |-c |--connect        | Connect to given server address on startup (client only)                    |
-|-e |--centralserver  | Makes the server public. [See note below](https://github.com/corrados/jamulus/wiki/Command-Line-Options#notes). (server only)                                 |
+|-e |--centralserver  | Makes the server public. [See note](Central-Servers). (server only)                                 |
 |-F |--fastupdate    | Use 64 samples frame size mode (server only)            |
 |-g |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
 |-h,-?|--help           | This help text                                                              |
@@ -44,15 +44,5 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |  |--ctrlmidich     | MIDI controller channel to listen on (client only, see [Tips & Tricks](Tips,-Tricks-&-More))                             |
 |  |--clientname     | client name (window title and jack client name) (client only)                             |
 
-### NOTES
 
-As of Jamulus v3.5.4, you can set a musical genre using `--centralserver` as follows. This will put the server in the relevant list when viewed by the client.
-
-| Genre |   Server address           |
-|-----------|------------------|
-|**All/Any** |`jamulusallgenres.fischvolk.de:22224`    |
-|**Rock**|`jamulusrock.fischvolk.de:22424`|
-|**Jazz**|`jamulusjazz.fischvolk.de:22324`|
-|**Classical/Folk/Choir**|`jamulusclassical.fischvolk.de:22524`|
-|Default _(deprecated as of Jamulus v3.5.4)_|`jamulus.fischvolk.de:22124`|
 
