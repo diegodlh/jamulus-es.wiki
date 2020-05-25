@@ -45,7 +45,7 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 ***
 # Upgrade Jamulus on Raspberry Pi
 
-To upgrade Jamulus server, change the version in the `git checkout` command below to the latest official tagged release.
+To upgrade Jamulus server, change the version in the `git checkout` command below to the latest [official tagged release](https://github.com/corrados/jamulus/releases).
 
 If you are running Jamulus as a service, stop it
 `sudo systemctl stop jamulus`
