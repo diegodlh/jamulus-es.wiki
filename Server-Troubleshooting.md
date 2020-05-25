@@ -30,7 +30,7 @@ Yes. Please see [Server Types](Choosing-a-Server-Type)
 
 Yes. Simply check the "Make my Server Public" box in the server window and fill out the details. Remember that you also do not need to port forward if you have a public server.
 
-### **Headless Linux**: I have created a server but it is joining the Central Server but I don't want it to.
+### **_Headless Linux_**: I have created a server but it is joining the Central Server but I don't want it to.
 
 To enable a private server, do not use the `--centralserver` (`-e`) option when starting your server command line.
 
