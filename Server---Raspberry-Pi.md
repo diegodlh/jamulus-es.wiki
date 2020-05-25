@@ -51,14 +51,14 @@ To upgrade Jamulus server, change the version in the `git checkout` command belo
 If you are running Jamulus as a service, stop it
 `sudo systemctl stop jamulus`
 
-`cd jamulus/
-git pull
-git checkout r3_5_4
-qmake "CONFIG+=nosound" Jamulus.pro
-make
-sudo cp Jamulus /usr/local/bin/Jamulus`
+    `cd jamulus/`
+    `git pull`
+    `git checkout r3_5_4`
+    `qmake "CONFIG+=nosound" Jamulus.pro`
+    `make`
+    `sudo cp Jamulus /usr/local/bin/Jamulus`
 
-Optionally, you can run `sudo make install` which copies the file for you
+Optionally, instead of make and cp, you can run `sudo make install` which copies the file for you
 
 If you run Jamulus as a service, restart it
 `sudo systemctl start jamulus`
