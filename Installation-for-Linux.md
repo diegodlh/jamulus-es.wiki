@@ -2,7 +2,7 @@
 
 **Right now, we don't have any official packages available for Jamulus, but compiling the sources is quite easy.**
 
-Open up a terminal (command line) window and either use the [Download Snapshot](https://sourceforge.net/p/llcon/jamulus/ci/master/tree/) link to get the sources, or clone with git if you have git installed:
+Open up a terminal (command line) window and either use the [Download](https://github.com/corrados/jamulus) link to get the sources, or clone with git if you have git installed:
 
 `git clone https://github.com/corrados/jamulus.git`
 
