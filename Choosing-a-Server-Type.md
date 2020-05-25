@@ -13,19 +13,9 @@ When running without the GUI ("headless"), the following would configure a publi
 
 ~~~
 Jamulus --nogui --server \
-        --centralserver jamulus.fischvolk.de \
+        --centralserver jamulusjazz.fischvolk.de:22324 \
         --serverinfo "yourServerName;yourCity;[country ID]"
 ~~~ 
-
-
-***
-
-
-**As of April 2020**
-
-It you are in North America, you should ensure that you register your server there. 
-
-See this [important note about Central Servers](Central-Servers). 
 
 
 ***
