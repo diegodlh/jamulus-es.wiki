@@ -52,7 +52,7 @@ If you are running Jamulus as a service, stop it
 
     `cd jamulus/`
     `git pull`
-    `git checkout r3_5_4`
+    `git checkout r3_5_5`
     `qmake "CONFIG+=nosound" Jamulus.pro`
     `make`
     `sudo cp Jamulus /usr/local/bin/Jamulus`
