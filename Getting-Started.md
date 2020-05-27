@@ -7,7 +7,7 @@
 
 1. Headphones to prevent echo or feedback (particularly if singing or playing acoustic instruments)
 
-1. An **wired** Internet connection (Ethernet, don't use Wi-Fi) with a speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
+1. A **wired** Internet connection (Ethernet, don't use Wi-Fi) with a speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
 
 1. Optional: If you want talk to or sing with other musicians, either a microphone in the PC, or a socket on the side/back to plug a microphone in (Note the mic **must** have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
 
