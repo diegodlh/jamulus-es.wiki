@@ -37,7 +37,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-R  |--recording      | Enables recording and sets directory to contain a recording in [REAPER](https://en.wikipedia.org/wiki/REAPER) format. Recording stops when server stops (last person leaves) (server only) 
 |-s |--server         | Start in server mode                                                               |
 |-u |--numchannels    | Maximum number of channels. Default is 10, max 50 (server only)                                    |
-|-w |--welcomemessage | Welcome message on connect (server only)                                    |
+|-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting. (server only)                                    |
 |-y  |--history        | Enable connection history and set file name as `.svg` format (server only)                   |
 |-D |--histdays       | Number of days of history to display (server only)                          |
 |-z |--startminimized | Start minimizied (server only)                                              |
