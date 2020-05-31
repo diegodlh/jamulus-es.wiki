@@ -1,6 +1,6 @@
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Macintosh installation
 
-1. [Download the file](https://sourceforge.net/projects/llcon/files/) for Jamulus (eg Jamulus-3.4.4-mac.zip) 
+1. [Download the file](https://sourceforge.net/projects/llcon/files/) for Jamulus (eg Jamulus-3.4.4-mac.zip, but get the latest version) 
 
 1. Double-click on the .zip file, which will create new folder of same name. The folder contains the license file and a `.dmg` file containing the application.
 
