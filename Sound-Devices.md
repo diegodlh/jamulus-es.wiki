@@ -17,7 +17,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Behringer XENYX Q502USB (USB audio) [Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip)
 
-* Behringer XENYX Q802USB (USB audio) [Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip)
+* Behringer XENYX Q802USB (USB audio) [Behringer ASIO Driver](http://www.behringerdownload.de/_software/BEHRINGER_2902_X64_2.8.40.zip).  This Behringer ASIO Driver does not appear to be very good.  Audio latency with this 'unsupported' driver seems poor - not better than ASIO4all.  It's good device for Mac and Linux, but perhaps not for Windows.  More testing is required.
 
 * Behringer XR18/XR16/XR12 digital mixers (USB Audio)
 
