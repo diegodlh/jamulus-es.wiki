@@ -7,6 +7,10 @@ Several users have reported success allowing a "virtual audience" for a Jamulus 
 You can also use Voicemeeter (Banana) to route Jamulus output to multiple destinations, for example to your headphones and the meeting application at the same time.
 
 
+## Recording Jamulus with Reaper
+
+Jamulus user [Rob Durkin](https://sourceforge.net/u/bentwrench/profile/) has written a [guide to recording the output of Jamulus](https://docs.google.com/document/d/1tENfNKTWHasuTg33OdLLEo4-OOhWJolOo42ffSARxhY/edit) (Google Doc) using the Reaper DAW  
+
 
 ## Making a server status page
 
