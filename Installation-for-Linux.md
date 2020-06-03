@@ -10,6 +10,8 @@ Open up a terminal (command line) window and either use the [Download](https://g
 
 On **Ubuntu** (and Ubuntu Studio) 18.04+, and on Debian 9 or 10, use this:
 
+`sudo apt-get update`
+
 `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
 
 On **Debian** 11 (bullseye) or later, and Raspberry Pi Raspbian Buster release or later, use:
