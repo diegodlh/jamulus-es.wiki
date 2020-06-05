@@ -6,7 +6,7 @@ _Jamulus has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéri
 
 1. Install Raspbian Buster (allow [VNC](https://www.raspberrypi.org/documentation/remote-access/vnc/) and [SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md) for comfort, but will ultimately run without VNC for higher speed)
 1. Edit [config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/) to enable boot without HDMI by adding `hdmi_force_hotplug=0`
-1. Install the dependent [packages listed for Raspbian here](Installation-for-Linux).
+1. Install the dependent [packages listed for Raspbian here](Installation-for-Linux) but **not** `libjack-jackd2-dev`
 1. Find the latest official tagged release on this list: https://github.com/corrados/jamulus/releases
 1. Use git to clone the source files to your system:
  
