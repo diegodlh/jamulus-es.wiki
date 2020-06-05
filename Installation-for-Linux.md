@@ -16,7 +16,7 @@ On **Ubuntu** (and Ubuntu Studio) 18.04+, and on Debian 9 or 10, use this:
 
 On **Debian** 11 (bullseye) or later, and Raspberry Pi Raspbian Buster release or later, use:
 
-`sudo apt-get install build-essential qtdeclarative5-dev qttools5-dev-tools qt5-default libjack-jackd2-dev` 
+`sudo apt-get install build-essential qtdeclarative5-dev  qt5-default qttools5-dev-tools libjack-jackd2-dev` 
 
 On **Fedora** use:
 
