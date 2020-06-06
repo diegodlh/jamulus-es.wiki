@@ -4,7 +4,7 @@
 
 Several users have reported success allowing a "virtual audience" for a Jamulus session by using [Jack audio](https://jackaudio.org) to route the Jamulus signal through the JackRouter to the target application (in this case, Zoom meetings). 
 
-You can also use Voicemeeter (Banana) to route Jamulus output to multiple destinations, for example to your headphones and the meeting application at the same time.
+You can also use [Voicemeeter](https://www.vb-audio.com/Voicemeeter/banana.htm) (Banana) to route Jamulus output to multiple destinations, for example to your headphones and the meeting application at the same time.
 
 
 ## Recording Jamulus with Reaper
