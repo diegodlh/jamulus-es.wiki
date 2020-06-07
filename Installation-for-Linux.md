@@ -32,13 +32,16 @@ Now `cd` into the jamulus sources directory and compile the sources with the fol
 qmake Jamulus.pro
 make clean
 make
+make install
 ~~~
 
 **You will then need to set up your sound card with Jack** (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package) so that Jamulus is using the correct inputs and outputs. Ensure the sound interface selected is the one you want, and that the sample rate is at 48000. Set the frames to 128 and periods at 2 at first, then experiment with lower or higher values from there.
 
-**Run the application with `$ ./Jamulus`** (you should see the Jamulus client window appear)
 
-You can put the `Jamulus` binary file (the application you just compiled) somewhere convenient (eg `/usr/local/bin`), and delete the sources directory if you wish.
+**To run Jamulus, type `Jamulus`** (with a capital J) **on the command line** (you should see the Jamulus client window appear)
+
+Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory. To upgrade Jamulus, download the new sources and repeat the above instructions.
+
 
 ## Notes for geeks
 
