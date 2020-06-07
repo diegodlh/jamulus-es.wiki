@@ -7,7 +7,7 @@ Your server will be listed in the central server list that clients use by defaul
 
 ![PublicServer](https://user-images.githubusercontent.com/4561747/79310856-7e0b2100-7ef4-11ea-9511-b2e3339cab6f.png)
 
-This mode is activated by checking the "Register my server..." checkbox and (optionally) entering your server information.
+This mode is activated by checking the "Register my server..." checkbox and (optionally) entering your server information. 
 
 When running without the GUI ("headless"), the following would configure a public server:
 
@@ -17,6 +17,7 @@ Jamulus --nogui --server \
         --serverinfo "yourServerName;yourCity;[country ID]"
 ~~~ 
 
+**Note**: It is **not** necessary to port-forward or otherwise configure your router to run a public server.
 
 ***
 
