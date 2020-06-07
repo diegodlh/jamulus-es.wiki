@@ -24,10 +24,16 @@ Get the sources and compile them according to the [Linux client install guide](I
 
 * Fedora: jack-audio-connection-kit-dbus and jack-audio-connection-kit-devel
 
-2. Compile the sources with `qmake "CONFIG+=nosound" Jamulus.pro && make clean && make` to ignore Jack.
+2. Compile the sources to ignore the Jack sound library:
 
-3. Move the resulting `Jamulus `binary file to a permanent location (you can remove the sources directory):
-```sudo make install```
+~~~
+qmake "CONFIG+=nosound" Jamulus.pro
+make clean
+make
+~~~
+
+3. Move the resulting `Jamulus` binary file to a permanent location (you can remove the sources directory), or use
+`sudo make install`
 
 **The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`** (what the `make install` command creates)
 
@@ -124,25 +130,28 @@ shows whether Jamulus is running OK, and the last few lines of the log (where yo
 Note: Press q to exit the service status
 
 ### View The Logs
-Jamulus will log to the system file if you left the 'StandardOutput=journal' setting in the unit file. Logging to the system log is recommended, as the system will manage the log file for you, no need to come back and purge it later, or worry about filling up your disk space.
+Jamulus will log to the system file if you left the `StandardOutput=journal` setting in the unit file. Logging to the system log is recommended, as the system will manage the log file for you, no need to come back and purge it later, or worry about filling up your disk space.
 
-To view the log, use journalctl.
+To view the log, use `journalctl` (to exit press Ctrl-C). For example, to read the system log file, filtered for the Jamulus service:
 
-Read the system log file, filtered for the Jamulus service
-'journalctl -u jamulus.service'
-Or, you can drop the .service part and enter
-'journalctl -u jamulus'
+`journalctl -u jamulus`
 
-Read the log file for today’s entries
-'journalctl -u jamulus.service --since today'
-Or for the last hour 'journalctl -u jamulus --since "1 hour ago"'
+For today’s entries:
 
-Filter the log to see connection messages for your Jamulus server
-'journalctl -u jamulus.service | grep connected'
+`journalctl -u jamulus --since today`
 
-Follow (show on screen) Jamulus log messages as they occur
-'journalctl -f -u jamulus'
-**Note:** To exit following Jamulus, press Ctrl-C
+For the last hour:
+
+`journalctl -u jamulus --since "1 hour ago"`
+
+Filter the log to see connection messages for your Jamulus server:
+
+`journalctl -u jamulus | grep connected`
+
+Follow (show on screen) Jamulus log messages as they occur:
+
+`journalctl -f -u jamulus`
+
 
 ***
 
