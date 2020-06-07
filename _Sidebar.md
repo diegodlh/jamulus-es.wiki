@@ -1,6 +1,6 @@
 ## Client
 
-> #### [Using Jamulus](Getting-Started)	
+> #### [Getting Started](Getting-Started)	
 
 > #### [Hardware Setup](Hardware-Setup)
 
