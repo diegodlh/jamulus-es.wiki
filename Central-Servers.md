@@ -2,7 +2,7 @@
 
 As of May 2020, in order to minimise the problem of exceeding the server limit, we have created genre-based Central Servers (each with a current limit of 150 servers). 
 
-When you start a public server, you will see a message saying whether your server has been successfully listed or not.
+When you start a public server, you will see a message saying whether your server has been successfully listed or not. If you leave your server running, it will re-try its attempts to register until a free slot becomes available.  
 
 ## Headless servers
 
