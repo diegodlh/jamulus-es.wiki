@@ -41,7 +41,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Steinberg UR22C (USB3, USBC 32bits 192khz). Works directly on a Mac with a beautiful sound even with un-balanced jack. Works on a Raspberry PI4 provided jackd version used is the one from /usr/bin (Tweaking raspijamulus.sh).  Not tested on PC.
 
-* Steinberg UR22 MKII. Sounds great, can achieve 64 frame buffer and works on Windows and Linux. Not tested on Mac.
+* Steinberg UR22 MKII. Sounds great, can achieve 32 frame buffer and works on Windows and Linux. Not tested on Mac.
 
 * Tascam DR-07X stereo recorder with USB audio into computer,  headphones in line-out of the recorder. It can also be used with an external mic in the line-in (had to use a pre-amp with that). Windows 10.
 
