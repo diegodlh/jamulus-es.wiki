@@ -1,6 +1,15 @@
 [Home](Home) \> Using Jamulus
 
 
+***
+
+
+## If you are reading this, your version of Jamulus [needs to be updated](https://sourceforge.net/projects/llcon/files/latest/download).
+
+
+***
+
+
 ## You will need
 
 1. A PC with either Windows 10, MacBook/iMac OS X El Capitan (v10.11) or higher, or Linux
