@@ -12,7 +12,7 @@
 
 1. Type in the name, city and country so that other users can easily identify you. 
 
-1. Specify a musical genre if you wish. This will make your server appear in the relevant server list on the client (see more [details on Central Servers](Central-Servers)). 
+1. Specify a musical genre if you wish. This will make your server appear in the relevant server list for clients (see more [details on Central Servers](Central-Servers)). 
 
 1. If you want the server to be started automatically on system start, enable the corresponding check box. 
 
