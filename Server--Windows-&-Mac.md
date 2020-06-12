@@ -10,6 +10,8 @@ When starting the server, type in the name, city and country so that other users
 
 * **If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine your LAN, use the server's LAN IP address.) 
 
+Assuming your server has registered successfully (you should see a confirmation message), clients should be able to see your server listed immediately in your chosen genre list.
+
 ***
 
 See also [Command Line Options](Command-Line-Options) for other parameters you can set.
