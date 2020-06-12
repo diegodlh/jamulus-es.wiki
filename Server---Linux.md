@@ -40,8 +40,7 @@ make clean
 make
 ~~~
 
-3. Move the resulting `Jamulus` binary file to a permanent location (you can remove the sources directory), or use
-`sudo make install`
+3. Move the resulting `Jamulus` binary file to a permanent location, or use `sudo make install`. You can now remove the sources directory if you wish.
 
 **The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`** (what the `make install` command creates)
 
