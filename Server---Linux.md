@@ -10,7 +10,7 @@ If you plan to run a server on your desktop machine (and you have installed the 
 
 1. Open a terminal window (`CTRL+ALT+t` on Ubuntu and related distros).
 
-1. Assuming Jamulus has been installed in the default location of `/usr/local/bin`, type `Jamulus -s`
+1. Assuming Jamulus is in `/usr/local/bin`, type `Jamulus -s`
 
 Hit return and you should see the server control window. You can stop the server by closing the server window, or by typing CTRL+C in the terminal.
 
