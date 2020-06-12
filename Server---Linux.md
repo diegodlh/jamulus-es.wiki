@@ -44,7 +44,7 @@ make
 
 **The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`** (what the `make install` command creates)
 
-Create a non-privileged system user for the server to run as (will run as user _jamulus_, group _nogroup_):
+4. Create a non-privileged system user for the server to run as (will run as user _jamulus_, group _nogroup_):
 
 `sudo adduser --system --no-create-home jamulus`
 
