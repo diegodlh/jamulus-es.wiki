@@ -8,17 +8,25 @@
 
 * **Linux users** - Please refer to the [GUI server instructions](Server---Linux).
 
-### Setup
+<img width="774" alt="serverscreen" src="https://user-images.githubusercontent.com/4561747/84529852-1433ab80-acda-11ea-84a7-4450169df2e7.png">
+
+### Public server setup
 
 1. Type in the name, city and country so that other users can easily identify you. 
 
 1. Specify a musical genre if you wish. This will make your server appear in the relevant server list for clients (see more [details on Central Servers](Central-Servers)). 
 
-1. If you want the server to be started automatically on system start, enable the corresponding check box. 
+1. If you show a [Creative Commons licence](https://creativecommons.org/licenses/by-nc-sa/4.0/), users will be unable to join the server until they agree to it.
+
+1. **Windows users** - If you want the server to be started automatically on system start, enable the corresponding check box. 
 
 **If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine your LAN, use the server's LAN IP address.) 
 
 Assuming your server has registered successfully (you should see a confirmation message), clients will be able to see your server listed immediately in your chosen genre list. 
+
+### Private server setup
+
+If you do not check the "Make My Server Public", you will be running a private server and need to [read these instructions](Running-a-Private-Server).
 
 ***
 
