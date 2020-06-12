@@ -8,11 +8,15 @@
 
 * **Linux users** - Please refer to the [GUI server instructions](Server---Linux).
 
-When starting the server, type in the name, city and country so that other users can easily identify you. As of Jamulus v3.5.4, you can also specify a musical genre for it if you wish so that it will appear in the relevant server list on the client (see more [details on Central Servers](Central-Servers)). 
+### Setup
 
-* If you want the server to be started automatically on system start, enable the corresponding check box. 
+1. Type in the name, city and country so that other users can easily identify you. 
 
-* **If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine your LAN, use the server's LAN IP address.) 
+1. Specify a musical genre if you wish. This will make your server appear in the relevant server list on the client (see more [details on Central Servers](Central-Servers)). 
+
+1. If you want the server to be started automatically on system start, enable the corresponding check box. 
+
+**If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine your LAN, use the server's LAN IP address.) 
 
 Assuming your server has registered successfully (you should see a confirmation message), clients will be able to see your server listed immediately in your chosen genre list. 
 
