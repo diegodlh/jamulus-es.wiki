@@ -6,7 +6,21 @@
 
 # Running a server with the GUI
 
-If you plan to run a server on your desktop machine (and you have installed the Jamulus client already), you can refer to [the Windows & Macintosh instructions](Server--Windows-&-Mac).
+If you plan to run a server on your desktop machine (and you have installed the Jamulus client already), you can run it in your chosen [server mode](Choosing-a-Server-Type) by running Jamulus with the `-s` option as follows:
+
+1. Open a terminal window (`CTRL+ALT+t` on Ubuntu and related distros).
+
+1. Assuming Jamulus has been installed in the default location of `/usr/local/bin`, type `Jamulus -s`
+
+Hit return and you should see the server control window. You can stop the server by closing the server window, or by typing CTRL+C in the terminal.
+
+**To configure the server**, please refer to [the Windows & Macintosh instructions](Server--Windows-&-Mac).
+
+See also [Command Line Options](Command-Line-Options) for other parameters you can set.
+
+
+***
+
 
 # Running a "headless" server 
 
