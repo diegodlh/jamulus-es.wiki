@@ -6,7 +6,7 @@
 
 # Running a server with the GUI
 
-If you plan to run a server on your desktop machine (and you have installed the Jamulus client already), you can refer to [the Macintosh instructions](Server---Mac), altering the path to Jamulus accordingly.
+If you plan to run a server on your desktop machine (and you have installed the Jamulus client already), you can refer to [the Windows & Macintosh instructions](Server--Windows-&-Mac).
 
 # Running a "headless" server 
 
