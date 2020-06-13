@@ -12,6 +12,8 @@
 
 ### Public server setup
 
+1. On checking "Make My Server Public" you should see a confirmation message saying whether your server has registered successfully. 
+
 1. Type in the name, city and country so that other users can easily identify you. 
 
 1. Specify a musical genre if you wish. This will make your server appear in the relevant server list for clients (see more [details on Central Servers](Central-Servers)). 
@@ -23,8 +25,7 @@
 (Leave the "Custom Central Server Address" field empty unless you need to list your server on a private central server)
 
 **If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine your LAN, use the server's LAN IP address.) 
-
-Assuming your server has registered successfully (you should see a confirmation message), clients will be able to see your server listed immediately in your chosen genre list. 
+ 
 
 
 ### Private server setup
