@@ -4,7 +4,7 @@
 
 * **Windows users** - Start the server using the entry for "Jamulus server" in the Windows start menu.
 
-* **Macintosh users** - Start the server using the "Jamulus server" icon in Applications (assuming you put the files from the install there as per [these instructions](Installation-for-Macintosh)).
+* **Macintosh users** - Double-click the "Jamulus server" icon in Applications (assuming you put the files from the install there as per [these instructions](Installation-for-Macintosh)).
 
 * **Linux users** - Please refer to the [GUI server instructions](Server---Linux).
 
