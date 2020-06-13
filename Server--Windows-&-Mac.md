@@ -18,7 +18,7 @@
 
 1. If you show a [Creative Commons licence](https://creativecommons.org/licenses/by-nc-sa/4.0/), users will be unable to join the server until they agree to it.
 
-1. **Windows users** - If you want the server to be started automatically on system start, enable the corresponding check box. 
+1. **Windows users** - If you want the server to start automatically on system start, enable the corresponding check box. 
 
 (Leave the "Custom Central Server Address" field empty unless you need to list your server on a private central server)
 
