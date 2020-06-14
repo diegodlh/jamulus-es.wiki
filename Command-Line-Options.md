@@ -19,7 +19,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status                       |
 |-c |--connect        | Connect to given server address on startup (client only)                    |
-|-d |--discononquit | Disconnect all clients on quit (server only) |
+|-d |--discononquit | Disconnect all clients on quit |
 |-e |--centralserver  | Makes the server public. [See note](Central-Servers).                                 |
 |-F |--fastupdate    | Use 64 samples frame size mode            |
 |-g |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
