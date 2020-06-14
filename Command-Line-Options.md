@@ -23,8 +23,8 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-e |--centralserver  | Makes the server public. [See note](Central-Servers).                                 |
 |-F |--fastupdate    | Use 64 samples frame size mode            |
 |-g |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
-|-h,-?|--help           | This help text                                                              |
-|-i |--inifile        | Initialization file name                                      |
+|-h,-?|--help           | This help text (client and server)                                                       |
+|-i |--inifile        | Initialization file name (client and server)                                     |
 |-j |--nojackconnect  | Disable auto Jack connections (client only)                                 |
 |-l |--log            | Enable logging, set file name                                               |
 |-L |--licence        | A licence must be accepted on a new connection                |
