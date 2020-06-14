@@ -15,7 +15,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 
 
 
-| Short |    Long name         |  (Commands apply to server mode only unless otherwise stated)                                                                      |
+| Short |    Long name         |  (Options are server mode only unless otherwise stated)                                                                      |
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status                       |
 |-c |--connect        | Connect to given server address on startup (client only)                    |
