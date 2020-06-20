@@ -6,7 +6,7 @@ _We are currently compiling a list of common problems and solutions._
 
 **If at all possible, DO NOT listen to your direct signal.** Make sure you are listening as much as you can to the sound of your own instrument/voice _coming back from the server_. Otherwise, you will not be in sync with the other musicians. Note that if one or more musicians are not following this rule, they will slow down as they play or sing. 
 
-Exactly how you do this will depend on your individual setup - your sound interface, mixing desk, headphone connection point, etc. For example, some audio interfaces have "monitor" buttons (turn these off), or similar options. Note also that this has nothing to do with the "mute" controls in Jamulus.
+Exactly how you avoid listening to your direct signal will depend on your individual setup - your sound interface, mixing desk, headphone connection point, etc. For example, some audio interfaces have "monitor" buttons (turn these off), or similar options. Note also that this has nothing to do with the "mute" controls in Jamulus.
 
 ### Getting frustrated with software channels, audio routing, sample rates and more?
 
