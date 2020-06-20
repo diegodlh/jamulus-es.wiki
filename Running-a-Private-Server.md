@@ -2,13 +2,15 @@
 
 **_Please ensure you have read the [server overview](Running-a-Server)_** 
 
-This guide assumes you will be running a private server on your home network, but some of the issues here may also apply to those running on cloud hosts (eg Amazon EC2)
+This guide assumes you will be running a private server on your home network, but some of the issues here may also apply to those running on cloud hosts (eg Amazon EC2). 
 
 It is also highly recommended to test your server in **public mode first** so as to narrow down any subsequent problems in private mode.
 
 ## Operating a private server behind a home network router
 
 ### Port forwarding
+
+_(If you are curious about why you need to do this for private but not public server, see [this footnote](#footnote-for-geeks).)_
 
 Normally, people from outside your home network cannot see things inside it. So if you want to operate a Jamulus server at home, you need to open a hole in your router to let Jamulus clients connect to it. 
 
@@ -36,7 +38,11 @@ Most domestic Internet connections will change their IP address after a period (
 
 Note also that your home router may also change the IP address of the machine that you are running your server on. In which case you may need either to give that machine a static IP in the router's DHCP configuration, or simply port forward to all the addresses in your LAN. 
 
+## Footnote for geeks
 
+Normally, network address translation (NAT) firewalls prevent incoming requests initiated from outside the local network. Inbound traffic is only possible for packets _relating to an outbound request_ (strictly speaking, "related" and "established" packets to an initial outbound connection). In public mode, when a Jamulus server connects to a Central Server it initiates this initial outbound connection. The Central Server then sends (established/related) connection "pings" (not ICMP pings) to that server at regular intervals to keep the relevant NAT port(s) open on the router/firewall. This technique allows traffic from clients to pass through from the Internet in a direction that would otherwise be blocked by the way network address translation works. 
+
+However, in private mode clients have to initiate connections into the server's network. NAT firewalls prevent this, so you need tell them to allow incoming connection requests on the Jamulus port using port forwarding. 
 
 
 
