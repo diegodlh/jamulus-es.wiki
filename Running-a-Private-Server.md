@@ -42,7 +42,7 @@ Note also that your home router may also change the IP address of the machine th
 
 Normally, network address translation (NAT) firewalls prevent incoming requests initiated from outside the local network. Inbound traffic is only possible for packets _relating to an outbound request_ (strictly speaking, "related" and "established" packets to an initial outbound connection). In public mode, when a Jamulus server connects to a Central Server it of course initiates an outbound connection. From then on, the Central Server sends (established/related) connection "pings" (not ICMP pings) to that server at regular intervals to keep the relevant NAT port(s) open on the router/firewall. This technique allows traffic from clients to pass through from the Internet in a direction that would otherwise be blocked by the way network address translation works. 
 
-However, in private mode clients have to initiate connections into the server's network. NAT firewalls prevent this, so you need tell them to allow incoming connection requests on the Jamulus port using port forwarding. 
+However, in private mode clients have to _initiate_ connections into the server's network. NAT firewalls prevent this, so you need tell them to allow incoming connection requests on the Jamulus port using port forwarding. 
 
 
 
