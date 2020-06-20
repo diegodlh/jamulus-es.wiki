@@ -40,6 +40,11 @@ function loadserverstat ( $statfilename )
 <?php loadserverstat ( "stat1.dat" ); ?>
 ~~~
 
+## Saving client mix states between sessions 
+
+You may want to save and restore the mix you have for your band rehearsals (fader, mute, pan, solo etc.). Do this by starting Jamulus with the `--inifile` setting (eg `Jamulus --inifile "c:\temp\jamulussetup1.ini"`) on the command line.
+
+Do your session, than disconnect and close the Jamulus software. All fader settings are stored in the ini-file. If you then want to store another session, simply copy the file `jamulussetup1.ini` to `jmulussetup2.ini` and start with `--inifile "c:\temp\jamulussetup2.ini"`. If you want to recover the first session, simply start Jamulus with the first file again.
 
 
 ## Jamulus client Linux start script
