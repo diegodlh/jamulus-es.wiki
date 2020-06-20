@@ -24,7 +24,7 @@
 
 (Leave the "Custom Central Server Address" field empty unless you need to list your server on a [private central server](Choosing-a-Server-Type#central))
 
-**If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine your LAN, use the server's LAN IP address.) 
+**If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine on your LAN, use the server's LAN IP address). 
  
 
 
