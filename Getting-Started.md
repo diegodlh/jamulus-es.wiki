@@ -56,5 +56,5 @@ For detailed information on using Jamulus, please see the [Help Manual](https://
 
 This is obviously hard for singers and some acoustic musicians, but even if your connection is good, if players aren't listening to their **own signal coming back from the server**, your synchronisation **will** suffer. _(For the avoidance of doubt: this has nothing to do with the "mute" controls in Jamulus.)_
 
-For everything else, please see the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
+Further information about how to avoid listening to yourself (and help with other problems) can be found in the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
 
