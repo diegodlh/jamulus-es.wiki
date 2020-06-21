@@ -3,7 +3,9 @@
 
 ***
 
-## If you are reading this, your version of Jamulus [needs to be updated](https://sourceforge.net/projects/llcon/files/latest/download).
+## If you are reading this, your version of Jamulus needs to be updated. 
+
+Please use the link below.
 
 
 
