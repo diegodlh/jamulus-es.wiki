@@ -6,7 +6,19 @@ _We are currently compiling a list of common problems and solutions._
 
 **If at all possible, DO NOT listen to your direct signal.** Make sure you are listening as much as you can to the sound of your own instrument/voice _coming back from the server_. Otherwise, you will not be in sync with the other musicians. Note that if one or more musicians are not following this rule, they will slow down as they play or sing. 
 
-Exactly how you avoid listening to your direct signal will depend on your individual setup - your sound interface, mixing desk, headphone connection point, etc. For example, some audio interfaces have "monitor" buttons (turn these off), or similar options. Note also that this has nothing to do with the "mute" controls in Jamulus.
+You can test whether you are hearing your signal correctly by doing the following:
+
+1. Get your audio into your computer.
+1. Use an audio recording application (such as [Audacity](https://www.audacityteam.org/)) on your computer to record that input and check it's OK.
+1. Make sure that if you mute your audio input inside the recording application, you can't hear yourself.
+1. Close the recording application and run Jamulus. You should still not hear yourself.
+1. Connect to a server. Now you should hear yourself with the delay from the server.
+
+**If you are still having problems**, try asking on the [hardware forum](https://sourceforge.net/p/llcon/discussion/hardware/). Exactly how you avoid listening to your direct signal will depend on your individual setup - your sound interface, mixing desk, headphone connection point, etc. For example, some audio interfaces have "monitor" buttons (turn these off), or similar options. 
+
+Be aware that while listening to the server's signal will ensure you will be in sync with other musicians, you may also experience problems if your overall latency (indicated by the "Delay" light in Jamulus) is not green or at least yellow most of the time. Consult the [software manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md) to understand how to adjust your setup to help with this. 
+
+
 
 ### Getting frustrated with software channels, audio routing, sample rates and more?
 
