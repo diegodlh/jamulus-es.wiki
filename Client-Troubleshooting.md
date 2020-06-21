@@ -12,7 +12,7 @@ You can test whether you are hearing your signal correctly by doing the followin
 1. Use an audio recording application (such as [Audacity](https://www.audacityteam.org/)) on your computer to record that input and check it's OK.
 1. Make sure that if you mute your audio input inside the recording application, you can't hear yourself.
 1. Close the recording application and run Jamulus. You should still not hear yourself.
-1. Connect to a server. Now you should hear yourself with the delay from the server.
+1. Connect to a server and play something. Now you should hear yourself with the delay from the server.
 
 **If you are still having problems**, try asking on the [hardware forum](https://sourceforge.net/p/llcon/discussion/hardware/). Exactly how you avoid listening to your direct signal will depend on your individual setup - your sound interface, mixing desk, headphone connection point, etc. For example, some audio interfaces have "monitor" buttons (turn these off), or similar options. 
 
