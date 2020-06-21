@@ -1,69 +1,11 @@
-[Home](Home) \> Using Jamulus
+[Home](Home) \> Using Jamulus: You're outdated
 
 
 ***
-
 
 ## If you are reading this, your version of Jamulus [needs to be updated](https://sourceforge.net/projects/llcon/files/latest/download).
 
 
-***
 
 
-## You will need
-
-1. A PC with either Windows 10, MacBook/iMac OS X El Capitan (v10.11) or higher, or Linux
-
-1. Headphones to prevent echo or feedback (particularly if singing or playing acoustic instruments)
-
-1. An Internet connection speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
-
-1. Optional: If you want talk to or sing with other musicians, either a microphone in the PC, or a socket on the side/back to plug a microphone in (Note the mic **must** have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
-
-_Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
-
-_¿Hablas español? [Videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)_
-
-
-## How Jamulus works (in general)
-
-**Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over he world:**
-
-![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
-
-## Highly recommended: an audio interface!
-
-To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
-
-## Minimise interruptions!
-
-While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on.  
-
-# Ready? Install Jamulus!
-
-**For Windows users**: It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) before installing Jamulus. **Then simply [download and run the installer](https://sourceforge.net/projects/llcon/files/)** (or [compile Jamulus yourself](Compiling) if you feel inclined).
-
-### [For Macintosh users](Installation-for-Macintosh)
-
-### [For Linux users](Installation-for-Linux)
-
-### NEW! [Jamulus OS!](https://sourceforge.net/projects/jamulus-os/files/JamulusOS/v1/)
-
-Run Jamulus on any computer using a USB stick (64-bit systems only). Checks your hardware and sets you up like a boss straight out of the box!
-
-# All installed?
-
-Have a look [Hardware Setup](Hardware-Setup) 
-
-For detailed information on using Jamulus, please see the [Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md). 
-
-**Also [this excellent guide](http://web.archive.org/web/20200406181452/https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) (or [directly on Facebook](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/)).**
-
-# Having trouble? Can't keep in time?
-
-**DO. NOT. LISTEN. TO. YOUR. DIRECT. SIGNAL!** 
-
-This is obviously hard for singers and some acoustic musicians, but even if your connection is good, if players aren't listening to their **own signal coming back from the server**, your synchronisation **will** suffer.
-
-For everything else, please see the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
 
