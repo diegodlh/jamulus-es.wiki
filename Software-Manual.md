@@ -5,7 +5,7 @@
 
 ## If you are reading this, your version of Jamulus needs to be updated. 
 
-Please use the link below.
+Please use the download link below.
 
 
 
