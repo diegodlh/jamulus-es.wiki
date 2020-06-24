@@ -29,6 +29,7 @@ You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.
 Now `cd` into the jamulus sources directory and compile the sources with the following commands (the last `make` may take several minutes to run):
 
 ~~~
+cd jamulus
 qmake Jamulus.pro
 make clean
 make
