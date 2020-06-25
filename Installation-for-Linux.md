@@ -12,7 +12,7 @@ Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related dis
 
 On **Ubuntu** (and Ubuntu Studio) 18.04+, and on Debian 9 or 10, use this:
 
-`sudo apt-get update`
+First, `sudo apt-get update` (or you may get "not found" messages)
 
 `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
 
