@@ -42,7 +42,7 @@ make
 
 3. Move the resulting `Jamulus` binary file to a permanent location, or use `sudo make install`. You can now remove the sources directory if you wish.
 
-**The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`** (what the `make install` command creates)
+**The rest of this guide assumes you are using  `/usr/local/bin/Jamulus`** 
 
 4. Create a non-privileged system user for the server to run as (will run as user _jamulus_, group _nogroup_):
 
