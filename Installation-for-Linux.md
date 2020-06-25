@@ -4,7 +4,7 @@
 
 ## Get Jamulus
 
-Open up a terminal (command line) window and either use the [Download](https://github.com/corrados/jamulus) link to get the sources, or clone with git if you have git installed:
+Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and either use the [Download](https://github.com/corrados/jamulus/archive/master.zip) link to get the sources, or clone with git if you have git installed:
 
 `git clone https://github.com/corrados/jamulus.git`
 
