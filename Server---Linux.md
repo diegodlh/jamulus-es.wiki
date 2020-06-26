@@ -30,7 +30,7 @@ The following guide is for running Jamulus as a "pure" server on **hardware with
 
 _**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/profile/) maintains a [Docker image for Jamulus](https://hub.docker.com/r/grundic/jamulus) which you can use_
 
-1. Get the sources and compile them according to the [Linux client install guide](Installation-for-Linux) **but do NOT install Jack package(s)** - you don't need them on a headless server.
+1. [Get the sources](Installation-for-Linux#get-jamulus), install the [dependent packages](Installation-for-Linux#install-the-dependent-packages) according to the Linux client install guide **but do NOT install Jack package(s)** - you don't need them on a headless server.
 
 2. Compile the sources to ignore the Jack sound library:
 
