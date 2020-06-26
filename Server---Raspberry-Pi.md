@@ -39,9 +39,9 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 To upgrade Jamulus server, stop the server and simply repeat the steps for obtaining the sources and installing above. 
 
-If you want to install a specific release rather than the git head sources, you can do the following using git (where `[RELEASE]` is a release ID such as `r3_5_7`. See the [official tagged releases](https://github.com/corrados/jamulus/releases).
+If you want to install a specific release rather than the git head sources, you can do the following using git (where `[RELEASE]` is a release ID such as r3_5_7). See the [official tagged releases](https://github.com/corrados/jamulus/releases).
 
-First, `cd` inside the directory in which the Jamulus sources are, then use the following commands:
+First, `cd` inside the directory in which the Jamulus sources were unpacked/downloaded, then use the following commands:
 
 ~~~
 git pull
