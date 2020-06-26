@@ -27,7 +27,7 @@ Test by starting as follows, and watch GUI on VNC (or HDMI)
 
 `Jamulus -s`
 
-If all is well, run in your chosen server mode as follows (or use systemd unit script provided in the [Linux guide](Server---Linux)), for example:
+If all is well, run in your chosen server mode as follows (or use systemd unit script provided in the [Linux guide](Server---Linux#create-a-start-script)), for example:
 
 `sudo chrt 99 ionice -c1 nice -n -20 Jamulus -s -n -e jamulusallgenres.fischvolk.de:22224 -o "yourServerName;yourCity;[country ID]"&`
 
