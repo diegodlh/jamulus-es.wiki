@@ -26,7 +26,7 @@ It's usually far easier and more reliable to have a [mixing desk](https://www.th
 
 ### Buffer LEDs suddenly going red, outages, jittering, weird sounds?
 
-The CPU in your computer may be having issues. Try not to have anything competing with Jamulus (like Zoom Meetings or Facebook live streams) on your machine. Or at least quit them while you're playing. Prevent things like virus scanners doing scans, or software updates happening, etc.
+The CPU in your computer may be having issues. Try not to have anything competing with Jamulus (like Zoom Meetings or Facebook live streams) on your machine. Or at least quit them while you're playing. Prevent things like virus scanners doing scans, or software updates happening, etc. Be aware that the reverb setting in Jamulus also uses more CPU the more reverb you have.
 
 ### Getting blasted by somebody joining your jam with feedback or noise?
 
