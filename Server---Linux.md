@@ -24,7 +24,7 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 # Running a "headless" server 
 
-The following guide is for running Jamulus as a "pure" server on **hardware without audio** (eg on a 3rd party/cloud host) and assumes Ubuntu/Debian distributions using systemd.
+The following guide is for running Jamulus as a "pure" server on **hardware without audio** (eg on a 3rd party/cloud host) and assumes Ubuntu/Debian distributions using systemd. We also have instruction for [Rasberry Pi](Server---Raspberry-Pi), which rock too.
 
 ## Compile sources, create a user
 
