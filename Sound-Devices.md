@@ -25,7 +25,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Behringer XR18/XR16/XR12 digital mixers (USB Audio)
 
-* Blue Yeti microphone. Works well on Mac (there is a checkbox to turn off local monitoring). Works OK on windows with ASIO4all but with a bit more latency than on Mac. You can turn off the local monitoring if you go deep into the settings. Latency on Linux is good but I did not find any way to turn off the local monitoring.
+* Blue Yeti microphone. Works well on Mac (there is a checkbox to turn off local monitoring). Works OK on Windows with ASIO4all but with a bit more latency than on Mac. You can turn off the local monitoring if you go deep into the settings. Latency on Linux is good but I did not find any way to turn off the local monitoring.
 
 * Focusrite Scarlett interfaces (USB Audio) _Note: if you have issues with the buffer size going to 136 download the updated driver version `4.64.15.598` from [http://beta.focusrite.com/](http://beta.focusrite.com/)_
 
