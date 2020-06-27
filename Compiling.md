@@ -3,7 +3,7 @@
 
 # Linux
 
-Please refer to the [client installation page](Installation-for-Linux) or [these instructions](Server---Linux) for compiling servers
+Please refer to the [client installation page](Installation-for-Linux) or the instructions for [compiling servers](Server---Linux)
 
 # MacOS
 
