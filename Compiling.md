@@ -3,7 +3,7 @@
 
 # Linux
 
-Please refer to the [client installation page](Installation-for-Linux) or the instructions for [compiling servers](Server---Linux)
+Please refer to the [client installation page](Installation-for-Linux) or these instructions if you wish to [compile a headless server](Server---Linux)
 
 # MacOS
 
