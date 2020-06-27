@@ -9,7 +9,7 @@
 
 1. A **wired** Internet connection (Ethernet, don't use Wi-Fi) with a speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
 
-1. Optional: If you want talk to or sing with other musicians, either a microphone in the PC, or a socket on the side/back to plug a microphone in (Note the mic should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
+1. If you want talk to or sing with other musicians, either a USB microphone or one you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
