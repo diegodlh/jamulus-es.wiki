@@ -24,7 +24,7 @@ _¿Hablas español? [Videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)
 
 ## Highly recommended: an audio interface!
 
-To avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
+Unless you are a singer with a USB microphone, then to avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
 
 ## Minimise interruptions!
 
