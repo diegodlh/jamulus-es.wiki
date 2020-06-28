@@ -30,12 +30,12 @@ The following guide is for running Jamulus as a "pure" server on **hardware with
 
 _**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/profile/) maintains a [Docker image for Jamulus](https://hub.docker.com/r/grundic/jamulus) which you can use_
 
-1. [Get the sources](Installation-for-Linux#get-jamulus), install the [dependent packages](Installation-for-Linux#install-the-dependent-packages) according to the Linux client install guide **but do NOT install Jack package(s)** - you don't need them on a headless server.
+1. [Get the sources](Installation-for-Linux#get-jamulus), install the [dependent packages](Installation-for-Linux#install-the-dependent-packages) according to the Linux client install guide. Note that **you don't need to install the Jack package(s)** for a headless build. _If you plan to run headless on Gentoo, or are compiling under Ubuntu for use on another Ubuntu machine, [see the footnotes](#Footnotes)._
 
 2. Compile the sources to ignore the Jack sound library:
 
 ~~~
-qmake "CONFIG+=nosound" Jamulus.pro
+qmake "CONFIG+=nosound headless" Jamulus.pro
 make clean
 make
 ~~~
@@ -163,3 +163,11 @@ Follow (show on screen) Jamulus log messages as they occur:
 ***
 
 See also [Command Line Options](Command-Line-Options) for other parameters you can set.
+
+## Footnotes
+
+You can avoid installing some of the dependent packages under the following circumstances: 
+
+1. If you plan to run the server on Gentoo Linux, the only packages you should need for a headless build are qtcore, qtnetwork, and qtxml (both for building and running the server).
+
+1. If your server is running Ubuntu/Debian, you will need all dependent packages to **compile** the binary, but to **run** the the resulting headless Jamulus server you should only need libqt5core5a, libqt5network5 and libqt5xml5. This may be useful for compiling/upgrading on one machine to run the binary on another (a Raspberry Pi, for example).
