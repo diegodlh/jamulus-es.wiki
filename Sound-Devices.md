@@ -36,7 +36,7 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Behringer XR18/XR16/XR12 digital mixers (USB Audio)
 
-* Edirol FA-66
+* Edirol FA-66 (Firewire) - good on Mac, Linux, and Windows [ASIO driver](https://www.roland.com/global/products/fa-66/downloads/)
 
 * Focusrite Scarlett interfaces (USB Audio) _Note: if you have issues with the buffer size going to 136 download the updated driver version `4.64.15.598` from [http://beta.focusrite.com/](http://beta.focusrite.com/)_
 
