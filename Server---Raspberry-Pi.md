@@ -8,7 +8,7 @@ _Jamulus has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéri
 
 1. Edit [config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/) to enable boot without HDMI by adding `hdmi_force_hotplug=0`
 
-1. [Get the sources](Installation-for-Linux#get-jamulus), install the [dependent packages](Installation-for-Linux#install-the-dependent-packages) according to the Linux client install guide **but do NOT install Jack package(s)** - you don't need them on a headless server.
+1. [Get the sources](Installation-for-Linux#get-jamulus), install the [dependent packages](Installation-for-Linux#install-the-dependent-packages) according to the Linux client install guide **but do NOT install Jack package(s)** - you don't need them on a [headless server](https://github.com/corrados/jamulus/wiki/Server---Linux#running-a-headless-server).
 
 1. Compile the source code. **Note:** compiling with the `qmake "CONFIG+=nosound` option removes the ability to run Jamulus as a client with Jack audio, use this option if you are planning to only use your Raspberry Pi as a server:
 
