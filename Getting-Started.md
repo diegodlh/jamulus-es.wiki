@@ -32,7 +32,7 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 ## Ping time!
 
-Always connect to the servers showing the **lowest ping times** as shown in your server list. 15ms or below will give you the best chance of having a good time (although there's other things that affect performance too). Anything higher and you're taking your chances.
+Always connect to servers with the **lowest ping times** as shown in your server list. 15ms or below will give you the best chance of having a good time (although there's other things that affect performance too). Anything higher and you're taking your chances.
 
 # Ready? Install Jamulus!
 
