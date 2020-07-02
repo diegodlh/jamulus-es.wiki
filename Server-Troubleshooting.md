@@ -8,7 +8,7 @@ If you are registered OK (you can [see it here](http://jamulus.softins.co.uk/)) 
 
 If you are seeing a message that says the server is full, please [see this note](Central-Servers) on Central Servers.
 
-You can check that your server is listed in the relevant genre by [checking it here](http://jamulus.softins.co.uk/).
+You can verify that your server is listed in the relevant genre by [checking it here](http://jamulus.softins.co.uk/).
 
 # Servers - Private
 
