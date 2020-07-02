@@ -24,13 +24,15 @@ For most people, connecting to a public server showing a low ping time (and usin
 
 A typical jam might have 4 people, for which you would need 200Kbps * 4 = 800Kbs (0.8Mbps) up and down. So if you have a 10Mbits down and 1Mbps up broadband connection, **you may start running out of bandwidth if a fifth player joins**, particularly if other musicians choose settings that increase their usage. You may want to [check that you have enough speed](https://fast.com) for that. [Read more about bandwidth use](Quality,-delay-and-network-bandwidth) at different quality settings. 
 
-### General
+### In general
 
-- The server should have at least 1.6GHz CPU frequency and 1GB RAM
+- Consider using a cloud host to get better ping times if you having problems
 
-- Running a server may require you to adjust any firewalls running on or outside of your machine. 
+- Any server should have at least 1.6GHz CPU frequency and 1GB RAM
 
-- Running a **private server** (but not a public one) will require you to [port forward](Running-a-Private-Server) on your router. 
+- Running a server may require you to adjust any firewalls running on or outside of your machine or cloud host. 
+
+- Running a **private server** (but not a public one) at home will require you to [port forward](Running-a-Private-Server) on your router. 
 
 - Jamulus doesn't currently support IPv6
 
