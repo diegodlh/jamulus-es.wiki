@@ -4,7 +4,7 @@ _We are currently compiling a list of common problems and solutions._
 
 ### You all sound OK, but it's difficult to keep together
 
-**If at all possible, DO NOT listen to your direct signal.** Make sure you are listening as much as you can to the sound of your own instrument/voice _coming back from the server_. Otherwise, you will not be in sync with the other musicians. Note that if one or more musicians are not following this rule, they will slow down as they play or sing. 
+**If at all possible, DO NOT listen to your direct signal.** Make sure you are listening as much as you can to the sound of your own instrument/voice _coming back from the server_. This signal has you and your playing partners mixed together in sync, and will be the signal that your bandmates are hearing too. So listening to that means you will be in sync with each other (assuming you all have reasonably low latency). Note that if one or more musicians are not following this rule, they will slow down as they play or sing. 
 
 You can test whether you are hearing your signal correctly by doing the following:
 
