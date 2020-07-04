@@ -8,7 +8,7 @@
 
 1. Now you should be able to use Jamulus just like any other application. 
 
-1. You can remove the folder in the Downloads directory containing the `.dmg`. It is no longer needed.
+1. You can remove the folder in the Downloads directory containing the `.dmg` and eject the "Jamulus" drive on your desktop. They are no longer needed.
 
 You can also [compile your own binary](Compiling) if you feel so inclined.
 
