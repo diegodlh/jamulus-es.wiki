@@ -18,6 +18,10 @@ You can also use [VoiceMeeter](https://www.vb-audio.com/Voicemeeter/banana.htm) 
 Jamulus user [Rob Durkin](https://sourceforge.net/u/bentwrench/profile/) has written a [guide to recording the output of Jamulus](https://docs.google.com/document/d/1tENfNKTWHasuTg33OdLLEo4-OOhWJolOo42ffSARxhY/edit) (Google Doc) using the ReaRoute add-on for [Reaper](https://www.reaper.fm/).  
 
 
+## Sharing song/chord sheets
+
+Jamulus user [BTDT](https://sourceforge.net/u/btdt/profile/) has written a system called [305keepers](https://github.com/keepers305/Song-Sheet-Sharing-Web-Pages), a web application that that allows a band leader to push song sheets (in PDF format) to online musicians in real time using standard web browsers.
+
 ## Making a server status page
 
 With the `-m` and `-a` command line arguments a server statistic information can be generated to be put on a web page. 
