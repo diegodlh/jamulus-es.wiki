@@ -16,7 +16,7 @@ It's **very important** that you read and understand what type of server you wan
 
 **_The capability of the server itself (and the network it's on) is NOT the main determinant of the quality of a Jamulus session!_**
 
-Much also depends on the clients' [hardware](https://github.com/corrados/jamulus/wiki/Hardware-Setup), the networks that _they_ are on, and whether they are sticking to [Rule Number One](Getting-Started#having-trouble-cant-keep-in-time). There is therefore no guarantee that you will achieve lower latency or better overall performance by having your own server. 
+Much also depends on the _clients_' [hardware](https://github.com/corrados/jamulus/wiki/Hardware-Setup), the networks that _they_ are on, and whether they are sticking to [Rule Number One](Getting-Started#having-trouble-cant-keep-in-time). There is therefore no guarantee that you will achieve lower latency or better overall performance by having your own server. 
 
 For most people, connecting to a public server showing a low ping time (and using the solo technique above if needed) is enough. But you may be able to find a cloud hosting provider that has better ping times for you and your friends, and run your Jamulus server there.
 
