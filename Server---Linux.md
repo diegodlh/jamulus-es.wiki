@@ -166,7 +166,7 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 ## Footnotes
 
-You can avoid installing some of the dependent packages under the following circumstances: 
+Compiling with the `headless` flag means you can avoid installing some of the dependent packages under the following circumstances: 
 
 1. If you plan to run the server on Gentoo Linux, the only packages you should need for a headless build are qtcore, qtnetwork, and qtxml (both for building and running the server).
 
