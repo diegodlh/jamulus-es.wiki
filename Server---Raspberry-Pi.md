@@ -10,12 +10,12 @@ _Jamulus has been tested on a Raspberry Pi 4 2Gb by Jamulus user [SIVA Frédéri
 
 1. [Get the sources](Installation-for-Linux#get-jamulus), install the [dependent packages](Installation-for-Linux#install-the-dependent-packages) according to the Linux client install guide **but do NOT install Jack package(s)** - you don't need them on a [headless server](https://github.com/corrados/jamulus/wiki/Server---Linux#running-a-headless-server).
 
-1. Compile the source code. **Note:** compiling with the `qmake "CONFIG+=nosound` option removes the ability to run Jamulus as a client with Jack audio, use this option if you are planning to only use your Raspberry Pi as a server. It is recommended that you use the latest release when you compile. You can do this by running 'git checkout r3_X_Y', where X and Y are the latest official version numbers from the [releases page](https://github.com/corrados/jamulus/releases). Update the 'git checkout' command below to use the current release:
+1. Compile the source code. **Note:** compiling with the `qmake "CONFIG+=nosound headless` option removes the ability to run Jamulus as a client with Jack audio, use this option if you are planning to only use your Raspberry Pi as a server. It is recommended that you use the latest release when you compile. You can do this by running 'git checkout r3_X_Y', where X and Y are the latest official version numbers from the [releases page](https://github.com/corrados/jamulus/releases). Update the 'git checkout' command below to use the current release:
 
 ~~~
 cd jamulus
 git checkout r3_5_8
-qmake "CONFIG+=nosound" Jamulus.pro`
+qmake "CONFIG+=nosound headless" Jamulus.pro`
 make clean
 sudo make install
 ~~~
