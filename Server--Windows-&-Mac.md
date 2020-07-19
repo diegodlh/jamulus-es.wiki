@@ -8,7 +8,7 @@
 
 * **Linux users** - Please refer to the [GUI server instructions](Server---Linux).
 
-<img width="774" alt="serverscreen" src="https://user-images.githubusercontent.com/4561747/84529852-1433ab80-acda-11ea-84a7-4450169df2e7.png">
+<img width="627" alt="server-setup" src="https://user-images.githubusercontent.com/4561747/87871031-19ed7280-c9a5-11ea-9104-6234a227ed62.png">
 
 ### Public server setup
 
@@ -18,19 +18,32 @@
 
 1. Specify a musical genre if you wish. This will make your server appear in the relevant server list for clients (see more [details on Central Servers](Central-Servers)). 
 
-1. If you show a [Creative Commons licence](https://creativecommons.org/licenses/by-nc-sa/4.0/), users will be unable to join the server until they agree to it.
-
-1. **Windows users** - If you want the server to start automatically on system start, enable the corresponding check box. 
-
-(Leave the "Custom Central Server Address" field empty unless you need to list your server on a [private central server](Choosing-a-Server-Type#central))
-
-**If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine on your LAN, use the server's LAN IP address). 
- 
-
+1. The Chat Welcome Message appears to all users when they join the server (the chat window will open automatically for them).
 
 ### Private server setup
 
 If you do not check the "Make My Server Public", you will be running a private server and need to [read these instructions](Running-a-Private-Server).
+
+**If you want to run a client on the same machine** you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine on your LAN, use the server's LAN IP address). 
+
+### Recording
+
+You can turn on server recording by first setting the Recording Directory in the Options tab. Recording then starts once the first person connects to the server, and stops when the last person leaves. Recordings are per track in [REAPER](https://en.wikipedia.org/wiki/REAPER) `.rpp` and [Audacity](https://www.audacityteam.org/) `.lof` format. 
+
+
+### Other options
+
+<img width="625" alt="server-options" src="https://user-images.githubusercontent.com/4561747/87871034-1e199000-c9a5-11ea-8df2-7f71e90d41fb.png">
+
+If you show a [Creative Commons licence](https://creativecommons.org/licenses/by-nc-sa/4.0/), users will be unable to join the server until they agree to it.
+
+**Windows users** - If you want the server to start automatically on system start, enable the corresponding check box. 
+
+(Leave the "Custom Central Server Address" field empty unless you need to list your server on a [private central server](Choosing-a-Server-Type#central))
+
+
+ 
+
 
 ***
 
