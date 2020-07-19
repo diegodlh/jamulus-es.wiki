@@ -37,7 +37,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |    |                  | `[server1 country as QLocale ID]; ... `                                       |
 |    |                  | `[server2 address]; ...`                                         |
 |-p |--port           | Local UDP port number. Default is 22124                                              |
-|-R  |--recording      | Enables recording in [REAPER](https://en.wikipedia.org/wiki/REAPER) `.rpp` and [Audacity](https://www.audacityteam.org/) `.lof` format. Include a writable path where the files should be stored (in quotes if appropriate). Recording stops when server stops (last person leaves). If the server receives a `SIGUSR2` signal it will toggle recording on/off. 
+|-R  |--recording      |See description in [Server--Windows-&-Mac](Server Setup) Include a writable path where the files should be stored (in quotes if appropriate). Recording stops when server stops (last person leaves). If the server receives a `SIGUSR2` signal it will toggle recording on/off. 
 |-s |--server         | Start in server mode                                                               |
 |-t |--notranslation  | Disable translations (client and server)                                                              |
 |-u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50                                    |
