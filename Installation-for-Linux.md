@@ -4,9 +4,7 @@
 
 ## Get Jamulus
 
-Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and either use the [Download](https://github.com/corrados/jamulus/archive/master.zip) link to get the sources, or clone with git if you have git installed:
-
-`git clone https://github.com/corrados/jamulus.git`
+Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and get the sources for [latest release from here](https://github.com/corrados/jamulus/releases/latest) (or clone with git if you have git installed).
 
 ## Install the dependent packages
 
@@ -28,10 +26,9 @@ You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.
 
 ## Compile this bad boy
 
-Now `cd` into the jamulus sources directory and compile the sources with the following commands (the last `make` may take several minutes to run):
+Now `cd` into the jamulus sources directory you downloaded and compile the sources with the following commands (the last `make` may take several minutes to run):
 
 ~~~
-cd jamulus
 qmake Jamulus.pro
 make clean
 make
