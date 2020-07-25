@@ -148,7 +148,7 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 If you plan on recording jam sessions you can toggle the [recording function](Server--Windows-&-Mac#recording) on/off, or make a new recording directory while the server is running using the following unit files (your system will need to be using systemd). 
 
-Simply create the following two `.service` files in `/etc/systemd/system`, calling them something appropriate (eg `newRecording-Jamulus-server.service`). Run `sudo systemctl daemon-reload` to register them for first use.
+Simply create the following two `.service` files in `/etc/systemd/system`, calling them something appropriate (eg `newRecording-Jamulus-server.service`). 
 
 For turning recording on or off (depending on the current state):
 
@@ -175,6 +175,8 @@ ExecStart=/bin/systemctl kill -s SIGUSR1 jamulus
 ~~~
 
 (Note that the Jamulus process name in the `ExecStart` line needs to be the same as that of the server) 
+
+Run `sudo systemctl daemon-reload` to register them for first use.
 
 Now you can run these with the `service start` command, for example:
 
