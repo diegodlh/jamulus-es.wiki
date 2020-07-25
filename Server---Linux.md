@@ -136,28 +136,6 @@ You can now also control Jamulus with the `service` command. For example:
 shows whether Jamulus is running OK, and the last few lines of the log (where you will see connections recorded).
 Note: Press q to exit the service status
 
-### View The Logs
-Jamulus will log to the system file if you left the `StandardOutput=journal` setting in the unit file. Logging to the system log is recommended, as the system will manage the log file for you, no need to come back and purge it later, or worry about filling up your disk space.
-
-To view the log, use `journalctl` (to exit press Ctrl-C). For example, to read the system log file, filtered for the Jamulus service:
-
-`journalctl -u jamulus`
-
-For today’s entries:
-
-`journalctl -u jamulus --since today`
-
-For the last hour:
-
-`journalctl -u jamulus --since "1 hour ago"`
-
-Filter the log to see connection messages for your Jamulus server:
-
-`journalctl -u jamulus | grep connected`
-
-Follow (show on screen) Jamulus log messages as they occur:
-
-`journalctl -f -u jamulus`
 
 
 ***
@@ -201,6 +179,31 @@ ExecStart=/bin/systemctl kill -s SIGUSR1 jamulus
 Now you can run these with the `service start` command, for example:
 
 `sudo service jamulusTogglerec start` (assuming you named your unit file `jamulusTogglerec.service`)
+
+### Viewing The Logs
+
+Jamulus will log to the system file if you left the `StandardOutput=journal` setting in the unit file. Logging to the system log is recommended, as the system will manage the log file for you, no need to come back and purge it later, or worry about filling up your disk space.
+
+To view the log, use `journalctl` (to exit press Ctrl-C). For example, to read the system log file, filtered for the Jamulus service:
+
+`journalctl -u jamulus`
+
+For today’s entries:
+
+`journalctl -u jamulus --since today`
+
+For the last hour:
+
+`journalctl -u jamulus --since "1 hour ago"`
+
+Filter the log to see connection messages for your Jamulus server:
+
+`journalctl -u jamulus | grep connected`
+
+Follow (show on screen) Jamulus log messages as they occur:
+
+`journalctl -f -u jamulus`
+
 
 ### The "headless" flag
 
