@@ -146,7 +146,7 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 ### Controlling recordings
 
-If you plan on recording jam sessions you can toggle the [recording function](Server--Windows-&-Mac#recording) on/off, or make a new recording directory while the server is running using the following unit files (your system will need to be using systemd). 
+If you plan on recording jam sessions with the `-R` [command line option](#Command-Line-Options), you can toggle the [recording function](Server--Windows-&-Mac#recording) on/off, or make a new recording directory while the server is running using the following unit files (your system will need to be using systemd). 
 
 Simply create the following two `.service` files in `/etc/systemd/system`, calling them something appropriate (eg `newRecording-Jamulus-server.service`). 
 
