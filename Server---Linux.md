@@ -155,7 +155,7 @@ For turning recording on or off (depending on the current state):
 ~~~
 [Unit]
 Description=Toggle recording state of Jamulus server
-Requires=Jamulus-Server
+Requisite=Jamulus-Server
 
 [Service]
 Type=oneshot
@@ -167,7 +167,7 @@ For starting a new recording:
 ~~~
 [Unit]
 Description=Start a new recording on Jamulus server
-Requires=Jamulus-Server
+Requisite=Jamulus-Server
 
 [Service]
 Type=oneshot
