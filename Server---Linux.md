@@ -184,7 +184,7 @@ Now you can run these with the `service start` command, for example:
 
 You can see the result of these commands if you run `service jamulus status`, or by viewing the logs.
 
-_Note: When you connect a client to the server it will display a message if your server is recording. _
+_Note: When you connect a client to the server it will display a message if your server is recording._
 
 ### Viewing The Logs
 
