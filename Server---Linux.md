@@ -166,6 +166,44 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 ## Footnotes
 
+### Controlling recordings
+
+If you plan on recording jam sessions you can toggle the recording function on/off, or make a new recording directory while the server is running using the following unit files (your system will need to be using systemd). 
+
+Simply create the following two `.service` files in `/etc/systemd/system`, calling them something appropriate (eg `newRecording-Jamulus-server.service`). Run `sudo systemctl daemon-reload` to register them for first use.
+
+For turning recording on or off (depending on the current state):
+
+~~~
+[Unit]
+Description=Toggle recording state for Jamulus server
+Requisite=Jamulus-Server
+
+[Service]
+Type=oneshot
+ExecStart=/bin/systemctl kill -s SIGUSR2 jamulus
+~~~
+
+For starting a new recording:
+
+~~~
+[Unit]
+Description=Start a new recording on Jamulus server
+Requisite=Jamulus-Server
+
+[Service]
+Type=oneshot
+ExecStart=/bin/systemctl kill -s SIGUSR1 jamulus
+~~~
+
+(Note that the Jamulus process name in the `ExecStart` line needs to be the same as that of the server) 
+
+Now you can run these with the `service start` command, for example:
+
+`sudo service jamulusTogglerec start` (assuming you named your unit file `jamulusTogglerec.service`)
+
+### The "headless" flag
+
 Compiling with the `headless` flag means you can avoid installing some of the dependent packages under the following circumstances: 
 
 1. If you plan to run the server on Gentoo Linux, the only packages you should need for a headless build are qtcore, qtnetwork, and qtxml (both for building and running the server).
