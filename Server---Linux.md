@@ -174,13 +174,17 @@ Type=oneshot
 ExecStart=/bin/systemctl kill -s SIGUSR1 jamulus
 ~~~
 
-(Note that the Jamulus process name in the `ExecStart` line needs to be the same as that of the server) 
+_Note: The Jamulus process name in the `ExecStart` line needs to be the same as that of the server._
 
 Run `sudo systemctl daemon-reload` to register them for first use.
 
 Now you can run these with the `service start` command, for example:
 
 `sudo service jamulusTogglerec start` (assuming you named your unit file `jamulusTogglerec.service`)
+
+You can see the result of these commands if you run `service jamulus status`, or by viewing the logs.
+
+_Note: When you connect a client to the server it will display a message if your server is recording. _
 
 ### Viewing The Logs
 
