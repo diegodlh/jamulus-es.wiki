@@ -134,7 +134,7 @@ You can now also control Jamulus with the `service` command. For example:
 `sudo service jamulus status`
 
 shows whether Jamulus is running OK, and the last few lines of the log (where you will see connections recorded).
-Note: Press q to exit the service status
+Note: Press `q` to exit the service status.
 
 
 
@@ -211,7 +211,7 @@ Follow (show on screen) Jamulus log messages as they occur:
 `journalctl -f -u jamulus`
 
 
-### The "headless" flag
+### The "headless" build flag
 
 Compiling with the `headless` flag means you can avoid installing some of the dependent packages under the following circumstances: 
 
