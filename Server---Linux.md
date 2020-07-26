@@ -159,7 +159,7 @@ Requisite=Jamulus-Server
 
 [Service]
 Type=oneshot
-ExecStart=/bin/systemctl kill -s SIGUSR2 jamulus
+ExecStart=/bin/systemctl kill -s SIGUSR2 Jamulus-Server
 ~~~
 
 For starting a new recording:
@@ -171,10 +171,10 @@ Requisite=Jamulus-Server
 
 [Service]
 Type=oneshot
-ExecStart=/bin/systemctl kill -s SIGUSR1 jamulus
+ExecStart=/bin/systemctl kill -s SIGUSR1 Jamulus-Server
 ~~~
 
-_Note: The Jamulus process name in the `ExecStart` line needs to be the same as that of the server._
+_Note: The Jamulus service name in the `ExecStart` line needs to be the same as the `.service` file name you created when setting systemd to control your Jamulus server. So in this example it would be `Jamulus-Server.service`_
 
 Run `sudo systemctl daemon-reload` to register them for first use.
 
