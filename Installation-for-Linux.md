@@ -6,9 +6,13 @@
 
 Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and get the sources for [latest release from here](https://github.com/corrados/jamulus/releases/latest) (or clone with git if you have git installed).
 
+## Linux ISO Image for Jamulus 
+Setting up Jack and Compilation of Sources is doable but you might want to consider the option of an bootable ISO image for Jamulus. 
+Because the Linux Operating System is based on [Ubuntu Studio](https://ubuntustudio.org/), which is designed for Music Production, it might be an easier route to get Jamulus Service running on a Linux Operating System.
+
 ## Install the dependent packages
 
-On **Ubuntu** (and Ubuntu Studio) 18.04+, and on Debian 9 or 10, use this:
+On **Ubuntu** (and [Ubuntu Studio](https://ubuntustudio.org/)) 18.04+, and on Debian 9 or 10, use this:
 
 First, `sudo apt-get update` (or you may get "not found" messages)
 
@@ -25,8 +29,22 @@ On **Fedora** use:
 You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.com/community/UbuntuStudio/RealTimeKernel) (eg. for Ubuntu 18.04: `sudo apt-get install linux-lowlatency-hwe-18.04`) but it is not essential.
 
 ## Compile this bad boy
+Install `git` on your Linux system if you haven't installed `git` already. Other skip `git` install:
+```shell
+sudo apt-get install git
+```
+First clone the repository
+```shell
+mkdir jam
+cd jam
+git clone https://github.com/corrados/jamulus.git
+```
 
-Now `cd` into the jamulus sources directory you downloaded and compile the sources with the following commands (the last `make` may take several minutes to run):
+Now `cd` into the jamulus sources directory you downloaded:
+```shell
+cd jamulus
+```
+and compile the sources with the following commands (the last `make` may take several minutes to run):
 
 ~~~
 qmake Jamulus.pro
