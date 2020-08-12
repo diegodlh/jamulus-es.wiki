@@ -42,8 +42,6 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-t |--notranslation  | Disable translations (client and server)                                                              |
 |-u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50                                    |
 |-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting.                                    |
-|-y  |--history        | Enable connection history and set file name as `.svg` format                   |
-|-D |--histdays       | Number of days of history to display                |
 |-z |--startminimized | Start minimizied                                    |
 |  |--ctrlmidich     | MIDI controller channel to listen on (client only, see [Tips & Tricks](Tips,-Tricks-&-More))                             |
 |  |--clientname     | client name (window title and jack client name) (client only)                             |
