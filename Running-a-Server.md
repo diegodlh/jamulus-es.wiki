@@ -45,6 +45,8 @@ A typical jam might have 4 people, for which you would need 200Kbps * 4 = 800Kbs
 ### [For Linux users](Server---Linux)
 ### [For Raspberry Pi](Server---Raspberry-Pi)
 
+Server operators may also be interested in downloading [this set of useful tools](https://github.com/corrados/jamulus/tree/master/tools) from the Jamulus repository (clone the Git repo and also call `git submodule update --init`). 
+
 # Having problems? Got issues?
 
 See the [Server Troubleshooting FAQ](Server-Troubleshooting)
