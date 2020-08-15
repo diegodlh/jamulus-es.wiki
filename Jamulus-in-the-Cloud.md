@@ -1,4 +1,4 @@
-# DRAFT DO NOT PUBLISH
+[Home](Home) \> [Tips & Tricks](Tips,-Tricks-&-More) \> Jamulus in the Cloud
 
 Jamulus user [skrul](https://sourceforge.net/u/skrulx/profile/) has put up some public EC2 AMIs of Ubuntu 18.04 running Jamulus. 
 
