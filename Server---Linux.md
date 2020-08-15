@@ -26,9 +26,14 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 The following guide is for running Jamulus as a "pure" server on **hardware without audio** (eg on a 3rd party/cloud host) and assumes Ubuntu/Debian distributions using systemd. We also have instructions for [Raspberry Pi](Server---Raspberry-Pi), which rock too.
 
+_**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/profile/) maintains a [Docker image for Jamulus](https://hub.docker.com/r/grundic/jamulus) which you can use_
+
+_Jamulus user [skrul](https://sourceforge.net/u/skrulx/profile/) has also put up some public Amazon EC2 AMIs of Ubuntu 18.04 running Jamulus. [See this page for details](Jamulus-in-the-Cloud)_
+
+
+
 ## Compile sources, create a user
 
-_**Docker users**: Jamulus user [Grigory](https://sourceforge.net/u/cidnurg/profile/) maintains a [Docker image for Jamulus](https://hub.docker.com/r/grundic/jamulus) which you can use_
 
 1. [Get the sources](Installation-for-Linux#get-jamulus), install the [dependent packages](Installation-for-Linux#install-the-dependent-packages) according to the Linux client install guide. Note that **you don't need to install the Jack package(s)** for a headless build. _If you plan to run headless on Gentoo, or are compiling under Ubuntu for use on another Ubuntu machine, [see the footnotes](#Footnotes)._
 
