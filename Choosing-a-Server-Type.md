@@ -13,7 +13,7 @@ When running without the GUI ("headless"), the following would configure a publi
 
 ~~~
 Jamulus --nogui --server \
-        --centralserver jamulusjazz.fischvolk.de:22324 \
+        --centralserver genreServer:port \
         --serverinfo "yourServerName;yourCity;[country ID]"
 ~~~ 
 
