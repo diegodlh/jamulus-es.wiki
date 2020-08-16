@@ -28,6 +28,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-j |--nojackconnect  | Disable auto Jack connections (client only)                                 |
 |-l |--log            | Enable logging, set file name                                               |
 |-L |--licence        | A licence must be accepted on a new connection                |
+|-M |--mutestream    | Starts Jamulus in muted state (client only)
 |-m |--htmlstatus     | Enable HTML status file, set file name                        |
 |-n |--nogui          | Disable GUI                                                                 |
 |-o |--serverinfo     | Server location details in the format (see also [QLocale](https://doc.qt.io/qt-5/qlocale.html#Country-enum)):                                     |
