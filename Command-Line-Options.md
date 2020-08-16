@@ -27,7 +27,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-i |--inifile        | Initialization file name (client and server)                                     |
 |-j |--nojackconnect  | Disable auto Jack connections (client only)                                 |
 |-l |--log            | Enable logging, set file name                                               |
-|-L |--licence        | A licence must be accepted on a new connection                |
+|-L |--licence        | Showa a CC licence to be accepted on a new connection                |
 |-m |--htmlstatus     | Enable HTML status file, set file name                        |
 |-M |--mutestream    | Starts Jamulus in muted state (client only)
 |-n |--nogui          | Disable GUI                                                                 |
