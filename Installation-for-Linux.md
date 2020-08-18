@@ -6,10 +6,6 @@
 
 Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and get the sources for [latest release from here](https://github.com/corrados/jamulus/releases/latest) (or clone with git if you have git installed).
 
-## Linux ISO Image for Jamulus 
-Setting up Jack and Compilation of Sources is doable but you might want to consider the option of an bootable ISO image for Jamulus. 
-Because the Linux Operating System is based on [Ubuntu Studio](https://ubuntustudio.org/), which is designed for Music Production, it might be an easier route to get Jamulus Service running on a Linux Operating System.
-
 ## Install the dependent packages
 
 On **Ubuntu** (and [Ubuntu Studio](https://ubuntustudio.org/)) 18.04+, and on Debian 9 or 10, use this:
