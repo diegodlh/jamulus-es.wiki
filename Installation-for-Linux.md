@@ -4,7 +4,7 @@
 
 ## Get Jamulus
 
-Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and get the sources for [latest release from here](https://github.com/corrados/jamulus/releases/latest) (or clone with git if you have git installed).
+Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and get the sources for [latest release from here](https://github.com/corrados/jamulus/releases/latest) or clone with git if you have git installed (otherwise, `sudo apt install git`),
 
 ## Install the dependent packages
 
@@ -25,18 +25,9 @@ On **Fedora** use:
 You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.com/community/UbuntuStudio/RealTimeKernel) (eg. for Ubuntu 18.04: `sudo apt-get install linux-lowlatency-hwe-18.04`) but it is not essential.
 
 ## Compile this bad boy
-Install `git` on your Linux system if you haven't installed `git` already. Other skip `git` install:
-```shell
-sudo apt-get install git
-```
-First clone the repository
-```shell
-mkdir jam
-cd jam
-git clone https://github.com/corrados/jamulus.git
-```
 
-Now `cd` into the jamulus sources directory you downloaded:
+Now `cd` into the jamulus sources directory you downloaded (either with `git` or after [downloading the .zip](https://github.com/corrados/jamulus/releases/latest) file):
+
 ```shell
 cd jamulus
 ```
