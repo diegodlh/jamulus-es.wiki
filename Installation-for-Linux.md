@@ -8,7 +8,7 @@ Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related dis
 
 ## Install the dependent packages
 
-On **Ubuntu** (and [Ubuntu Studio](https://ubuntustudio.org/)) 18.04+, and on Debian 9 or 10, use this:
+On **Ubuntu-based** distributions 18.04+, and on Debian 9 or 10, use this:
 
 First, `sudo apt-get update` (or you may get "not found" messages)
 
