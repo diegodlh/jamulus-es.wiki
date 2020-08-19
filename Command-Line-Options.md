@@ -37,7 +37,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |     |                  | `[server1 city]; ...`                                                         |
 |    |                  | `[server1 country as QLocale ID]; ... `                                       |
 |    |                  | `[server2 address]; ...`                                         |
-|-p |--port           | Local UDP port number. Default is 22124 (server only)                                       |
+|-p |--port           | Local UDP port number (server only). Default is 22124                                       |
 |-R  |--recording      |See description in [Server Setup](Server--Windows-&-Mac). Include a writable path where the files should be stored (in quotes if appropriate). Recording stops when server stops (last person leaves). If the server receives a `SIGUSR2` signal it will toggle recording on/off. 
 |-s |--server         | Start in server mode                                                               |
 |-t |--notranslation  | Disable translations (client and server)                                                              |
