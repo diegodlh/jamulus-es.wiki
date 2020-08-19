@@ -40,13 +40,22 @@ make
 sudo make install
 ~~~
 
-**You will then need to set up your sound card with Jack** (using for example the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package) so that Jamulus is using the correct inputs and outputs. Ensure the sound interface selected is the one you want, and that the sample rate is at 48000. Set the frames to 128 and periods at 2 at first, then experiment with lower or higher values from there.
+## Set up your sound card to work with Jamulus
 
+Jamulus needs [Jack](https://jackaudio.org/) to run. You can control Jack using (for example) the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package so that Jamulus is using the correct inputs and outputs. 
+
+Configure Jack to do the following:
+
+1. Set the audio **Interface** to the one you want (there may be several in the list)
+2. Set the **Sample Rate to 48000**
+3. Set the **Frames/Period to 128** and Periods/Buffer at 2 at first
+4. Restart Jack to take any new settings
 
 **To run Jamulus, type `Jamulus`** (with a capital J) **on the command line** (you should see the Jamulus client window appear)
 
 Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory. To upgrade Jamulus, download the new sources and repeat the above instructions.
 
+If you get problems with sound breaking up (in particular XRUN errors reported by Jack/QJackctl) try setting bigger values in step 3 above. Or even try lower ones for better performance. 
 
 ## Notes for geeks
 
