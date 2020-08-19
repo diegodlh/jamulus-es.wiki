@@ -18,7 +18,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 | Short |    Long name         |  (Options are server mode only unless otherwise stated)                                                                      |
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status                       |
-|-c |--connect        | Connect to given server address on startup (client only)                    |
+|-c |--connect        | Connect to given server address on startup, format IP:PORT (client only)             |
 |-d |--discononquit | Disconnect all clients on quit |
 |-e |--centralserver  | Makes the server public. [See note](Central-Servers).                                 |
 |-F |--fastupdate    | Use 64 samples frame size mode. Requires fast CPU to avoid dropouts, and more bandwidth if clients also connect with "Enable Small Network Buffers" option.            |
@@ -26,7 +26,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-h,-?|--help           | This help text (client and server)                                                       |
 |-i |--inifile        | Initialization file name (client and server)                                     |
 |-j |--nojackconnect  | Disable auto Jack connections (client only)                                 |
-|-l |--log            | Enable logging, set file name                                               |
+|-l |--log            | Enable logging, set file name (server only)                                         |
 |-L |--licence        | Showa a CC licence to be accepted on a new connection                |
 |-m |--htmlstatus     | Enable HTML status file, set file name                        |
 |-M |--mutestream    | Starts Jamulus in muted state (client only)
@@ -37,7 +37,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |     |                  | `[server1 city]; ...`                                                         |
 |    |                  | `[server1 country as QLocale ID]; ... `                                       |
 |    |                  | `[server2 address]; ...`                                         |
-|-p |--port           | Local UDP port number. Default is 22124                                              |
+|-p |--port           | Local UDP port number. Default is 22124 (server only)                                       |
 |-R  |--recording      |See description in [Server Setup](Server--Windows-&-Mac). Include a writable path where the files should be stored (in quotes if appropriate). Recording stops when server stops (last person leaves). If the server receives a `SIGUSR2` signal it will toggle recording on/off. 
 |-s |--server         | Start in server mode                                                               |
 |-t |--notranslation  | Disable translations (client and server)                                                              |
