@@ -42,7 +42,7 @@ sudo make install
 
 ## Set up your sound card to work with Jamulus
 
-Jamulus needs [Jack](https://jackaudio.org/) to run. You can set up Jack using (for example) the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package so that Jamulus. The exact settings will depend on what your audio interface/sound card is capable of. 
+Jamulus needs [Jack](https://jackaudio.org/) to run. You can set up Jack using (for example) the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package on most Linux distributions. The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
 
 Configure Jack to do the following:
 
@@ -55,7 +55,7 @@ Configure Jack to do the following:
 
 Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory. To upgrade Jamulus, download the new sources and repeat the above instructions.
 
-If you get problems with sound breaking up (in particular XRUN errors reported by Jack/QJackctl) try setting bigger values (eg 256 frames or 3 periods) in step 3 above, or lower ones (eg 64 frames) for better performance. 
+If you get problems with sound breaking up (in particular XRUN errors reported by Jack/QJackctl) try setting bigger values (eg 256 frames or 3 periods) in step 3 above, or lower ones (eg 64 frames) for better performance. See the [troubleshooting page](Client-Troubleshooting) otherwise.
 
 ## Notes for geeks
 
