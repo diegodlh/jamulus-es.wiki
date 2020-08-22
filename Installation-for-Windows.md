@@ -1,5 +1,4 @@
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Windows installation
-# This site is under construction
 
 1. Download and install an ASIO Driver. It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) **before** installing Jamulus.
 
