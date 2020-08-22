@@ -36,13 +36,7 @@ Always connect to servers with the **lowest ping times** as shown in your server
 
 # Ready? Install Jamulus!
 
-### For Windows users
-
-1. It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) **before** installing Jamulus. **Then simply [download and run the Windows installer](https://sourceforge.net/projects/llcon/files/)** (or [compile Jamulus yourself](Compiling) if you feel inclined). 
-
-2. If you get a warning notice, click on "More info" and "Run anyway" to install Jamulus. 
-
-3. When you're done, have a look at how to [set up ASIO4All](Client-Troubleshooting#dont-hear-any-soundothers-dont-hear-you) if you you're using that, and [Hardware Setup](Hardware-Setup).
+### [For Windows users](Installation-for-Windows)
 
 ### [For Macintosh users](Installation-for-Macintosh)
 
