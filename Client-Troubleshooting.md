@@ -54,7 +54,7 @@ When using a microphone while playing your other instrument, you can use a stere
 
 ### Don’t hear any sound/Others don’t hear you?
 Check your audio settings and make sure your microphone and headphones are connected to the correct ports.
-If you’re using ASIO4All make sure the correct inputs/outputs are switched on. To do this open settings go to ASIO Settings, enable advanced view (Click the tool icon on the bottom right) and open your soundcard inputs by clicking the plus icon next to the soundcard name). Next enable/disable the correct inputs.
+If you’re using ASIO4All make sure the correct inputs/outputs are switched on. To do this open settings go to ASIO Settings, enable advanced view (Click the tool icon on the bottom right) and open your soundcard inputs by clicking the plus icon next to the soundcard name). Next enable/disable the correct inputs/outputs.
 ***
 
 For anything else, please search or post on the [Discussion Forums](https://sourceforge.net/p/llcon/discussion/software/)
