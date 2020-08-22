@@ -52,7 +52,9 @@ See [this forum discussion](https://sourceforge.net/p/llcon/discussion/533517/th
 
 When using a microphone while playing your other instrument, you can use a stereo audio input signal in your settings where one channel is connected to the instrument and the other channel is connected to a microphone signal. On the microphone channel an optional reverberation effect can be applied.
 
-
+### Don’t hear any sound/Others don’t hear you?
+Check your audio settings and make sure your microphone and headphones are connected to the correct ports.
+If you’re using ASIO4All make sure the correct inputs/outputs are switched on. To do this open settings go to ASIO Settings, enable advanced view (Click the tool icon on the bottom right) and open your soundcard inputs by clicking the plus icon next to the soundcard name). Next enable/disable the correct inputs.
 ***
 
 For anything else, please search or post on the [Discussion Forums](https://sourceforge.net/p/llcon/discussion/software/)
