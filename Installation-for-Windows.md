@@ -9,7 +9,7 @@
 4. When you're done, have a look at how to setup ASIO4All (scroll down) if you you're using that, and [Hardware Setup](Hardware-Setup).
 
 ## Setting up ASIO4All
-*ASIO4All is not recommended if your interface provides an own, native ASIO driver since it might add additional latency.*
+*ASIO4All is not recommended if your audio interface provides its own ASIO driver, since that might have better latency.*
 
 If you’re using the ASIO4All driver, make sure the correct inputs/outputs in its control panel are switched on: open Jamulus's settings, go to "ASIO Settings", enable advanced view (click the tool icon on the bottom right) and open your soundcard inputs by clicking the plus icon next to the soundcard name). Next enable/disable the correct inputs/outputs. You may need to experiment a bit to find the right ones since every computer is a bit different. Do this while you're connected to a server to hear your instrument or voice. If nothing works, try to restart Jamulus or your PC. More info can be found in the ASIO4All manual which can most likely be found on your desktop.
 
