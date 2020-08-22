@@ -6,7 +6,7 @@
 
 3. If you get a warning notice, click on "More info" and "Run anyway" to install Jamulus. 
 
-4. When you're done, have a look at how to [set up ASIO4All](Setting-up-ASIO4All) if you you're using that, and [Hardware Setup](Hardware-Setup).
+4. When you're done, have a look at how to setup ASIO4All (scroll down) if you you're using that, and [Hardware Setup](Hardware-Setup).
 
 ## Setting up ASIO4All
 *ASIO4All is not recommended if your interface provides an own, native ASIO driver since it might add additional latency.*
