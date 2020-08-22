@@ -55,7 +55,7 @@ When using a microphone while playing your other instrument, you can use a stere
 ### Don’t hear any sound/Others don’t hear you?
 Start with the simple stuff: make sure your instrument/microphone and headphones are connected to the correct sockets. Make sure no other applications like your browser, video conferencing tool etc. is also using your soundcard. You should shut those down when using Jamulus.
 
-**ASIO4All Windows users**: If you’re using the ASIO4All driver, make sure the correct inputs/outputs in its control panel are switched on: open Jamulus's settings, go to "ASIO Settings", enable advanced view (click the tool icon on the bottom right) and open your soundcard inputs by clicking the plus icon next to the soundcard name). Next enable/disable the correct inputs/outputs. You may need to experiment a bit to find the right ones.
+**Windows users (ASIO4All)**: If you’re using the ASIO4All driver, make sure the correct inputs/outputs in its control panel are switched on: open Jamulus's settings, go to "ASIO Settings", enable advanced view (click the tool icon on the bottom right) and open your soundcard inputs by clicking the plus icon next to the soundcard name). Next enable/disable the correct inputs/outputs. You may need to experiment a bit to find the right ones.
 
 ***
 
