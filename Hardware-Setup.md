@@ -2,7 +2,7 @@
 
 **For the Jamulus software to run stable it is recommended to use a PC with at least 1.5GHz CPU frequency.**
 
-**Windows users**: Use a sound card with a native ASIO driver to ensure the lowest possible latencies. Or you can try using a [free ASIO driver](http://www.asio4all.org) instead.
+**Windows users**: Use a sound card with a native ASIO driver to ensure the lowest possible latencies. Or you can try using a [free ASIO driver](http://www.asio4all.org) instead. Have a look at this [basic setup guide](Client-Troubleshooting#dont-hear-any-soundothers-dont-hear-you).
 
 ## Compatible hardware
 
