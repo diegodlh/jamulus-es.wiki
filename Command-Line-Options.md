@@ -21,7 +21,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-c |--connect        | Connect to given server address on startup, format IP:PORT (client only)             |
 |-d |--discononquit | Disconnect all clients on quit |
 |-e |--centralserver  | Makes the server public. [See note](Central-Servers).                                 |
-|-f |--listfilter    |  Whitelist given IPs to register on this server. Format: [IP address 1];[IP address 2];[IP address 3]; ... see [#413](https://github.com/corrados/jamulus/issues/413) (server only)   |
+|-f |--listfilter    |  Whitelist given IPs to register on this server. Format: `[IP address 1];[IP address 2];[IP address 3]; ...` see [#413](https://github.com/corrados/jamulus/issues/413) (server only)   |
 |-F |--fastupdate    | Use 64 samples frame size mode. Requires fast CPU to avoid dropouts, and more bandwidth if clients also connect with "Enable Small Network Buffers" option.            |
 |-g |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
 |-h,-?|--help           | This help text (client and server)                                                       |
