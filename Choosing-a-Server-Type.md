@@ -38,8 +38,7 @@ When running without the GUI ("headless"), the following would configure a priva
 (See also  [Command Line Options](Command-Line-Options))
 
 ### Central
-A type of public server (configured with `--pingservers --centralserver localhost`) for which musicians must enter the address in their client’s "Custom Central Server" settings field. They will then see a Connection Setup list which is managed by your central server. Server operators can also register with your server so their servers can show up in your list. Configuring your server as a Central Server need only be done under special circumstances (e.g. for online events or musical associations). Most people can ignore this type.
-
+A type of public server (configured with `--pingservers --centralserver localhost`) for which musicians must enter the address in their client’s "Custom Central Server" settings field. They will then see a Connection Setup list which is managed by your central server. Server operators can also register with your server so their servers can show up in your list. Configuring your server as a Central Server need only be done under special circumstances (e.g. for online events or musical associations). Most people can ignore this type. If you want to control which servers can register with your central server, you can enable a whitelist with the command line Option `-f`. See the [command line options page](Command-Line-Options) for further information about this feature.
 
 ***
 
