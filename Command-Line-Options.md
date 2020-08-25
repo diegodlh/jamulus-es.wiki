@@ -17,7 +17,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 
 | Short |    Long name         |  (Options are server mode only unless otherwise stated)                                                                      |
 |-----------|------------------|-----------------------------------------------------------------------------|
-|-a |--servername     | Server name, required for HTML status                       |
+|-a |--servername     | Server name, required for HTML status (do not confuse with "[name]" in `-o`)                      |
 |-c |--connect        | Connect to given server address on startup, format IP:PORT (client only)             |
 |-d |--discononquit | Disconnect all clients on quit |
 |-e |--centralserver  | Makes the server public. [See note](Central-Servers).                                 |
