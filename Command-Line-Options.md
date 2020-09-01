@@ -43,7 +43,8 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-s |--server         | Start in server mode                                                               |
 |-t |--notranslation  | Disable translations (client and server)                                                              |
 |-u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50                                    |
-|-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting.                                    |
+|-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting. It also accepts an external text file for usage of complex messages: E.g.:
+./Jamulus -s -n -w /home/myuser/jamuluswelcomemessage                                   |
 |-z |--startminimized | Start minimizied                                    |
 |  |--ctrlmidich     | MIDI controller channel to listen on (client only, see [Tips & Tricks](Tips,-Tricks-&-More))                             |
 |  |--clientname     | client name (window title and jack client name) (client only)                             |
