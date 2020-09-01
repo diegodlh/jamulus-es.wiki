@@ -28,7 +28,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-i |--inifile        | Initialization file name (client and server)                                     |
 |-j |--nojackconnect  | Disable auto Jack connections (client only)                                 |
 |-l |--log            | Enable logging, set file name (server only)                                         |
-|-L |--licence        | Showa a CC licence to be accepted on a new connection                |
+|-L |--licence        | Show a CC license to be accepted on a new connection                |
 |-m |--htmlstatus     | Enable HTML status file, set file name                        |
 |-M |--mutestream    | Starts Jamulus in muted state (client only)
 |-n |--nogui          | Disable GUI                                                                 |
@@ -44,7 +44,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-t |--notranslation  | Disable translations (client and server)                                                              |
 |-u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50                                    |
 |-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting. It also accepts an external text file for more complex messages: E.g.: ./Jamulus -s -n -w /home/myuser/jamuluswelcomemessage                                   |
-|-z |--startminimized | Start minimizied                                    |
+|-z |--startminimized | Start minimized                                    |
 |  |--ctrlmidich     | MIDI controller channel to listen on (client only, see [Tips & Tricks](Tips,-Tricks-&-More))                             |
 |  |--clientname     | client name (window title and jack client name) (client only)                             |
 
