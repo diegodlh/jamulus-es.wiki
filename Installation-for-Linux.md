@@ -73,7 +73,7 @@ Have a look at [Hardware Setup](Hardware-Setup)
 
 ## To update your installation to a new release
 
-sudo apt update
+sudo apt update<br>
 cd jamulus
 git pull
 git checkout r3_5_10    # change these numbers to match the release you want
