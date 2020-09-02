@@ -72,7 +72,7 @@ If you get problems with sound breaking up (in particular XRUN errors reported b
 Have a look at [Hardware Setup](Hardware-Setup)
 
 ## To update your installation to a new release
-<code>
+<kbd>
 sudo apt update<br>
 cd jamulus<br>
 git pull<br>
@@ -81,7 +81,7 @@ make clean              # removes old Qt files<br>
 make                    # might take an hour<br>
 sudo cp Jamulus /usr/local/bin/Jamulus<br>
 cd<br>
-</code>
+</kbd>
 
 (This is tested on Raspbian.)
 
