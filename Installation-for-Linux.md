@@ -40,6 +40,10 @@ make
 sudo make install
 ~~~
 
+## To update your installation to a new release
+
+Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus) and repeat the [installation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.
+
 ## Set up your sound card to work with Jamulus
 
 Jamulus needs [Jack](https://jackaudio.org/) to run. You can set up Jack using (for example) the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package on most Linux distributions. The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
@@ -71,9 +75,7 @@ If you get problems with sound breaking up (in particular XRUN errors reported b
 
 Have a look at [Hardware Setup](Hardware-Setup)
 
-## To update your installation to a new release
 
-Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus) and repeat the [installation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.
 
 
 
