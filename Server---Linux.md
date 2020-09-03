@@ -148,10 +148,9 @@ Download the new sources as per the instructions above and repeat the compilatio
 Automating the upgrade to the latest version could be done in a script using the following:
 
 ~~~~
-        R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'`
-        wget https://github.com/corrados/jamulus/archive/$R.tar.gz
-        tar -xvf $R.tar.gz
-
+R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'`
+wget https://github.com/corrados/jamulus/archive/$R.tar.gz
+tar -xvf $R.tar.gz
 ~~~~
 ***
 
