@@ -57,6 +57,8 @@ Jamulus puts itself into `/usr/local/bin`. You can now delete the sources direct
 
 If you get problems with sound breaking up (in particular XRUN errors reported by Jack/QJackctl) try setting bigger values (eg 256 frames or 3 periods) in step 3 above, or lower ones (eg 64 frames) for better performance. See the [troubleshooting page](Client-Troubleshooting) otherwise.
 
+Have a look also at [Hardware Setup](Hardware-Setup).
+
 ## To update your installation to a new release
 
 Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus) and repeat the [installation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.
@@ -71,9 +73,7 @@ Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus
 
 * As of version 3.5.3, Jamulus is no longer compatible with Qt4.
 
-## All installed?
 
-Have a look at [Hardware Setup](Hardware-Setup)
 
 
 
