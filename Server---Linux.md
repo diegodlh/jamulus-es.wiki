@@ -141,7 +141,9 @@ You can now also control Jamulus with the `service` command. For example:
 shows whether Jamulus is running OK, and the last few lines of the log (where you will see connections recorded).
 Note: Press `q` to exit the service status.
 
+## To update your installation to a new release
 
+Download the new sources as per the instructions above and repeat the compilation in step 2 as if for a new installation. Shut down the server, copy the Jamulus binary over the old one and start it back up.
 
 ***
 
