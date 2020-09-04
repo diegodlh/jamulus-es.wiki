@@ -143,15 +143,8 @@ Note: Press `q` to exit the service status.
 
 ## To update your installation to a new release
 
-Download the new sources as per the instructions above and repeat the compilation in step 2 as if for a new installation. Shut down the server, copy the Jamulus binary over the old one and start it back up.
+Download the new sources as per the [instructions above](Server---Linux#compile-sources-create-a-user) and repeat the compilation in step 2 as if for a new installation. Shut down the server, copy the Jamulus binary over the old one and start it back up.
 
-Automating the upgrade to the latest version could be done in a script using the following:
-
-~~~~
-R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'`
-wget https://github.com/corrados/jamulus/archive/$R.tar.gz
-tar -xvf $R.tar.gz
-~~~~
 ***
 
 See also [Command Line Options](Command-Line-Options) for other parameters you can set.
