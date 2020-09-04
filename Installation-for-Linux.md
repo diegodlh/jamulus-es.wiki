@@ -53,7 +53,7 @@ Configure Jack to do the following:
 
 **To run Jamulus, type `Jamulus`** (with a capital J) **on the command line** (you should see the Jamulus client window appear)
 
-Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory. To upgrade Jamulus, download the new sources and repeat the above instructions.
+Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory you compiled from. 
 
 If you get problems with sound breaking up (in particular XRUN errors reported by Jack/QJackctl) try setting bigger values (eg 256 frames or 3 periods) in step 3 above, or lower ones (eg 64 frames) for better performance. See the [troubleshooting page](Client-Troubleshooting) otherwise.
 
