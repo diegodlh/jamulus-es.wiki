@@ -16,11 +16,11 @@ This will build Jamulus and put it in `/usr/local/bin/Jamulus`
 
 Connect Raspberry Pi with Ethernet cable to your router.
 
-Test by starting as follows, and watch GUI on VNC (or HDMI)
+If you are running a server, test by starting as follows, and watch GUI on VNC (or HDMI)
 
 `Jamulus -s`
 
-If all is well, run in your chosen server mode as follows (or use systemd unit script provided in the [Linux guide](Server---Linux#create-a-start-script)), for example:
+If all is well, run in your chosen [server mode](Choosing-a-Server-Type) as follows (or use systemd unit script provided in the [Linux guide](Server---Linux#create-a-start-script)), for example a public server:
 
 `sudo chrt 99 ionice -c1 nice -n -20 Jamulus -s -n -e [yourCentralServer] -o "yourServerName;yourCity;[country ID]"&`
 
