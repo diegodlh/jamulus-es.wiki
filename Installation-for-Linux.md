@@ -4,7 +4,12 @@
 
 ## Get Jamulus
 
-Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and download and unzip the sources for [latest release from here](https://github.com/corrados/jamulus/releases/latest). Or clone with git if you want to use that (`sudo apt install git`),
+Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and download and unzip the sources for [latest release from here](https://github.com/corrados/jamulus/releases/latest). 
+
+If you have git installed (`sudo apt install git`), then you can use these commands to get the latest official release:
+~~~
+R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'` && wget https://github.com/corrados/jamulus/archive/$R.tar.gz && tar -xvf $R.tar.gz
+~~~
 
 ## Install the dependent packages
 
