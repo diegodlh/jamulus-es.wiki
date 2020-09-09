@@ -57,7 +57,7 @@ Will build the file and make it available in ./Release/Jamulus.app
 
 Required software: QT, a compiler like Visual Studio, ASIO development files
 
-- copy ASIO development files in llcon/windows directory so that, e.g., the
+- copy [ASIO](https://www.steinberg.net/de/company/developer.html) development files in llcon/windows directory so that, e.g., the
   directory llcon/windows/ASIOSDK2/common exists
 - open Jamulus.pro in Qt Creator and compile & run
 
