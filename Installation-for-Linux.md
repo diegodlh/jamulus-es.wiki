@@ -72,7 +72,7 @@ Have a look also at [Hardware Setup](Hardware-Setup).
 
 ## To update your installation to a new release
 
-Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus) and repeat the [installation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.
+Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus) and repeat just the [compilation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.
 
 ## Notes for geeks
 
