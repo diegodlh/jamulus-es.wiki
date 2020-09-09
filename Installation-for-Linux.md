@@ -27,7 +27,13 @@ On **Fedora** use:
 
 `sudo dnf install qt5-qtdeclarative-devel jack-audio-connection-kit-dbus jack-audio-connection-kit-devel`
 
-You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.com/community/UbuntuStudio/RealTimeKernel) (eg. for Ubuntu 18.04: `sudo apt-get install linux-lowlatency-hwe-18.04`) but it is not essential.
+#### Optional, but recommended
+
+[QjackCtl](https://qjackctl.sourceforge.io) is a utility to help you set up Jack (installed as part of the dependencies above):
+
+`sudo apt-get install qjackctl`
+
+You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.com/community/UbuntuStudio/RealTimeKernel) (eg. for Ubuntu 18.04: `sudo apt-get install linux-lowlatency-hwe-18.04`).
 
 ## Compile this bad boy
 
@@ -47,7 +53,7 @@ sudo make install
 
 ## Next, set up your sound card to work with Jamulus
 
-Jamulus needs [Jack](https://jackaudio.org/) to run. You can set up Jack using (for example) the [QJackctl utility](https://qjackctl.sourceforge.io/) which you can install separately from a package on most Linux distributions. The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
+Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use QjackCtl. The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
 
 Configure Jack to do the following:
 
@@ -60,7 +66,7 @@ Configure Jack to do the following:
 
 Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory you compiled from. 
 
-If you get problems with sound breaking up (in particular XRUN errors reported by Jack/QJackctl) try setting bigger values (eg 256 frames or 3 periods) in step 3 above, or lower ones (eg 64 frames) for better performance. See the [troubleshooting page](Client-Troubleshooting) otherwise.
+If you get problems with sound breaking up (in particular XRUN errors reported by Jack/QJackCtl) try setting bigger values (eg 256 frames or 3 periods) in step 3 above, or lower ones (eg 64 frames) for better performance. See the [troubleshooting page](Client-Troubleshooting) otherwise.
 
 Have a look also at [Hardware Setup](Hardware-Setup).
 
