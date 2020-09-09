@@ -25,3 +25,5 @@
 > #### [Tips & Tricks](Tips,-Tricks-&-More)
 
 > #### [Compiling](Compiling)
+
+> #### [Privacy Statement](Privacy-Statement)
