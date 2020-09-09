@@ -36,8 +36,14 @@ Yes. Simply check the "Make my Server Public" box in the server window and fill 
 
 To enable a private server, do not use the `--centralserver` (`-e`) option when starting your server command line.
 
-### Nobody can connect to my server - but I'm port forwarding and can connect locally
+### Nobody can connect to my server - but I can connect locally
 
-If you experience problems such as being unable to [connect to servers or an empty server list](https://sourceforge.net/p/llcon/discussion/533517/thread/b3eea395c4/), you may need to ask your ISP to give you a WAN IP address (or fixed one to avoid using DDNS, if possible). Some ISPs are using techniques like [Address plus Port (A+P)](https://en.wikipedia.org/wiki/Address_plus_Port) or [Carrier-grade NAT (CGN)](https://en.wikipedia.org/wiki/Carrier-grade_NAT) to conserve address space. This makes it impossible to host services like Jamulus at home (and may mean you also cannot see server lists in your client, or you may be missing [some specific servers](https://sourceforge.net/p/llcon/discussion/server/thread/f72b293af0/)).
+Some ISPs are using techniques like [Address plus Port (A+P)](https://en.wikipedia.org/wiki/Address_plus_Port) or [Carrier-grade NAT (CGN)](https://en.wikipedia.org/wiki/Carrier-grade_NAT) to conserve address space. This makes it impossible to host services like Jamulus at home (and may mean you also cannot see server lists in your client, or you may be missing [some specific servers](https://sourceforge.net/p/llcon/discussion/server/thread/f72b293af0/)).
 
-To detect if CGN is the issue, go to your router's configuration screen (192.168.X.X) and look at the WAN Status page. If your listed IPv4 address does not match with the address you see [here](https://ifconfig.me), contact your ISP support (by phone) and request them to remove you from CGN and assign you a real WAN IP address because you want to host a server. In most cases, this is resolved and active in few minutes.
+To detect if CGN is the issue, go to your router's configuration screen (192.168.X.X) and look at the WAN Status page. If your listed IPv4 address does not match with the address you see [here](https://ifconfig.me), then this CGN may be enabled. Or if you experience problems such as being unable to [connect to servers or an empty server list](https://sourceforge.net/p/llcon/discussion/533517/thread/b3eea395c4/) this may also be an indicator that your ISP is the problem too.
+
+To fix the issue: if you are running a public server, try [port forwarding](Running-a-Private-Server#port-forwarding). If you are running a private server and are port forwarding already, contact your ISP support and request them to remove you from CGN and assign you a real WAN IP address because you want to host a server. 
+
+
+
+, you may need to ask your ISP to give you a WAN IP address (or fixed one to avoid using DDNS, if possible). 
