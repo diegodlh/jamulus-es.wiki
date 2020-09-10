@@ -42,7 +42,7 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 |-R  |--recording      |See description in [Server Setup](Server--Windows-&-Mac#recording). Include a writable path where the files should be stored (in quotes if appropriate). Recording stops when server stops (last person leaves). If the server receives a `SIGUSR2` signal it will toggle recording on/off. 
 |-s |--server         | Start in server mode                                                               |
 |-t |--notranslation  | Disable translations (client and server)                                                              |
-|-T |---multithreading | Enable Multithreading (server only)                                                              |
+|-T |--multithreading| Enable Multithreading (server only)                                                              |
 |-u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50                                    |
 |-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting. It also accepts an external text file for more complex messages: E.g.: ./Jamulus -s -n -w /home/myuser/jamuluswelcomemessage                                   |
 |-z |--startminimized | Start minimized                                    |
