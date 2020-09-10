@@ -10,10 +10,9 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 
 `/Applications/Jamulus.app/Contents/MacOS/Jamulus -s -R "/path/to/your/jam recordings"`
 
-You can see all possible options your version supports by starting Jamulus with the `-h` option.
-
 ***
 
+You can see all possible options your version supports by starting Jamulus with the `-h` option.
 
 
 | Short |    Long name         |  (Options are server mode only unless otherwise stated)                                                                      |
