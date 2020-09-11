@@ -18,12 +18,12 @@
 
 ## More
 
-> #### [Demos](Demos)
-
 > #### [Configuration](Command-Line-Options) 
 
 > #### [Tips & Tricks](Tips,-Tricks-&-More)
 
 > #### [Compiling](Compiling)
+
+> #### [Demos](Demos)
 
 > #### [Privacy Statement](Privacy-Statement)
