@@ -15,13 +15,13 @@ For Macintosh, start a Terminal window and run Jamulus with the desired options 
 You can see all possible options your version supports by starting Jamulus with the `-h` option.
 
 
-| Short |    Long name         |  (Options are server mode only unless otherwise stated)                                                                      |
+| Short |    Long name         |  Options are server mode only unless otherwise stated, `[...]` signifiy optional                                                                      |
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status (do not confuse with "[name]" in `-o`)                      |
 |-c |--connect        | Connect to given server address on startup, format `IP address[:port]` (client only)             |
 |-d |--discononquit | Disconnect all clients on quit |
 |-e |--centralserver  | Makes the server public. [See note](Central-Servers).                                 |
-|-f |--listfilter    |  Whitelist given IPs to register on serverlist of this server. Format: `[IP address 1];[IP address 2];[IP address 3]; ...` see [#413](https://github.com/corrados/jamulus/issues/413) (central server only)   |
+|-f |--listfilter    |  Whitelist given IPs to register on serverlist of this server. Format: `IP address 1;[IP address 2];[IP address 3]; ...` see [#413](https://github.com/corrados/jamulus/issues/413) (central server only)   |
 |-F |--fastupdate    | Use 64 samples frame size mode. Requires fast CPU to avoid dropouts, and more bandwidth if clients also connect with "Enable Small Network Buffers" option.            |
 |-g |--pingservers    | Ping servers in list to keep NAT port open (central server only)            |
 |-h,-?|--help           | This help text (client and server)                                                       |
@@ -44,7 +44,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |-t |--notranslation  | Disable translations (client and server)                                                              |
 |-T |--multithreading| Enable Multithreading (server only)                                                              |
 |-u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50                                    |
-|-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting. It also accepts an external text file for more complex messages: E.g.: ./Jamulus -s -n -w /home/myuser/jamuluswelcomemessage                                   |
+|-w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting. It also accepts an external text file for more complex messages: eg: `./Jamulus -s -n -w /path/to/jamulusWelcome.txt`                                   |
 |-z |--startminimized | Start minimized                                    |
 |  |--ctrlmidich     | MIDI controller channel to listen on (client only, see [Tips & Tricks](Tips,-Tricks-&-More))                             |
 |  |--clientname     | client name (window title and jack client name) (client only)                             |
