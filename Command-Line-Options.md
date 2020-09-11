@@ -18,7 +18,7 @@ You can see all possible options your version supports by starting Jamulus with 
 | Short |    Long name         |  (Options are server mode only unless otherwise stated)                                                                      |
 |-----------|------------------|-----------------------------------------------------------------------------|
 |-a |--servername     | Server name, required for HTML status (do not confuse with "[name]" in `-o`)                      |
-|-c |--connect        | Connect to given server address on startup, format IP:PORT (client only)             |
+|-c |--connect        | Connect to given server address on startup, format `ip[:port]` (client only)             |
 |-d |--discononquit | Disconnect all clients on quit |
 |-e |--centralserver  | Makes the server public. [See note](Central-Servers).                                 |
 |-f |--listfilter    |  Whitelist given IPs to register on serverlist of this server. Format: `[IP address 1];[IP address 2];[IP address 3]; ...` see [#413](https://github.com/corrados/jamulus/issues/413) (central server only)   |
