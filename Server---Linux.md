@@ -219,4 +219,4 @@ Follow (show on screen) Jamulus log messages as they occur:
 
 ### What does the "headless" build flag do?
 
-Although not strictly necessary, we recommend using the `headless` flag to speed up the build process. Gentoo users may also be able to avoid installing some dependencies as consequence. [More information here](Compiling#the-headless-build-flag).
+Although not strictly necessary, we recommend using the `headless` flag to speed up the build process. Gentoo users may also be able to avoid installing some dependencies as a consequence. [More information here](Compiling#the-headless-build-flag).
