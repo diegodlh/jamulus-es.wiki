@@ -42,9 +42,7 @@ Note also that your home router may also change the IP address of the machine th
 
 One of the many features of Jamulus that make it orgasmically wonderful is the fact that you can set up a server in seconds. But why do public servers not need port forwarding to do this?
 
-Normally, network address translation (NAT) firewalls prevent incoming requests initiated from outside the local network. Inbound traffic is only possible for packets _relating to an outbound request_ (strictly speaking, "related" and "established" packets to an initial outbound connection). In public mode, when a Jamulus server connects to a Central Server it of course initiates an outbound connection. From then on, the Central Server sends (established/related) connection "pings" (not ICMP pings) to that server at regular intervals to keep the relevant NAT port(s) open on the router/firewall.
-
-When a client contacts a Central Server, the Central Server sends this client's information (IP and port) to all servers registered at the Central Server. Then, each server sends a ping to the client (see [here](https://github.com/softins/jamulus-web/issues/5#issuecomment-672231245)). This technique allows traffic from clients to pass through from the Internet in a direction that would otherwise be blocked by the way network address translation works. 
+Normally, network address translation (NAT) firewalls prevent incoming requests initiated from outside the local network. Inbound traffic is only possible for packets _relating to an outbound request_ (strictly speaking, "related" and "established" packets to an initial outbound connection). In public mode, when your Jamulus server connects to a Central Server it of course initiates an outbound connection. From then on, the Central Server sends (established/related) connection "pings" (not ICMP pings) to your server at regular intervals to keep the relevant NAT port(s) open on your router/firewall.
 
 However, in private mode clients have to _initiate_ connections into the server's network. NAT firewalls prevent this, so you need to tell them to allow incoming connection requests on the Jamulus port using port forwarding. 
 
