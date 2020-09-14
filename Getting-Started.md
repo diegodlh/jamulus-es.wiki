@@ -37,7 +37,7 @@ Mientras utilizas Jamulus, intenta asegurarte de que no hay nada compitiendo con
 
 Conéctate siempre a los servidores con los **valores de ping más bajos** tal como se muestran en la lista de servidores. 15ms o menos te garantizarán la diversión (aunque hay otras cosas que también afectan al rendimiento). Valores por encima de eso podrán dar resultados más dudosos.
 
-# ¿Preparado/a? Instala Jamulus!
+# ¿Preparado/a? ¡Instala Jamulus!
 
 ### [Para usuarios de Windows](Installation-for-Windows)
 
