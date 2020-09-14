@@ -23,7 +23,7 @@ _[¡Aquí tienes un videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)_
 
 **Así es cómo millones de personas utilizan Jamulus para tocar, cantar y enseñar música con otras personas en tiempo real, por todo el mundo:**
 
-![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
+![Overview](https://user-images.githubusercontent.com/5199505/92494483-25eaf900-f1cc-11ea-899c-19a2f56726d4.png)
 
 ## Altamente recomendado: ¡un interfaz de audio!
 
