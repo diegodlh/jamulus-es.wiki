@@ -7,7 +7,7 @@
 
 > #### [Cómo Empezar](Getting-Started)	
 
-> #### [Configuración de Hardware](Hardware-Setup)
+> #### [Configuración del Hardware](Hardware-Setup)
 
 > #### [Resolución de Problemas](Client-Troubleshooting)
 
