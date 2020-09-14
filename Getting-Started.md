@@ -1,4 +1,4 @@
-# Para Empezar
+# Cómo Empezar
 ( [en](https://github.com/corrados/jamulus/wiki/Getting-Started) | es )
 
 [Inicio](Home) \> Uso de Jamulus
