@@ -1,4 +1,4 @@
-# Home
+# Inicio
 ( [en](https://github.com/corrados/jamulus/wiki/Home) | es )
 
 **Esta es la página de inicio de la documentación oficial para Jamulus.**
