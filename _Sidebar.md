@@ -3,32 +3,32 @@
 
 ***
 
-## Client
+## Cliente
 
-> #### [Getting Started](Getting-Started)	
+> #### [Cómo Empezar](Getting-Started)	
 
-> #### [Hardware Setup](Hardware-Setup)
+> #### [Configuración de Hardware](Hardware-Setup)
 
-> #### [Troubleshooting](Client-Troubleshooting)
+> #### [Resolución de Problemas](Client-Troubleshooting)
 
-## Server
+## Servidor
 
-> #### [Running a Server](Running-a-Server)
+> #### [Ejecutar un Servidor](Running-a-Server)
 
-> #### [Server Types](Choosing-a-Server-Type)
+> #### [Tipos de Servidor](Choosing-a-Server-Type)
 
-> #### [Run a Private Server](Running-a-Private-Server)
+> #### [Ejecutar un Servidor Privado](Running-a-Private-Server)
 
-> #### [Troubleshooting](Server-Troubleshooting)
+> #### [Resolución de Problemas](Server-Troubleshooting)
 
-## More
+## Más
 
-> #### [Configuration](Command-Line-Options) 
+> #### [Configuración](Command-Line-Options) 
 
-> #### [Tips & Tricks](Tips,-Tricks-&-More)
+> #### [Consejos y Trucos](Tips,-Tricks-&-More)
 
-> #### [Compiling](Compiling)
+> #### [Compilación](Compiling)
 
 > #### [Demos](Demos)
 
-> #### [Privacy Statement](Privacy-Statement)
+> #### [Declaración de Privacidad](Privacy-Statement)
