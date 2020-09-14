@@ -59,7 +59,7 @@ Para información detallada sobre la utilización de Jamulus, por favor consulta
 
 # ¿Tienes problemas? ¿No puedes mantener el tiempo?
 
-**¡SOLO. ESCUCHA. LA. SEÑAL. DEL. SERVIDOR!**
+**¡SOLO.ESCUCHA.LA.SEÑAL.DEL.SERVIDOR!**
 
 O dicho de otra manera **no** escuches tu señal directa.
 
