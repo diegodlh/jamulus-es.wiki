@@ -16,7 +16,7 @@
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
-_¿Hablas español? [¡Videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)_
+_[¡Aquí tienes un videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)_
 
 
 ## Cómo funciona Jamulus (en general)
