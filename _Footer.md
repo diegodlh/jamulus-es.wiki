@@ -1,18 +1,18 @@
-## [Download Jamulus](https://sourceforge.net/projects/llcon/files/)
+## [Descargar Jamulus](https://sourceforge.net/projects/llcon/files/)
 
-For Windows, Macintosh and Linux
+Para Windows, Macintosh y Linux
 
 ***
 
-* ### Get detailed help with the [Jamulus Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md)
+* ### Obtener ayuda detallada con el [Manual de Ayuda Jamulus](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md)
 
-* ### Got a question or problem not covered here? Try the [discussions forums](https://sourceforge.net/p/llcon/discussion/)
+* ### ¿Tienes una pregunta o problema no cubierto aquí? Intenta en los [foros de discusión](https://sourceforge.net/p/llcon/discussion/)
 
-* ### Found a bug or have a feature request? Please post these to [Github Issues](https://github.com/corrados/jamulus/issues)
+* ### ¿Has encontrado un defecto o quieres sugerir una funcionalidad? Por favor, publícalos en [Github Issues](https://github.com/corrados/jamulus/issues)
 
-## Tell Us About Jamulus!
+## ¡Cuéntanos sobre Jamulus!
 
-**If you have a couple of minutes, please [fill out our anonymous survey!](https://forms.gle/hSSjsxjWj2Pnp5kr7)**
+**Si tienes un par de minutos, por favor [completa esta encuesta anónima](https://forms.gle/hSSjsxjWj2Pnp5kr7) (en inglés)**
 
 
 
