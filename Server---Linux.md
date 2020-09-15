@@ -223,5 +223,5 @@ Mostrar (en pantalla) mensajes de registro de Jamulus según ocurren:
 
 ### ¿Qué hace el indicador de compilación "headless"?
 
-Aunque no es estrictamente necesario, recomendamos utilizar el indicador `headless` para agilizar el proceso de compilación. Los usuarios de Gentoo también pueden evitar la instalación de algunas dependencias como consecuencia de esto. [More information here](Compiling#el-indicador-de-compilación-headless).
+Aunque no es estrictamente necesario, recomendamos utilizar el indicador `headless` para agilizar el proceso de compilación. Los usuarios de Gentoo también pueden evitar la instalación de algunas dependencias como consecuencia de esto. [Más información aquí](Compiling#el-indicador-de-compilación-headless).
 
