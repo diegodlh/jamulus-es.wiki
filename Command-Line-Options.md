@@ -42,7 +42,7 @@ Puedes ver todas las opciones posibles soportadas por tu versión arrancando Jam
 |    |                  | `[país servidor1 como ID QLocale]; ... ` |
 |    |                  | `[dirección servidor2]; ...` |
 | -p | --port | Número del puerto UDP local (solo servidor). Por defecto es 22124 |
-| -R | --recording | Ver descripción en [Configuración del Servidor](Server--Windows-&-Mac#recording). Incluye una ruta editable donde se deben guardar los archivos (entrecomillado si es apropiado). La grabación se detiene cuando se detiene el servidor (se marcha la última persona). Si el servidor recibe una señal `SIGUSR2` conmutará la grabación entre encendida/apagada. (solo servidor) |
+| -R | --recording | Ver descripción en [Configuración del Servidor](Server--Windows-&-Mac#grabación). Incluye una ruta editable donde se deben guardar los archivos (entrecomillado si es apropiado). La grabación se detiene cuando se detiene el servidor (se marcha la última persona). Si el servidor recibe una señal `SIGUSR2` conmutará la grabación entre encendida/apagada. (solo servidor) |
 | -s | --server | Arrancar en modo servidor |
 | -t | --notranslation | Deshabilitar traducciones (cliente y servidor) |
 | -T | --multithreading | Habilitar multithreading (solo servidor) |
