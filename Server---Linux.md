@@ -156,7 +156,7 @@ Ver también las [Opciones de Línea de Comandos](Command-Line-Options) para otr
 
 ### Controlar las grabaciones
 
-Si tienes pensado grabar las jam session con la opción `-R` [de la línea de comandos](#Command-Line-Options), puedes conmutar la [función de grabación](Server--Windows-&-Mac#grabación) entre on/off, o crear un nuevo directorio de grabación mientras se ejecuta el servidor utilizando los siguientes archivos de unidad (tu sistema tendrá que usar systemd).
+Si tienes pensado grabar las jam session con la opción `-R` [de la línea de comandos](Command-Line-Options), puedes conmutar la [función de grabación](Server--Windows-&-Mac#grabación) entre on/off, o crear un nuevo directorio de grabación mientras se ejecuta el servidor utilizando los siguientes archivos de unidad (tu sistema tendrá que usar systemd).
 
 Simplemente crea los siguientes dos archivos `.service` en `/etc/systemd/system`, dándoles un nombre apropiado (eg `nuevaGrabación-Jamulus-server.service`).
 
