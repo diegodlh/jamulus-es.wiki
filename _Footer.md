@@ -14,5 +14,6 @@ Para Windows, Macintosh y Linux
 
 **Si tienes un par de minutos, por favor [completa esta encuesta anónima](https://forms.gle/hSSjsxjWj2Pnp5kr7) (en inglés)**
 
+---
 
-
+Esta wiki está bajo una [Licencia Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es).
