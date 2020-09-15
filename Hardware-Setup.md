@@ -5,7 +5,7 @@
 
 **Para que el software Jamulus se ejecute con estabilidad se recomienda utilizar un PC con un procesador de al menos 1.5GHz.**
 
-**Usuarios de Windows**: Utiliza una tarjeta de sonido con driver ASIO nativo para garantizar la latencia más baja posible. O puedes probar a usar un [driver ASIO gratuito](http://www.asio4all.org) en su lugar. Echa un vistazo a esta [guía básica de configuración](https://github.com/corrados/jamulus/wiki/Installation-for-Windows#setting-up-asio4all).
+**Usuarios de Windows**: Utiliza una tarjeta de sonido con driver ASIO nativo para garantizar la latencia más baja posible. O puedes probar a usar un [driver ASIO gratuito](http://www.asio4all.org) en su lugar. Echa un vistazo a esta [guía básica de configuración](Installation-for-Windows#configurar-asio4all).
 
 ## Hardware compatible
 
