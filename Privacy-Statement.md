@@ -15,6 +15,8 @@ Cuando te conectas a un servidor público o privado, el operador del servidor pu
 
 Como operador de un servidor, cuando tú registras un servidor público con un Servidor Central, tu dirección IP es enviada a Google (8.8.8.8) para identificar tu dirección IP pública. Las direcciones IP de todos los servidores públicos registrados con el Servidor Central también pueden ser vistas por terceros para fines informativos u otros fines (por ejemplo [aquí](http://jamulus.softins.co.uk/)). Tu dirección IP pública no es registrada ni guardada por parte de Jamulus, pero puede ser guardada o procesada por terceros.
 
+_Los usuarios preocupados por el uso de la red de Google pueden [re-compilar](Compiling) el [código fuente](https://github.com/corrados/jamulus/blob/a386d388fa94d36e2f96bf6e64758be6d2c1b4e9/src/global.h#L116) de Jamulus para utilizar una alternativa._
+
 ### Grabaciones de Audio
 
 Durante una conexión con un servidor Jamulus, si se activa la grabación verás una notificación. Las grabaciones de cada músico son guardadas por el servidor como archivos .WAV separados, y solamente tiene acceso a ellos el operador del servidor.
