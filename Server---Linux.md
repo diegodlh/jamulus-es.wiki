@@ -38,7 +38,7 @@ La siguiente guía es para ejecutar Jamulus como un servidor "puro" en **hardwar
 ## Compila las fuentes, crea un usuario
 
 
-1. [Obtén las fuentes](Installation-for-Linux#get-jamulus) e instala las [dependencias](Installation-for-Linux#install-the-dependent-packages) de acuerdo a la guía de instalación de Linux. Ten en cuenta que **no necesitas instalar los paquetes de JACK** para una instalación 'headless'. _Si tienes pensado ejecutar un servidor 'headless' en Gentoo, o estás compilando en Ubuntu para usarlo en otra máquina con Ubuntu, [ver las notas a pie de página](#Footnotes)._
+1. [Obtén las fuentes](Installation-for-Linux#get-jamulus) e instala las [dependencias](Installation-for-Linux#install-the-dependent-packages) de acuerdo a la guía de instalación de Linux. Ten en cuenta que **no necesitas instalar los paquetes de JACK** para una instalación 'headless'. _Si tienes pensado ejecutar un servidor 'headless' en Gentoo, o estás compilando en Ubuntu para usarlo en otra máquina con Ubuntu, [ver las notas a pie de página](#notas)._
 
 2. Compila las fuentes para ignorar la librería de sonido de Jack:
 
@@ -146,7 +146,7 @@ Nota: Pulsa `q` para salir del estado del servicio.
 
 ## Para actualizar tu instalación a una nueva versión
 
-Descarga las fuentes siguiendo las [instrucciones anteriores](Server---Linux#compile-sources-create-a-user) y repite el proceso de compilación del paso 2 como si fuera una nueva instalación. Cierra el servidor, copia el archivo binario de Jamulus encima del antiguo y reinicialo.
+Descarga las fuentes siguiendo las [instrucciones anteriores](Server---Linux#compila-las-fuentes-crea-un-usuario) y repite el proceso de compilación del paso 2 como si fuera una nueva instalación. Cierra el servidor, copia el archivo binario de Jamulus encima del antiguo y reinicialo.
 
 ***
 
@@ -156,7 +156,7 @@ Ver también las [Opciones de Línea de Comandos](Command-Line-Options) para otr
 
 ### Controlar las grabaciones
 
-Si tienes pensado grabar las jam session con la opción `-R` [ de la línea de comandos](#Command-Line-Options), puedes conmutar la [función de grabación](Server--Windows-&-Mac#recording) entre on/off, o crear un nuevo directorio de grabación mientras se ejecuta el servidor utilizando los siguientes archivos de unidad (tu sistema tendrá que usar systemd).
+Si tienes pensado grabar las jam session con la opción `-R` [de la línea de comandos](#Command-Line-Options), puedes conmutar la [función de grabación](Server--Windows-&-Mac#grabación) entre on/off, o crear un nuevo directorio de grabación mientras se ejecuta el servidor utilizando los siguientes archivos de unidad (tu sistema tendrá que usar systemd).
 
 Simplemente crea los siguientes dos archivos `.service` en `/etc/systemd/system`, dándoles un nombre apropiado (eg `nuevaGrabación-Jamulus-server.service`).
 
