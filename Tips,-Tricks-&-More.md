@@ -105,7 +105,7 @@ Por defecto, el cliente de Jamulus está configurado para su uso con el Behringe
 Si puedes cambiar el Número de Control en tu controlador MIDI, simplemente establécelo en 70 (71, 72, etc. para los faders siguientes). Arranca Jamulus con `--ctrlmidich x` donde 'x' es el canal MIDI que estás usando, o arráncalo con `--ctrlmidich 0` para recibir por todos los canales, y ya está. Asegúrate de conectar la salida MIDI de tu controlador a la entrada MIDI de Jamulus (Qjackctl (Linux), MIDI Studio (MacOS) o lo que sea que uses para gestionar las conexiones). En Linux tendrás que instalar y lanzar a2jmidid para que tu dispositivo aparezca en la pestaña de MIDI en Qjackctl.
 
 Si no puedes cambiar los Números de Control en tu controlador, tendrás que modificar y recompilar las fuentes:
-En el archivo `src/soundbase.cpp`, ve a la línea 290, elimina el `- 70` al final (no el punto y coma) para utilizar el Número de Control 0 para el primer fader, o reemplaza ese número con el Número de Control inicial que envía tu dispositivo MIDI. Guarda, [compila](Compiling) e instala.
+En el archivo `src/soundbase.cpp`, ve a la línea 290, elimina el `- 70` al final (no el punto y coma) para utilizar el Número de Control 0 para el primer fader, o reemplaza ese número con el Número de Control inicial que envía tu dispositivo MIDI. Guarda, [compila](Installation-for-Linux) e instala.
 
 ## Ejecutar Jamulus con Múltiples Interfaces de Audio
 
