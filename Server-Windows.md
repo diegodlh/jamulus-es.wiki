@@ -1,6 +1,6 @@
-# Server Windows
+# Servidor en Windows
 ( [en](https://github.com/corrados/jamulus/wiki/Server-Windows) | es )
 
-[Home](Home) \> [Running a Server](Running-a-Server) \> Windows
+[Inicio](Home) \> [Ejecutar un Servidor](Running-a-Server) \> Windows
 
-Traducción pendiente...
+Por favor [consulta esta página](Server--Windows-&-Mac).
