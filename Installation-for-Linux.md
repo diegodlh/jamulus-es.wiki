@@ -75,7 +75,7 @@ Consulta también la [Configuración de Hardware](Hardware-Setup)
 
 ## Para actualizar tu instalación a una nueva versión
 
-Descarga las nuevas fuentes como en [Obtén Jamulus](Installation-for-Linux#get-jamulus) y repite solamente las [instrucciones de compilación](Installation-for-Linux#compile-this-bad-boy) como si fuera una nueva instalación.
+Descarga las nuevas fuentes como en [Obtén Jamulus](Installation-for-Linux#obtén-jamulus) y repite solamente las [instrucciones de compilación](Installation-for-Linux#compílalo) como si fuera una nueva instalación.
 
 ## Nota para frikis
 
