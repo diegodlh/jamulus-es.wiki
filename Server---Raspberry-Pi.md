@@ -11,7 +11,7 @@ _Jamulus ha sido testado en un Raspberry Pi 4 2Gb por el usuario de Jamulus [SIV
 
 1. Edita [config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/) para habilitar el arranque sin HDMI añadiendo `hdmi_force_hotplug=0`
 
-1. [Obtén las fuentes](Installation-for-Linux#obtén-jamulus), instala las [dependencias](Installation-for-Linux#instala-las-dependencias) de acuerdo a la guía de instalación de Linux **pero NO instales los paquetes de Jack** - no los necesitas en un [servidor headless](https://github.com/corrados/jamulus/wiki/Server---Linux#running-a-headless-server). Para ejecutar un cliente, instala todas las dependencias listadas.
+1. [Obtén las fuentes](Installation-for-Linux#obtén-jamulus), instala las [dependencias](Installation-for-Linux#instala-las-dependencias) de acuerdo a la guía de instalación de Linux **pero NO instales los paquetes de Jack** - no los necesitas en un [servidor headless](Server---Linux#ejecutar-un-servidor-headless). Para ejecutar un cliente, instala todas las dependencias listadas.
 
 1. Compila el código fuente para un servidor de acuerdo a [estas instrucciones](Server---Linux#compile-sources-create-a-user). Compila un cliente utilizando las [instrucciones predeterminadas](Installation-for-Linux#compile-this-bad-boy).
 
