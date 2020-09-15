@@ -64,7 +64,14 @@ Software necesario: QT, un compilador como Visual Studio, archivos de desarrollo
 - abre Jamulus.pro en Qt Creator, compílalo y ejecútalo
 
 
+# Notas Generales
 
+### El indicador de compilación "headless"
 
+Compilar con el indicador headless significa que puedes evitar instalar algunas de las dependencias bajo las siguientes circunstancias:
 
+1. Si tienes pensado ejecutar Jamulus en Gentoo Linux, los únicos paquetes que deberías necesitar para la operación headless son qtcore, qtnetwork, y qtxml (tanto para compilar como para ejecutar el servidor).
 
+2. Si estás ejecutando Jamulus en Ubuntu/Debian, necesitarás todas las dependencias para compilar el archivo binario, pero para ejecutar el servidor headless resultante solo deberías necesitar libqt5core5a, libqt5network5 y libqt5xml5. Esto puede ser útil para ejecutar el binario en otra máquina (un Raspberry Pi, por ejemplo).
+
+3. Ten en cuenta que si quieres compilar un cliente con GUI en una máquina y ejecutarlo en otro (por ej. un Raspberry Pi) solo necesitas las dependencias listadas para un [servidor "headless"](Server---Linux#ejecutar-un-servidor-headless), solo que _con_ las librerías de audio de Jack.
