@@ -49,7 +49,7 @@ Puedes ver todas las opciones posibles soportadas por tu versión arrancando Jam
 | -u | --numchannels | Número máximo de canales. Por defecto son 10, el máximo son 50 |
 | -w | --welcomemessage | Mensaje de bienvenida al conectarse. Soporta el formateo HTML y CSS (en línea). También acepta un archivo de texto externo para mensajes más complejos: Por ej.: `./Jamulus -s -n -w /ruta/a/mensajeBienvenidaJamulus.txt` |
 | -z | --startminimized | Arranca minimizado (solo servidor) |
-|  | --ctrlmidich | Canal para recibir mensajes de controlador MIDI solo cliente, ver [Consejos y Trucos](Tips,-Tricks-&-More)) |
+|  | --ctrlmidich | Canal para recibir mensajes de controlador MIDI (solo cliente), ver [Consejos y Trucos](Tips,-Tricks-&-More) |
 |  | --clientname | Título de ventana y nombre de cliente en Jack (solo cliente) |
 
 
