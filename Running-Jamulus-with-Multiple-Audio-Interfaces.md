@@ -34,7 +34,7 @@ En Windows, la mejor opción para utilizar varios interfaces con Jamulus a la ve
 
 ### MacOS X
 
-Los [Dispositivos Agregados](https://support.apple.com/en-us/HT202000) te permiten hacer esto. Solo asegúrate de que tu versión de Jamulus es 3.5.3 o posterior.
+Los [Dispositivos Agregados](https://support.apple.com/en-us/HT202000) (inglés) te permiten hacer esto. Solo asegúrate de que tu versión de Jamulus es 3.5.3 o posterior.
 
 
 ### Linux
@@ -47,7 +47,7 @@ En Linux, es posible conectar dispositivos adicionales a JACK utilizando alsa_in
 * alsa
 
 **Pasos:**
-1. Sigue [este tutorial](https://www.penguinproducer.com/Blog/2011/11/using-multiple-devices-with-jack/) para conectar el interfaz deseado a JACK utilizando alsa_in.
+1. Sigue [este tutorial](https://www.penguinproducer.com/Blog/2011/11/using-multiple-devices-with-jack/) (inglés) para conectar el interfaz deseado a JACK utilizando alsa_in.
 2. Jamulus debería conectar el interfaz configurado a JACK automáticamente; se pueden realizar ajustes mediante el botón _Conectar_.
 3. Conecta el dispositivo configurado en el paso 1 a la entrada de Jamulus.
 4. Utiliza Patchbay tal como se describe en la sección sobre Windows para hacer que las conexiones sean permanentes.
