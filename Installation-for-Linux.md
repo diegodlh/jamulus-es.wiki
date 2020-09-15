@@ -71,7 +71,7 @@ Jamulus se instala en `/usr/local/bin`. Ahora puedes eliminar la carpeta de las 
 
 Si tienes problemas con cortes de sonido (en particular errores de XRUN mostrados por Jack/QJackctl) prueba con valores más altos (por ej. 256 cuadros o 3 periodos) en el paso 3 anterior, o más bajos (por ej. 64 cuadros) para un mejor rendimiento. Si no, ver la [página de resolución de problemas](Client-Troubleshooting).
 
-Consulta también la [Configuración de Hardware](Hardware-Setup)
+Consulta también la [Configuración del Hardware](Hardware-Setup)
 
 ## Para actualizar tu instalación a una nueva versión
 
