@@ -1,6 +1,70 @@
-# Compiling
+# Compilación
 ( [en](https://github.com/corrados/jamulus/wiki/Compiling) | es )
 
-[Home](Home) \> Compiling (for geeks and Linux users)
+[Inicio](Home) \> Compilación (para frikis y usuarios de Linux)
 
-Traducción pendiente...
+
+# Linux
+
+Por favor consulta la [página de instalación del cliente](Installation-for-Linux) o estas instrucciones si deseas [compilar un servidor 'headless'](Server---Linux)
+
+# MacOS
+
+## Requisitos
+
+1. Instala XCode
+1. Instala QT como sigue
+
+```sh
+brew install qt5
+brew link qt5 --force
+```
+
+## Compila el proyecto
+
+### Genera el archivo de Proyecto XCode
+```sh
+qmake -spec macx-xcode Jamulus.pro
+```
+
+### Genera los objetivos y la configuración en la consola
+```sh
+xcodebuild -list -project Jamulus.xcodeproj
+```
+esto llevará a
+```
+    Targets:
+        Jamulus
+        Qt Preprocess
+
+    Build Configurations:
+        Debug
+        Release
+
+    If no build configuration is specified and -scheme is not passed then "Release" is used.
+
+    Schemes:
+        Jamulus
+```
+
+### Compila el proyecto
+
+```sh
+xcodebuild build
+```
+
+Generará el archivo y lo hará disponible en ./Release/Jamulus.app
+
+
+# Windows
+
+Software necesario: QT, un compilador como Visual Studio, archivos de desarrollo de ASIO
+
+- copia los archivos de desarrollo de [ASIO](https://www.steinberg.net/de/company/developer.html) al directorio jamulus/windows para que, por ejemplo, se cree el directorio jamulus/windows/ASIOSDK2/common
+- abre Jamulus.pro en Qt Creator, compílalo y ejecútalo
+
+
+
+
+
+
