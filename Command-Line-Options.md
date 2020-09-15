@@ -1,6 +1,57 @@
-# Command Line Options
+# Opciones de Línea de Comandos
 ( [en](https://github.com/corrados/jamulus/wiki/Command-Line-Options) | es )
 
-[Home](Home) \> Configuring Jamulus
+[Inicio](Home) \> Configurar Jamulus
 
-Traducción pendiente...
+MIentras que las funciones más comunes de Jamulus pueden configurarse usando la interfaz gráfica, Jamulus también puede ser controlado utilizando estas opciones en la línea de comandos. Exactamente cómo se hace dependerá de tu sistema operativo.
+
+Por ejemplo, en Windows, para activar la grabación con la opción `-R`: haz clic derecho en el acceso directo de Jamulus y elige "Propiedades" > Destino. Añade los argumentos necesarios a Jamulus.exe:
+
+`"C:\Program Files (x86)\Jamulus\Jamulus.exe" -s -R "C:\ruta\a\tus\Grabaciones"`
+
+Para Macintosh, arranca una ventana de Terminal y ejecuta Jamulus con las opciones deseadas como sigue:
+
+`/Applications/Jamulus.app/Contents/MacOS/Jamulus -s -R "/ruta/a/tus/grabaciones"`
+
+***
+
+Puedes ver todas las opciones posibles soportadas por tu versión arrancando Jamulus con la opción `-h`.
+
+
+| Corto | Nombre largo | `[...]` significa parámetro opcional |
+|-----------|------------------|-----------------------------------------------------------------------------|
+| -a | --servername | Nombre del servidor, requsito para estado HTML (no confundir con "[nombre]" en `-o`) |
+| -c | --connect | Conectar con una dirección de servidor al arrancar, formato `dirección[:puerto]` (solo cliente) |
+| -d | --discononquit | Desconectar todos los clientes al salir |
+| -e | --centralserver | Hace que el servidor sea público. [Ver nota](Central-Servers). |
+| -f | --listfilter | Lista blanca con IPs para registrarse en la lista de servidores de este servidor. Formato: `dirección IP 1;[dirección IP 2];[dirección IP 3]; ...` ver [#413](https://github.com/corrados/jamulus/issues/413) (solo servidor central) |
+| -F | --fastupdate | Utiliza modo 64 muestras. Requiere un procesador potente para evitar cortes, y más ancho de banda si los clientes también se conectan con la opcion de "Activar Buffers Pequeños". (Solo servidor) |
+| -g | --pingservers | Envía ping a los servidores de la lista para mantener abierto el puerto NAT (solo servidor central) |
+| -h,-? | --help | Este texto de ayuda (cliente y servidor) |
+| -i | --inifile | Nombre de archivo de inicialización (cliente y servidor) |
+| -j | --nojackconnect | Deshabilitar conexiones automáticas de Jack (solo cliente) |
+| -l | --log | Habilitar registro, establece nombre del archivo (solo servidor) |
+| -L | --licence | Muestra una licencia CC que cada nueva conexión debe aceptar (solo servidor) |
+| -m | --htmlstatus | Habilita un archivo de estado HTML, establece un nombre de archivo (solo servidor) |
+| -M | --mutestream | Arranca Jamulus en estado muteado (solo cliente) |
+| -n | --nogui | Deshabilitar interfaz gráfica  (cliente y servidor) |
+| -o | --serverinfo | Detalles de localización del servidor en el formato (ver también [QLocale](https://doc.qt.io/qt-5/qlocale.html#Country-enum)): |
+|    |                  | `[nombre];[ciudad];[[país como ID de QLocale]];` ... |
+|     |                  | `[dirección servidor1];[nombre servidor1]; ... ` |
+|     |                  | `[ciudad servidor1]; ...` |
+|    |                  | `[país servidor1 como ID QLocale]; ... ` |
+|    |                  | `[dirección servidor2]; ...` |
+| -p | --port | Número del puerto UDP local (solo servidor). Por defecto es 22124 |
+| -R | --recording | Ver descripción en [Configuración del Servidor](Server--Windows-&-Mac#recording). Incluye una ruta editable donde se deben guardar los archivos (entrecomillado si es apropiado). La grabación se detiene cuando se detiene el servidor (se marcha la última persona). Si el servidor recibe una señal `SIGUSR2` conmutará la grabación entre encendida/apagada. (solo servidor) |
+| -s | --server | Arrancar en modo servidor |
+| -t | --notranslation | Deshabilitar traducciones (cliente y servidor) |
+| -T | --multithreading | Habilitar multithreading (solo servidor) |
+| -u | --numchannels | Número máximo de canales. Por defecto son 10, el máximo son 50 |
+| -w | --welcomemessage | Mensaje de bienvenida al conectarse. Soporta el formateo HTML y CSS (en línea). También acepta un archivo de texto externo para mensajes más complejos: Por ej.: `./Jamulus -s -n -w /ruta/a/mensajeBienvenidaJamulus.txt` |
+| -z | --startminimized | Arranca minimizado (solo servidor) |
+|  | --ctrlmidich | Canal para recibir mensajes de controlador MIDI solo cliente, ver [Consejos y Trucos](Tips,-Tricks-&-More)) |
+|  | --clientname | Título de ventana y nombre de cliente en Jack (solo cliente) |
+
+
+
+
