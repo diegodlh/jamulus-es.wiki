@@ -6,7 +6,7 @@
 
 # Linux
 
-Por favor consulta la [página de instalación del cliente](Installation-for-Linux) o estas instrucciones si deseas [compilar un servidor 'headless'](Server---Linux)
+Por favor consulta la [página de instalación del cliente](Installation-for-Linux) o estas instrucciones si deseas [compilar un servidor 'headless'](Server---Linux#ejecutar-un-servidor-headless)
 
 # MacOS
 
