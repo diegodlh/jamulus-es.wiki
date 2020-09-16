@@ -21,7 +21,7 @@ _Los usuarios preocupados por el uso de la red de Google pueden [re-compilar](Co
 
 Durante una conexión con un servidor Jamulus, si se activa la grabación verás una notificación. Las grabaciones de cada músico son guardadas por el servidor como archivos .WAV separados, y solamente tiene acceso a ellos el operador del servidor.
 
-### Text del Chat
+### Texto del Chat
 
 Cuando escribes un mensaje en la Ventana del Chat, otros músicos conectados lo pueden ver, pero los chats no son guardados por el servidor y ni el operador del servidor ni ningún tercero tiene acceso a ellos.
 
