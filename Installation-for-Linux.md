@@ -9,7 +9,7 @@
 
 Abre una terminal (línea de comandos - `CTRL+ALT+t` en Ubuntu y distros relacionadas), y descarga y descomprime las fuentes para [la última versión desde aquí](https://github.com/corrados/jamulus/releases/latest).
 
-Si quieres usar git (`sudo apt install git`), utiliza esto para obtener automáticamente la última versión oficial:
+Si quieres usar git (`sudo apt install git`), utiliza esto para obtener la última versión oficial:
 ~~~
 R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'` && wget https://github.com/corrados/jamulus/archive/$R.tar.gz && tar -xvf $R.tar.gz
 ~~~
@@ -84,6 +84,8 @@ Descarga las nuevas fuentes como en [Obtén Jamulus](Installation-for-Linux#obt�
 * Para utilizar una librería compartida de OPUS en lugar del que viene integrado usa qmake `"CONFIG+=opus_shared_lib" Jamulus.pro`.
 
 * Para utilizar este archivo configura el software con `qmake "CONFIG+=noupcasename" Jamulus.pro` para asegurarte de que el nombre de destino de este software es jamulus en lugar de Jamulus.
+
+* Usuarios de Raspberry Pi: quizá quieras compilar el cliente en otra máquina y ejecutar el archivo binario en el Raspberry Pi. En este caso, las únicas librerías que necesitas para ejecutarlo son aquellos necesarios para la compilación de un [servidor "headless"](Server---Linux#ejecutar-un-servidor-headless) pero _con_ las librerías de audio para Jack.
 
 * A partir de la versión 3.5.3, Jamulus ya no es compatible con Qt4.
 
