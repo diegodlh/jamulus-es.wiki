@@ -14,6 +14,12 @@ Para Windows, Macintosh y Linux
 
 **Si tienes un par de minutos, por favor [completa esta encuesta anónima](https://forms.gle/hSSjsxjWj2Pnp5kr7) (en inglés)**
 
+## Contribuciones
+
+La idea es mantener esta wiki sincronizada con la wiki en inglés:
+- Si encuentras errores de traducción, puedes corregirlos directamente.
+- Si quieres añadir contenido, por favor abre un issue [aquí](https://github.com/diegodlh/jamulus-es/issues) primero, para discutirlo y evitar duplicar información.
+
 ---
 
 Esta wiki está bajo una [Licencia Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es).
