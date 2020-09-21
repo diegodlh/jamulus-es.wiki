@@ -15,7 +15,7 @@ Cuando te conectas a un servidor público o privado, el operador del servidor pu
 
 Como operador de un servidor, cuando tú registras un servidor público con un Servidor Central, tu dirección IP es enviada a Google (8.8.8.8) para identificar tu dirección IP pública. Las direcciones IP de todos los servidores públicos registrados con el Servidor Central también pueden ser vistas por terceros para fines informativos u otros fines (por ejemplo [aquí](http://jamulus.softins.co.uk/)). Tu dirección IP pública no es registrada ni guardada por parte de Jamulus, pero puede ser guardada o procesada por terceros.
 
-_Los usuarios preocupados por el uso de la red de Google pueden [re-compilar](Compiling) el código fuente de Jamulus para utilizar una alternativa para WELL_KNOWN_HOST/ WELL_KNOWN_PORT en [global.h](https://github.com/corrados/jamulus/blob/master/src/global.h)._
+_Los usuarios preocupados por el uso de la red de Google pueden [re-compilar](Compiling) el código fuente de Jamulus para utilizar una alternativa para WELL_KNOWN_HOST/ WELL_KNOWN_PORT en [global.h](https://github.com/corrados/jamulus/blob/master/src/global.h#116)._
 
 ### Grabaciones de Audio
 
