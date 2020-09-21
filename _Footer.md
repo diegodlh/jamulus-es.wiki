@@ -22,4 +22,4 @@ La idea es mantener esta wiki sincronizada con la wiki en inglés:
 
 ---
 
-Esta wiki está bajo una [Licencia Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es).
+Esta wiki está bajo una [Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
