@@ -175,7 +175,7 @@ Los clientes de Jamulus necesitan [Jack](https://jackaudio.org/) para funcionar,
 * execute the command `qjackctl`. Verás la aplicación **Jack Audio Connection Kit**
 * Comprueba o adapta la **configuración** en `QjackCtl` (ver configuración abajo) 
 * Arranca Jack pulsando el botón de **Start**. 
-Puedes `Parar` Jack tras cerrar Jamulus)
+(Puedes `Parar` Jack tras cerrar Jamulus)
 
 ** Configuración para Jack Audio Connection Kit**
 La configuración exacta de Jack dependerá de lo que es capaz tu interfaz/tarjeta de audio.
