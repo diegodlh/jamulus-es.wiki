@@ -3,9 +3,13 @@
 
 [Inicio](Home) \> [Uso de Jamulus](Getting-Started) \> Hardware
 
+## Información general
+
 **Para que el software Jamulus se ejecute con estabilidad se recomienda utilizar un PC con un procesador de al menos 1.5GHz.**
 
-**Usuarios de Windows**: Utiliza una tarjeta de sonido con driver ASIO nativo para garantizar la latencia más baja posible. O puedes probar a usar un [driver ASIO gratuito](http://www.asio4all.org) en su lugar. Echa un vistazo a esta [guía básica de configuración](Installation-for-Windows#configurar-asio4all).
+**Usuarios de Windows**: Necesitarás instalar un driver ASIO driver. Si no lo has hecho ya, por favor hazlo. Es mejor utilizar una tarjeta de audio con driver ASIO nativo para garantizar la latencia más baja posible. Si tu tarjeta de audio no lo proporciona, prueba con este [driver ASIO gratuito](http://www.asio4all.org) en su lugar. Para configurar ASIO4All, echa un vistazo a esta [guía básica de configuración](Installation-for-Windows#configurar-asio4all).
+
+Se pueden encontrar ejemplos de configuración más abajo en esta página.
 
 ## Hardware compatible
 
@@ -26,6 +30,13 @@ _(Gracias a [pcar75](https://github.com/pcar75) por esta información)_
 Consulta el [FAQ de Resolución de Problemas con el Cliente](Client-Troubleshooting)
 
 # Ejemplos de Configuración
+
+Normalmente, configurar el hardware se reduce a 4 puntos, aunque cada equipo es diferente.
+
+1. Enchufa el interfaz en un puerto USB de tu ordenador
+2. Cierra todos los programas y arranca Jamulus (no olvides escoger las entradas correctas en la configuración de Jamulus)
+3. Enchufa tu instrumento/micrófono y tus auriculares
+4. Conéctate a un servidor Jamulus y ¡a divertirse!<
 
 ## Conexión simple de un interfaz de audio
 
@@ -53,7 +64,7 @@ Conecta tu instrumento a una entrada del Behringer U-CONTROL UCA202. Enchufa tus
 
 #### 4. Conéctate a un servidor Jamulus.
 
-¡Diviértete!
+ ¡Ya está! ¡Diviértete!
 
 
 ***
