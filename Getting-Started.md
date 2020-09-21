@@ -6,7 +6,7 @@
 
 ## Necesitarás
 
-1. Un PC bien con Windows 10, MacBook/iMac OS X El Capitan (v10.11) o posterior, o Linux.
+1. Un PC bien con Windows 10, MacBook/iMac OS X El Capitan (v10.11) o posterior, o Linux. Para que el software Jamulus se ejecute con estabilidad se recomienda utilizar un PC con un procesador de al menos 1.5GHz.
 
 1. Auriculares para evitar eco o feedback (sobre todo si se canta o toca instrumentos acústicos)
 
