@@ -9,7 +9,7 @@
 
 1. Haz doble clic en el archivo `.dmg` para abrirlo. Se descomprimirá y verás dos archivos (cliente y servidor Jamulus): arrástralos a tu carpeta de Aplicaciones.
 
-1. Ahora deberías de poder usar Jamulus como cualquier otra aplicación.
+1. Ahora deberías de poder usar Jamulus como cualquier otra aplicación. Si ves un mensaje diciendo que Jamulus no puede abrirse porque el desarrollador no puede ser verificado, sigue leyendo y echa un vistazo a la siguiente sección.
 
 1. Puedes eliminar la carpeta en el directorio de Descargas que contiene el archivo `.dmg` y expulsar la unidad "Jamulus" del escritorio. Ya no son necesarios.
 
@@ -28,8 +28,13 @@ Para más información consulta [esta página de Soporte para Apple](https://sup
 
 ***
 
-## ¿Todo instalado?
-
-Mírate la [Configuración de Hardware](Hardware-Setup)
 
 **Ver también [esta excelente guía](http://web.archive.org/web/20200406181452/https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) de [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) (o [directamente en Facebook](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/)).**
+
+## ¿Todo instalado?
+
+Jamulus ha sido instalado y ahora puede utilizarse. Si no has configurado tu equipo de audio, consulta la [Configuración de Hardware](Hardware-Setup).
+
+Para información detallada sobre la utilización de Jamulus, por favor consulta el [manual de ayuda](https://github.com/corrados/jamulus/blob/master/src/res/homepage/ES/manual-es.md).
+
+
