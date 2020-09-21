@@ -36,7 +36,7 @@ Normalmente, configurar el hardware se reduce a 4 puntos, aunque cada equipo es 
 1. Enchufa el interfaz en un puerto USB de tu ordenador
 2. Cierra todos los programas y arranca Jamulus (no olvides escoger las entradas correctas en la configuración de Jamulus)
 3. Enchufa tu instrumento/micrófono y tus auriculares
-4. Conéctate a un servidor Jamulus y ¡a divertirse!<
+4. Conéctate a un servidor Jamulus y ¡a divertirse!
 
 ## Conexión simple de un interfaz de audio
 
