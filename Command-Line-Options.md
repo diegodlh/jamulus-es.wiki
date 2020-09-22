@@ -19,7 +19,7 @@ Puedes ver todas las opciones posibles soportadas por tu versión arrancando Jam
 
 
 | Corto | Nombre largo | `[...]` significa parámetro opcional | |
-|-------|-----------|----------------------------------|-|
+|-------|--------------|--------------------------------------|-|
 |    -a |--servername     | Nombre del servidor, requsito para estado HTML (no confundir con "[nombre]" en `-o`) | (solo servidor) |
 |    -c |--connect        | Conectar con una dirección de servidor al arrancar, formato `dirección[:puerto]` | (solo cliente) |
 |    -d |--discononquit   | Desconectar todos los clientes al salir | (solo servidor) |
