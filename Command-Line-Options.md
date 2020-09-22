@@ -23,7 +23,7 @@ Puedes ver todas las opciones posibles soportadas por tu versión arrancando Jam
 |    -a |--servername     | Nombre del servidor, requsito para estado HTML (no confundir con "[nombre]" en `-o`) | (solo servidor) |
 |    -c |--connect        | Conectar con una dirección de servidor al arrancar, formato `dirección[:puerto]` | (solo cliente) |
 |    -d |--discononquit   | Desconectar todos los clientes al salir | (solo servidor) |
-|    -e |--centralserver  | Hace que el servidor sea público. (solo servidor) | [Ver nota](Choosing-a-Server-Type#público). |
+|    -e |--centralserver  | Hace que el servidor sea público. |  (solo servidor) [Ver nota](Choosing-a-Server-Type#público). |
 |    -f |--listfilter     | Lista blanca con IPs para registrarse en la lista de servidores de este servidor. | (solo servidor central) [Ver nota](Choosing-a-Server-Type#central). |
 |    -F |--fastupdate     | Utiliza modo 64 muestras. Requiere un procesador potente para evitar cortes, y más ancho de banda si los clientes también se conectan con la opcion de "Activar Buffers Pequeños". | (Solo servidor) |
 |    -g |--pingservers    | Envía ping a los servidores de la lista para mantener abierto el puerto NAT | (solo servidor central) (y [ver esta nota](Running-a-Private-Server#nota-para-frikis) para ver por qué)  |
