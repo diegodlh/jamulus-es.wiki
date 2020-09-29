@@ -8,7 +8,7 @@
 ### Público
 Tu servidor aparecerá en la lista del **servidor central** que los clientes utilizan por defecto. Los músicos ya pueden ver y conectarse a tu servidor. No es estricamente necesario ejecutarlo como un servidor público. Ver [Privado](#Privado), abajo.
 
-![PublicServer](https://user-images.githubusercontent.com/4561747/79310856-7e0b2100-7ef4-11ea-9511-b2e3339cab6f.png)
+![PublicServer](https://user-images.githubusercontent.com/70917001/94502850-6fcb6b80-01db-11eb-9b0a-b3ca4a9bcc34.png)
 
 Este modo se activa con la casilla de "Mi Servidor es Público" y (opcionalmente) rellenando los campos de información sobre tu servidor.
 
@@ -30,7 +30,7 @@ Jamulus --nogui --server \
 ### Privado
 Debes proporcionar a los músicos la dirección de tu servidor para que puedan conectar sus clientes. Ver también [Ejecutar un Servidor Privado](Running-a-Private-Server) para ver lo necesario para que otros se conecten a él.
 
-![PrivateServer](https://user-images.githubusercontent.com/4561747/79310944-9f6c0d00-7ef4-11ea-9d8a-ecb0e668c22d.png)
+![PrivateServer](https://user-images.githubusercontent.com/70917001/94502827-66420380-01db-11eb-94df-dbe3985d3665.png)
 
 Este modo se habilita desactivando "Mi Servidor es Público".
 
