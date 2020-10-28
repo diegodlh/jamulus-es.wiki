@@ -7,9 +7,9 @@
 
 ![Homepage picture](https://github.com/corrados/jamulus/blob/master/src/res/homepage/jamulusbannersmall.png)
 
-# Para ponerte a tocar con Jamulus - [EMPIEZA AQUÍ](Getting-Started)
+# Para ponerte a tocar con Jamulus - [EMPIEZA AQUÍ](https://jamulus.io/wiki/Getting-Started)
 
-Para información detallada sobre cómo Jamulus hackea el continuo espacio-tiempo para producir una 5ª dimensión cuasi-perfecta de sonido colaborativo, consulta [este documento de Volker Fischer (inglés)](http://llcon.sourceforge.net/PerformingBandRehearsalsontheInternetWithJamulus.pdf).
+Para información detallada sobre cómo Jamulus hackea el continuo espacio-tiempo para producir una 5ª dimensión cuasi-perfecta de sonido colaborativo, consulta [este documento de Volker Fischer (inglés)](https://jamulus.io/PerformingBandRehearsalsontheInternetWithJamulus.pdf).
 
 
 
