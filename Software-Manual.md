@@ -9,7 +9,7 @@
 
 Por favor utiliza el enlace de descarga más abajo.
 
-_(La página de ayuda que has solicitado [ha sido movida aquí](Getting-Started))_
+_(La página de ayuda que has solicitado [ha sido movida aquí](https://jamulus.io/wiki/Getting-Started))_
 
 
 
