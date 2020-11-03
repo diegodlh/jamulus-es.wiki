@@ -1,6 +1,2 @@
 # Server FreeBSD
-( [en](https://github.com/corrados/jamulus/wiki/Server-FreeBSD) | es )
-
-# IN PROGRESS DO NOT PUBLISH
-
-Traducción pendiente...
+Nos mudamos https://jamulus.io/es/wiki/Server-FreeBSD
