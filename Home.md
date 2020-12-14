@@ -1,2 +1,2 @@
 # Inicio
-Nos mudamos https://jamulus.io/es/wiki/Home
+Nos mudamos https://jamulus.io/es/wiki/
